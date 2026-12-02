@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "meetings": [
   {
    "body": "drb",
@@ -211,6 +211,187 @@
      "status": null,
      "lat": 32.818757,
      "lng": -79.862773
+    }
+   ]
+  },
+  {
+   "body": "hdpc",
+   "label": "Historic District Preservation Commission",
+   "date": "2026-12-14",
+   "time": "5:00pm",
+   "agenda": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_12142026-2311",
+   "title": "Historic District Preservation Commission Dec. 14, 2026, Meeting Agenda",
+   "deadline": null,
+   "email": null,
+   "public_comment": true,
+   "items": [
+    {
+     "case": null,
+     "tms": "532-01-00-060",
+     "title": "302 Bennett St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the replacement of a roof on a historic primary structure.",
+     "status": null,
+     "property": "tms-532-01-00-060",
+     "lat": 32.786845,
+     "lng": -79.877192
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-050",
+     "title": "103 Royall Ave.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the replacement of a front door on a historic primary structure",
+     "status": null,
+     "property": "tms-532-01-00-050",
+     "lat": 32.786637,
+     "lng": -79.874483
+    },
+    {
+     "case": null,
+     "tms": "532-05-00-235",
+     "title": "407 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the removal of a previously approved pool and replacement with a new patio.",
+     "status": null,
+     "property": "tms-532-05-00-235",
+     "lat": 32.784163,
+     "lng": -79.873561
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-096",
+     "title": "420 Church St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for alteration to a previously approved COA.",
+     "status": null,
+     "property": "tms-532-01-00-096",
+     "lat": 32.788572,
+     "lng": -79.877582
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-072",
+     "title": "728 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Preliminary Review for the enclosure of an existing rear porch and construction of a new rear porch.",
+     "status": null,
+     "property": "tms-532-09-00-072",
+     "lat": 32.781257,
+     "lng": -79.869412
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-090",
+     "title": "102 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the alteration of an existing historic business and replacement of front walkaway hardscaping. Staff Approvals",
+     "status": null,
+     "property": "tms-532-01-00-090",
+     "lat": 32.787175,
+     "lng": -79.876327
+    },
+    {
+     "case": null,
+     "tms": "532-05-00-046",
+     "title": "506 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the installation of a new roof.",
+     "status": null,
+     "property": "tms-532-05-00-046",
+     "lat": 32.783862,
+     "lng": -79.872338
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-090",
+     "title": "707 Royall Ave.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the alterations to a previously approved COA.",
+     "status": null,
+     "property": "tms-532-09-00-090",
+     "lat": 32.780581,
+     "lng": -79.867551
+    },
+    {
+     "case": null,
+     "tms": "517-15-00-028",
+     "title": "212 Live Oak Dr.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the installation of a new roof.",
+     "status": null,
+     "property": "tms-517-15-00-028",
+     "lat": 32.789891,
+     "lng": -79.880057
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-056",
+     "title": "846 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the installation of replacement windows.",
+     "status": null,
+     "property": "tms-532-09-00-056",
+     "lat": 32.778907,
+     "lng": -79.86671
+    },
+    {
+     "case": null,
+     "tms": "532-05-00-014",
+     "title": "413 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the installation of a new generator with screening.",
+     "status": null,
+     "property": "tms-532-05-00-014",
+     "lat": 32.783899,
+     "lng": -79.873533
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-109",
+     "title": "312 Venning St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the repainting of the exterior or a primary structure.",
+     "status": null,
+     "property": "tms-532-01-00-109",
+     "lat": 32.787997,
+     "lng": -79.876378
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-043",
+     "title": "204 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the repair of an existing roof.",
+     "status": null,
+     "property": "tms-532-01-00-043",
+     "lat": 32.786118,
+     "lng": -79.874947
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-007",
+     "title": "2 Pierates Cruze",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Approved for the installation of a new roof. Draft Review of Changes to Right of Way Fencing Requirements Discussion of Items for Next Agenda Adjourn Commission may enter into Executive Session to receive legal advice pursuant to S.C. Code Ann. Sec. 30-4-70(a)(2).",
+     "status": null,
+     "property": "tms-532-09-00-007",
+     "lat": 32.77895,
+     "lng": -79.869756
     }
    ]
   }
