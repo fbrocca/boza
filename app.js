@@ -506,8 +506,12 @@
     const z = p.zoning;
     if (!z) return '';
     const parts = [];
-    if (z.zoning) parts.push(`<a class="badge badge-outline" href="${esc(z.zoning_link || '#')}" target="_blank" rel="noopener" title="Zoning district (Town of Mount Pleasant)">Zoning ${esc(z.zoning.join(' / '))}${z.split ? ' (split)' : ''}</a>`);
-    for (const o of z.overlays || []) parts.push(`<a class="badge badge-outline" href="${esc(o.link || '#')}" target="_blank" rel="noopener" title="${esc(o.label || 'Overlay district')}">${esc(o.name)}${o.label ? ' · ' + esc(o.label) : ''}</a>`);
+    // A badge is a link only when the Town publishes a page for the district (planned developments often have none).
+    const badge = (href, title, text) => (href
+      ? `<a class="badge badge-outline" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(title)}">${text}</a>`
+      : `<span class="badge badge-outline" title="${esc(title)}">${text}</span>`);
+    if (z.zoning) parts.push(badge(z.zoning_link, 'Zoning district (Town of Mount Pleasant)', `Zoning ${esc(z.zoning.join(' / '))}${z.split ? ' (split)' : ''}`));
+    for (const o of z.overlays || []) parts.push(badge(o.link, o.label || 'Overlay district', `${esc(o.name)}${o.label ? ' · ' + esc(o.label) : ''}`));
     if (z.height) parts.push(`<span class="badge badge-outline" title="${esc(z.height_note || '')}">Height ${esc(z.height)}</span>`);
     if (z.flu) parts.push(`<span class="badge badge-outline" title="Comprehensive Plan future land use">Plan: ${esc(z.flu)}</span>`);
     return `<details class="zoning"><summary><span class="zoning-label">Zoning on this lot</span>${z.zoning ? ` <span class="muted small">${esc(z.zoning.join(' / '))}${(z.overlays || []).length ? ' + ' + z.overlays.length + ' overlay' + (z.overlays.length > 1 ? 's' : '') : ''}</span>` : ''}</summary><div class="facts">${parts.join('')}</div></details>`;

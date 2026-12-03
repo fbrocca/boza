@@ -56,7 +56,7 @@ def send_confirm(email, tok, hoods):
     text = (f"Confirm your zoning alerts\n\nYou asked for an email when the Town of Mount Pleasant posts zoning items for {where}.\n"
             f"Confirm here: {link}\n\nIf you didn't ask, ignore this email; nothing more will be sent.\n\nThe Zoning Record · {SITE}")
     body = (f'<p style="font:16px/1.5 Georgia,serif">You asked for an email when the Town of Mount Pleasant posts zoning items for {html.escape(where)}.</p>'
-            f'<p><a href="{link}" style="background:#191b18;color:#f5f2ea;padding:10px 18px;text-decoration:none;font:500 15px sans-serif">Confirm alerts</a></p>'
+            f'<p><a href="{html.escape(link)}" style="background:#191b18;color:#f5f2ea;padding:10px 18px;text-decoration:none;font:500 15px sans-serif">Confirm alerts</a></p>'
             f'<p style="font:13px sans-serif;color:#74776f">If you didn\'t ask, ignore this email; nothing more will be sent.<br>The Zoning Record · <a href="{SITE}">{SITE}</a></p>')
     ses.send_email(FromEmailAddress=SENDER, Destination={"ToAddresses": [email]},
                    Content={"Simple": {"Subject": {"Data": "Confirm your Mount Pleasant zoning alerts"},
@@ -111,6 +111,15 @@ def lambda_handler(evt, ctx):
                        ExpressionAttributeValues={":t": True, ":h": item.get("pending_hoods") or ["all"], ":n": int(time.time())})
         return page("You're subscribed", "You'll get an email when the Town posts zoning items for the areas you chose. Every email has a one-click unsubscribe link.")
     if q.get("a") == "unsub":
+        # A plain link click (GET) only asks: mail scanners open every link in an email, and must not
+        # unsubscribe people. The button POSTs; mail apps' one-click unsubscribe POSTs directly.
+        if method != "POST":
+            if not item:
+                return page("Already unsubscribed", "This address isn't subscribed to alerts.")
+            action = html.escape(f"{SELF}?a=unsub&t={q.get('t', '')}")
+            return page("Unsubscribe from alerts?", f'You will stop getting zoning alerts and your address will be deleted.</p>'
+                        f'<form method="post" action="{action}"><button style="background:#191b18;color:#f5f2ea;border:0;'
+                        f'padding:10px 18px;font:500 15px sans-serif;cursor:pointer">Unsubscribe</button></form><p>')
         if item:
             db.delete_item(Key={"email": item["email"]})
         return page("Unsubscribed", "You won't get any more alerts. Your address has been deleted.")

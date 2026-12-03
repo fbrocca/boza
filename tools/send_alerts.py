@@ -61,7 +61,7 @@ def confirm_email(email, tok, hoods):
     text = (f"Confirm your zoning alerts\n\nYou asked for an email when the Town of Mount Pleasant posts zoning items for {where}.\n"
             f"Confirm here: {link}\n\nIf you didn't ask, ignore this email; nothing more will be sent.\n\nThe Zoning Record · {SITE}")
     body = (f'<p style="font:16px/1.5 Georgia,serif">You asked for an email when the Town of Mount Pleasant posts zoning items for {E(where)}.</p>'
-            f'<p><a href="{link}" style="background:#191b18;color:#f5f2ea;padding:10px 18px;text-decoration:none;font:500 15px sans-serif">Confirm alerts</a></p>'
+            f'<p><a href="{E(link)}" style="background:#191b18;color:#f5f2ea;padding:10px 18px;text-decoration:none;font:500 15px sans-serif">Confirm alerts</a></p>'
             f'<p style="font:13px sans-serif;color:#74776f">If you didn\'t ask, ignore this email; nothing more will be sent.<br>The Zoning Record · <a href="{SITE}">{SITE}</a></p>')
     return "Confirm your Mount Pleasant zoning alerts", text, body, None
 
@@ -86,7 +86,7 @@ def alert_email(email, tok, groups, names):
     foot_h = (f'<p style="font:12px sans-serif;color:#74776f;margin-top:28px;border-top:1px solid #d6cfbd;padding-top:10px">'
               f'The Zoning Record · Mount Pleasant. Independent; not affiliated with the Town. '
               f'You get these because you asked for alerts at <a href="{SITE}" style="color:#74776f">zoningrecord.com</a>. '
-              f'<a href="{unsub}" style="color:#74776f">Unsubscribe</a></p>')
+              f'<a href="{E(unsub)}" style="color:#74776f">Unsubscribe</a></p>')
     text = "\n".join(t_parts) + foot_t
     body = '<div style="max-width:600px;color:#191b18">' + "".join(h_parts) + foot_h + "</div>"
     headers = [{"Name": "List-Unsubscribe", "Value": f"<{unsub}>"}, {"Name": "List-Unsubscribe-Post", "Value": "List-Unsubscribe=One-Click"}]
