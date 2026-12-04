@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "meetings": [
   {
    "body": "boza",
@@ -26,6 +26,72 @@
    ]
   },
   {
+   "body": "council",
+   "label": "Town Council",
+   "date": "2026-12-08",
+   "time": "6:00pm",
+   "agenda": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_12082026-2313",
+   "title": "View the Tuesday, December 8, 2026 Town Council Meeting Agenda",
+   "deadline": null,
+   "email": null,
+   "public_comment": true,
+   "items": [
+    {
+     "case": null,
+     "tms": null,
+     "title": "First Reading: An Ordinance providing for an amendment to the Oakland Plantation Planned Development District Ordinance (Ord. No. 04014, as amended), by amending the PD Zoning Map to incorporate 87 Townhouse Units on a 6-acre tract of land. (Ord. No. 26054) Planning Commission recommended denial. Planning Committee made no recommendation. September 23, 2026 Planning Commission Meeting Minutes November 2, 2026 Planning Committee Meeting Minutes November 30, 2026 Planning Committee Meeting Minutes",
+     "address": null,
+     "kind": "Ordinance",
+     "request": "",
+     "status": null,
+     "property": "addr-oakland-plantation-pd"
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Request for a waiver of the one year waiting period for submittal of a request to rezone 210 Klink Lane.",
+     "address": null,
+     "kind": "Discussion",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Final Reading: An Ordinance providing for the annexation of two parcels forming an aggregate of 0.99-acre parcels located at 1437 and 1439 Venning Road, depicted on a plat recorded by the Charleston County ROD Office in Plat Book EB, Page 772. (Ord. No. 26042) Planning Committee recommended approval. The applicant has requested deferral.",
+     "address": null,
+     "kind": "Ordinance",
+     "request": "",
+     "status": null,
+     "property": "tms-560-00-00-044"
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Final Reading: An Ordinance to zone R-1, Residential District, two parcels forming an aggregate of 0.99-acre parcels located at 1437 and 1439 Venning Road. (Ord. No. 26043) Planning Commission recommended approval. Planning Committee recommended approval. The applicant has requested deferral.",
+     "address": null,
+     "kind": "Ordinance",
+     "request": "",
+     "status": null,
+     "property": "tms-560-12-00-054",
+     "lat": 32.80823,
+     "lng": -79.834223
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Final Reading: An Ordinance providing for an amendment to the Belle Hall Planned Development District Ordinance by adding Commercial Recreation as an additional permitted use for an approximately 6.86 acre parcel of land located at 496 La Mesa Road. (Ord. No. 26061) Planning Commission recommended approval; Planning Committee recommended approval.",
+     "address": null,
+     "kind": "Ordinance",
+     "request": "",
+     "status": null,
+     "property": "tms-556-00-00-193",
+     "lat": 32.841037,
+     "lng": -79.860661
+    }
+   ]
+  },
+  {
    "body": "pc",
    "label": "Planning Commission",
    "date": "2026-12-09",
@@ -42,7 +108,7 @@
      "title": "418 Whilden Street",
      "address": null,
      "kind": "Public Hearing",
-     "request": "Request to rezone NC-2, Neighborhood Commercial District 2.",
+     "request": "Request to rezone NC-1, Neighborhood Commercial District 1.",
      "status": null,
      "lat": 32.789133,
      "lng": -79.876497
@@ -53,7 +119,7 @@
      "title": "798 Dupre Lane",
      "address": null,
      "kind": "Public Hearing",
-     "request": "Request to rezone NC-1, Neighborhood Commercial District 1.",
+     "request": "Request to rezone OP-1, O\ufb03ce Professional District 1.",
      "status": null,
      "lat": 32.818635,
      "lng": -79.861437
@@ -142,6 +208,24 @@
      "status": null,
      "lat": 32.818757,
      "lng": -79.862773
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Other Business",
+     "address": null,
+     "kind": "Discussion",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "2026 Development Agreement Report",
+     "address": null,
+     "kind": "Discussion",
+     "request": "",
+     "status": null
     }
    ]
   },

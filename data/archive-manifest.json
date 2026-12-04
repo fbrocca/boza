@@ -795,6 +795,14 @@
 "status": 200,
 "type": "application/pdf"
 },
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_12082026-2313": {
+"bytes": 146000,
+"fetched": "2026-12-04",
+"key": "docs/17/17e11ebc09639455e0bd00aad8c3b21623abab55063e2310949431555c21096b.pdf",
+"sha256": "17e11ebc09639455e0bd00aad8c3b21623abab55063e2310949431555c21096b",
+"status": 200,
+"type": "application/pdf"
+},
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_12092026-2310": {
 "bytes": 210018,
 "fetched": "2026-11-25",
