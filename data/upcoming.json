@@ -19,7 +19,9 @@
      "address": null,
      "kind": "Appeal",
      "request": "Case A-02-2026 Appeal of the Zoning Administrator\u2019s determination that the proposed use of the property does not require a zoning permit or review under the Town\u2019s provisions for changes in principal use.",
-     "status": null
+     "status": null,
+     "lat": 32.792082,
+     "lng": -79.869333
     }
    ]
   },
@@ -49,9 +51,12 @@
      "tms": null,
      "title": "Request for a waiver of the one year waiting period for submittal of a request to rezone 210 Klink Lane.",
      "address": null,
-     "kind": "Discussion",
+     "kind": "Waiver",
      "request": "",
-     "status": null
+     "status": null,
+     "property": "tms-532-01-00-147",
+     "lat": 32.790061,
+     "lng": -79.875707
     },
     {
      "case": null,
@@ -107,7 +112,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone NC-1, Neighborhood Commercial District 1.",
-     "status": null
+     "status": null,
+     "lat": 32.789133,
+     "lng": -79.876497
     },
     {
      "case": "R-32-26",
@@ -116,7 +123,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone OP-1, O\ufb03ce Professional District 1.",
-     "status": null
+     "status": null,
+     "lat": 32.818635,
+     "lng": -79.861437
     },
     {
      "case": "R-33-26",
@@ -125,7 +134,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone CC, Community Conservation District a 1.62-acre portion of the subject parcel.",
-     "status": null
+     "status": null,
+     "lat": 32.846532,
+     "lng": -79.830096
     },
     {
      "case": null,
@@ -197,7 +208,9 @@
      "address": null,
      "kind": "Sketch Plan",
      "request": "Request to create two lots on 1.06 acres. Subject Parcel is zoned R-1 Residential District.",
-     "status": null
+     "status": null,
+     "lat": 32.818757,
+     "lng": -79.862773
     },
     {
      "case": null,

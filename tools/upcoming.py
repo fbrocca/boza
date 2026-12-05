@@ -7,7 +7,8 @@ Agendas go up about a week ahead. For each board we take meetings dated today
 or later that have no minutes yet, read the agenda PDF (pdftotext -layout),
 and keep the zoning items: case number, address / TMS, request. Items are put
 on the map from our own properties (same case or TMS) or else the county
-parcel layer. Committee and Council agendas keep only zoning-related items.
+parcel layer. Committee and Council agendas keep zoning-related items, waivers, and Town
+real-estate items (lease, easement, sale, purchase) that name an address or TMS.
 Nothing beyond the public agenda text is stored.
 """
 import datetime
@@ -37,6 +38,7 @@ BODIES = [  # key, AgendaCenter category, label, section header inside a combine
 CASE = re.compile(r"\b(SP|[AVSR])\s?[-–]\s?(\d{1,3})\s?[-–]\s?(\d{2,4})\b")
 TMS = re.compile(r"TMS\s*(?:No\.?|#)?\s*#?\s*(\d{3})-?(\d{2})-?(\d{2})-?(\d{3})")
 MARK = re.compile(r"^\s{0,14}(\d{1,2}|[a-z])\.\s+(\S.*)$")
+ADDR = re.compile(r"\b(\d{1,5})\s+(?:[NSEW]\.?\s+)?([A-Z][a-z]+)\b(?=[A-Za-z .]*\b(?:Street|St|Road|Rd|Drive|Dr|Avenue|Ave|Lane|Ln|Boulevard|Blvd|Highway|Hwy|Court|Ct|Way|Circle|Cir|Place|Pl|Trail|Parkway|Pkwy|Cove|Row|Terrace)\b)")
 SECTION = re.compile(r"^\s{0,6}[A-Z]\.\s+(\S.*)$")
 JUNK = re.compile(r"Title VI|accessib|Telephone|legaldept|languages other|Civil\s*Rights|related statutes|"
                   r"meetings are conducted|provided in|please contact|Page \d+ of \d+|www\.tompsc|"
@@ -53,6 +55,9 @@ NOISE = re.compile(r"^(staff\s*report|public correspondence|correspondence|exten
 STATUS = re.compile(r"\b(WITHDRAWN(?: BY STAFF)?|REQUEST FOR DEFERRAL|DEFERRED)\b", re.I)
 ZONING = re.compile(r"zoning|\bzone\b|rezon|planned development|\bPD\b|annex|sketch plan|land use|chapter 156|"
                     r"subdivision|density|\b[RV]-\d{1,3}-\d{2}", re.I)
+# Town real-estate actions on Council/committee agendas (leases, easements, sales, purchases, deeds),
+# kept only when they name an address or TMS so they can go on a property.
+REAL_ESTATE = re.compile(r"\b(lease|easement|convey|quitclaim|deed|purchase|acqui\w+|sale of|donation|right[- ]of[- ]way)\b", re.I)
 TIME = re.compile(r"\b(\d{1,2}:\d{2}\s*[ap]\.?\s*m\.?)", re.I)
 DEADLINE = re.compile(r"(?:no later than|received after)\s+(?:the end of business,?\s*)?(?:[\d:]+\s*[AP]\.?M\.?,?\s*)?"
                       r"(?:on\s+)?((?:Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day,?\s+[A-Za-z]+\s+\d{1,2}(?:st|nd|rd|th)?,?\s+\d{4})",
@@ -136,7 +141,8 @@ def parse_item(b, body):
     text = " ".join(lines)
     if BOILER.match(lines[0]) or re.search(r"staff approval|minutes|public comment", b["section"], re.I):
         return None
-    if body in ("pcom", "council") and not ZONING.search(text):
+    real_estate = bool(REAL_ESTATE.search(text) and (ADDR.search(text) or TMS.search(text)))
+    if body in ("pcom", "council") and not ZONING.search(text) and not real_estate:
         return None
     status = None
     st = STATUS.search(text)
@@ -177,6 +183,10 @@ def parse_item(b, body):
             cm.group(1) if cm else "", {"hdpc": "Historic review", "drb": "Design review"}.get(body))
     if body in ("pcom", "council") and re.search(r"ordinance|reading", text, re.I):
         kind = "Ordinance"
+    if body in ("pcom", "council") and re.search(r"waiv\w* (?:of )?the (?:one|1)[- ]year", text, re.I):
+        kind = "Waiver"
+    elif body in ("pcom", "council") and real_estate and not ZONING.search(text):
+        kind = "Real estate"
     if not kind and not case and not tms:
         kind = "Discussion"
     if body in ("pcom", "council"):
@@ -200,6 +210,15 @@ def locate(items):
             n = re.sub(r"\s+(PD|Planned Development.*)$", "", p.get("name") or p["address"]).strip()
             if len(n) >= 8 and not re.match(r"^\d", n):
                 names.append((n.lower(), p))
+    # Street addresses ("210 Klink Lane"), for items with no case or TMS: house number plus the first
+    # word of the street, as plan.js does; used only when it points to exactly one property.
+    key = lambda a: (lambda m: f"{m.group(1)} {m.group(2).lower()}" if m else None)(ADDR.search(a or ""))
+    by_addr = {}
+    for p in props:
+        k = key(p["address"])
+        if k:
+            by_addr.setdefault(k, set()).add(p["id"])
+    by_id = {p["id"]: p for p in props}
     need = []
     for it in items:
         p = by_case.get(it["case"]) or by_tms.get(it["tms"])
@@ -208,6 +227,10 @@ def locate(items):
         if not p and not it["tms"]:
             hay = (it["title"] + " " + it["request"]).lower()
             p = next((q for n, q in names if n in hay), None)
+        if not p and not it["tms"] and not it["case"]:
+            ids = {pid for m in ADDR.finditer(it["title"] + " " + it["request"])
+                   for pid in by_addr.get(f"{m.group(1)} {m.group(2).lower()}", ())}
+            p = by_id[next(iter(ids))] if len(ids) == 1 else None
         if p:
             it["property"] = p["id"]
             if p.get("lat"):
