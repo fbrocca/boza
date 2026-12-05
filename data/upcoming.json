@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "meetings": [
   {
    "body": "boza",
@@ -19,9 +19,7 @@
      "address": null,
      "kind": "Appeal",
      "request": "Case A-02-2026 Appeal of the Zoning Administrator\u2019s determination that the proposed use of the property does not require a zoning permit or review under the Town\u2019s provisions for changes in principal use.",
-     "status": null,
-     "lat": 32.792082,
-     "lng": -79.869333
+     "status": null
     }
    ]
   },
@@ -109,9 +107,7 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone NC-1, Neighborhood Commercial District 1.",
-     "status": null,
-     "lat": 32.789133,
-     "lng": -79.876497
+     "status": null
     },
     {
      "case": "R-32-26",
@@ -120,9 +116,7 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone OP-1, O\ufb03ce Professional District 1.",
-     "status": null,
-     "lat": 32.818635,
-     "lng": -79.861437
+     "status": null
     },
     {
      "case": "R-33-26",
@@ -131,9 +125,7 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone CC, Community Conservation District a 1.62-acre portion of the subject parcel.",
-     "status": null,
-     "lat": 32.846532,
-     "lng": -79.830096
+     "status": null
     },
     {
      "case": null,
@@ -205,9 +197,7 @@
      "address": null,
      "kind": "Sketch Plan",
      "request": "Request to create two lots on 1.06 acres. Subject Parcel is zoned R-1 Residential District.",
-     "status": null,
-     "lat": 32.818757,
-     "lng": -79.862773
+     "status": null
     },
     {
      "case": null,
