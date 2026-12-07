@@ -50,19 +50,50 @@
     fetch('data/upcoming.json').then((r) => (r.ok ? r.json() : { meetings: [] })).catch(() => ({ meetings: [] })),
     slug ? fetch('data/neighborhood-shapes.json').then((r) => r.json()).catch(() => ({})) : Promise.resolve({}),
     slug ? fetch('data/faq.json').then((r) => (r.ok ? r.json() : null)).catch(() => null) : Promise.resolve(null),
-  ]).then(([{ properties }, nb, up, shapes, faq]) => {
+    fetch('data/market-summary.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),  // tools/market_summary.py
+  ]).then(([{ properties }, nb, up, shapes, faq, market]) => {
     const rows = [];
     for (const p of properties) for (const c of p.cases) rows.push({ p, c, hood: nb.assign[p.id] });
     const town = Object.fromEntries(MEASURES.map((m) => [m.key, measure(rows, m)]));
     const today = new Date().toISOString().slice(0, 10);
     const meetings = (up.meetings || []).filter((m) => m.date >= today);
-    if (!slug) return renderIndex(nb, rows, town);
+    if (!slug) return renderIndex(nb, rows, town, market);
     const h = nb.hoods.find((x) => x.slug === slug);
     if (!h) { $('hood').innerHTML = '<section class="h-head"><h1>Not found</h1><p><a href="n/">All neighborhoods</a></p></section>'; return; }
-    renderHood(h, rows.filter((x) => x.hood === slug), town, meetings, shapes[slug] || [], nb, faq && faq.hoods[slug]);
+    renderHood(h, rows.filter((x) => x.hood === slug), town, meetings, shapes[slug] || [], nb, faq && faq.hoods[slug], market);
   }).catch((e) => {
     $('hood').innerHTML = `<section class="h-head"><h1>Couldn't load the data</h1><p class="muted">${esc(e.message)}</p></section>`;
   });
+
+  // ---------- home sales (data/market-summary.json, from county property records) ----------
+  const usd = (n) => (n >= 1e6 ? `$${(n / 1e6).toFixed(n >= 1e7 ? 1 : 2)}M` : `$${Math.round(n / 1000)}K`);
+  function marketHtml(s, market, place) {
+    if (!s) return '';
+    const y = s.year;
+    const tiles = y ? `<div class="h-tiles">
+        <div class="h-tile"><span class="h-tile-label">Single-family sales, ${y.year}</span><b>${y.n}</b><span class="h-tile-sub">Median ${usd(y.median)} · average ${usd(y.mean)}</span></div>
+        <div class="h-tile"><span class="h-tile-label">Median lot</span><b>${y.acres ? y.acres.toFixed(2) : '–'}<small> ac</small></b><span class="h-tile-sub">${y.acres ? `${Math.round(y.acres * 43560).toLocaleString('en-US')} sq ft · $${y.per_lot_sqft}/sq ft of lot` : ''}</span></div>
+        ${y.to_appraisal ? `<div class="h-tile"><span class="h-tile-label">Sale vs county appraisal</span><b>${y.to_appraisal.toFixed(2)}×</b><span class="h-tile-sub">${y.above_appraisal} of ${y.with_appraisal} sold above appraisal</span></div>` : ''}
+      </div>` : '';
+    const types = Object.entries(s.types).map(([k, v]) => `<li><span class="h-li-main">${esc(k)}</span><span class="h-li-sub">${v.n} sale${v.n === 1 ? '' : 's'} · median ${usd(v.median)}</span></li>`).join('');
+    const max = Math.max(...s.years.map((r) => r[2]));
+    const years = s.years.map(([yr, n, med]) => `<tr><th>${yr}</th><td class="bar"><span style="width:${Math.round(100 * med / max)}%"></span></td><td class="n">${usd(med)}</td><td class="n muted">${n}</td></tr>`).join('');
+    const g = s.growth;
+    const recentRows = s.recent.map((r) => `<li><span class="h-li-main">${r.href ? `<a href="${esc(r.href)}">${esc(r.address)}</a>` : esc(r.address)} · ${usd(r.price)}</span>
+        <span class="h-li-sub">${esc(r.type)} · ${esc(new Date(r.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }))}${r.acres ? ` · ${r.acres.toFixed(2)} ac` : ''}</span></li>`).join('');
+    return `<section class="h-section h-market">
+        <h2>Home sales</h2>
+        ${tiles}
+        ${types ? `<h3>Last 12 months by type</h3><ul class="h-list compact">${types}</ul>` : ''}
+        <h3>Median single-family price by year</h3>
+        <table class="h-years"><tbody>${years}</tbody></table>
+        ${g ? `<p class="h-note"><b>${g.median}% a year</b>: median price change for ${g.n} homes in ${esc(place)} that sold before 2012 and again since 2017 (middle half ${g.low}% to ${g.high}%). Includes homes that were renovated or rebuilt in between.</p>` : ''}
+        ${s.streets && s.streets.length ? `<h3>By street since 2023</h3><ul class="h-list compact">${s.streets.map(([st, n, med]) => `<li><span class="h-li-main">${esc(st)}</span><span class="h-li-sub">${n} sales · median ${usd(med)}</span></li>`).join('')}</ul>` : ''}
+        <h3>Latest sales</h3>
+        <ul class="h-list">${recentRows}</ul>
+        <p class="h-note">${esc(market.note)} Updated ${esc(market.updated || '')}.</p>
+      </section>`;
+  }
 
   function inside(lng, lat, rings) {
     let hit = false;
@@ -74,7 +105,7 @@
   }
 
   // ---------- one neighborhood ----------
-  function renderHood(h, rows, town, meetings, rings, nb, raised) {
+  function renderHood(h, rows, town, meetings, rings, nb, raised, market) {
     document.title = `${h.name} · The Zoning Record`;
     const main = rows.filter((x) => !minor(x.c));
     const first = main.reduce((a, x) => ((x.c.first || x.c.date) < a ? (x.c.first || x.c.date) : a), '9999');
@@ -145,6 +176,7 @@
         <h2>Latest decisions</h2>
         ${recent(main)}
       </section>
+      ${marketHtml(market && market.hoods[h.slug], market, h.name)}
 
       <p class="h-foot">
         <button type="button" class="linklike" data-report="hood-${esc(h.slug)}" data-report-label="Neighborhood: ${esc(h.name)}">Report an error</button>
@@ -236,7 +268,7 @@
   }
 
   // ---------- index ----------
-  function renderIndex(nb, rows, town) {
+  function renderIndex(nb, rows, town, market) {
     const list = nb.hoods.filter((h) => h.page);
     const dev = rows.filter((x) => devType(x.c));
     const card = (h) => {
@@ -262,6 +294,7 @@
         ${stackChart(dev, DEV, (x) => devType(x.c).key, 'Development approvals per year by type')}
         <p class="h-note">Counts of approvals. Lots and units appear on each case where the minutes state them.</p>
       </section>
+      ${marketHtml(market && market.town, market, 'Mount Pleasant')}
       <section class="h-section">
         <h2>Find a neighborhood</h2>
         <input class="input" id="hq" type="search" placeholder="Search" autocomplete="off">
