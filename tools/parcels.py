@@ -11,6 +11,7 @@ at its pin (reverse geocode), used to label cases the minutes don't address.
 """
 import json
 import os
+import re
 import sys
 import urllib.parse
 import urllib.request
@@ -102,10 +103,27 @@ def main(out_path, *case_paths):
     cache = json.load(open(out_path)) if os.path.exists(out_path) else {}
     tms = sorted({t for c in cases for t in tms_of(c)} - set(cache))
     print(f"{len(tms)} parcels to fetch ({len(cache)} cached)")
+    # A malformed parcel number read from the minutes made the county service reject the whole query
+    # (400 "Failed to execute query") and stopped the monthly rebuild on 2026-12-05. Query only
+    # well-formed numbers, and if a batch still fails, retry one by one and skip the ones that fail.
+    bad = [t for t in tms if not re.fullmatch(r"\d{3}-?\d{2}-?\d{2}-?\d{3}", t)]
+    if bad:
+        print(f"skipping malformed parcel numbers: {bad}")
+        tms = [t for t in tms if t not in bad]
+
+    def fetch_safe(pids):
+        try:
+            return fetch(pids)
+        except Exception as e:
+            if len(pids) == 1:
+                print(f"  parcel {pids[0]} not fetched: {e}")
+                return []
+            return [f for p in pids for f in fetch_safe([p])]
+
     for i in range(0, len(tms), 80):
         chunk = tms[i:i + 80]
         got = {}
-        for f in fetch([t.replace("-", "") for t in chunk]):
+        for f in fetch_safe([t.replace("-", "") for t in chunk]):
             rings = [r for r in f["geometry"]["rings"] if len(r) > 2]
             if not rings:
                 continue
