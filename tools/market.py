@@ -35,12 +35,12 @@ def q(f):
     return ("SDE.P_POLY_PARCEL." if f in ("PID", "ACRES_CAL") else "SDE.CAMA.") + f
 
 
-def call(url, params, tries=4):
+def call(url, params, tries=2):
     body = urllib.parse.urlencode({**params, "f": "json"}).encode()
     for i in range(tries):
         try:
             req = urllib.request.Request(url, data=body, headers={"User-Agent": "The Zoning Record (+https://zoningrecord.com/)"})
-            with urllib.request.urlopen(req, timeout=120) as r:
+            with urllib.request.urlopen(req, timeout=45) as r:
                 d = json.load(r)
             if "error" in d:
                 raise RuntimeError(d["error"])
@@ -119,15 +119,22 @@ def main():
     pts = [pt for r in json.load(open(os.path.join(DATA, "town-boundary.json")))["rings"] for pt in r]
     x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts)
     y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
-    step, town_ok, cells = 0.02, True, 0
+    # The county often refuses connections from GitHub; give the town pass 15 minutes and keep earlier data
+    # for whatever it can't reach (the next run tries again).
+    step, town_ok, cells, missed = 0.02, True, 0, 0
+    budget = time.time() + 15 * 60
     x = x0
     while x < x1:
         y = y0
         while y < y1:
+            if time.time() > budget:
+                town_ok, missed = False, missed + 1
+                y += step
+                continue
             feats = query(envelope=f"{x},{y},{min(x + step, x1)},{min(y + step, y1)}")
             cells += 1
             if feats is None:
-                town_ok = False
+                town_ok, missed = False, missed + 1
             for f in feats or []:
                 pid = str(f["attributes"].get(q("PID")) or "")[:10]
                 if pid in town_pids:
@@ -135,8 +142,12 @@ def main():
             time.sleep(0.5)
             y += step
         x += step
-    print(f"town: {cells} rectangles queried")
+    print(f"town: {cells} rectangles queried, {missed} not reached")
+    hood_budget = time.time() + 20 * 60
     for hood, rings in sorted(shapes.items()):
+        if time.time() > hood_budget:  # out of time: keep this neighborhood's earlier data
+            failed.append(hood)
+            continue
         feats = query(rings)
         if feats is None:
             failed.append(hood)
