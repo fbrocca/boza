@@ -74,7 +74,14 @@ jobs:
             echo "No changes."
           else
             git commit -m "Update map data and upcoming agendas ($(date -u +%Y-%m-%d))"
-            git push
+            # main may have moved during a long run (the monthly rebuild takes about an hour): replay this
+            # data commit on top of it, keeping this run's data files where both changed, and retry.
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep $((i * 10))
+            done
+            echo "could not push the data update"; exit 1
           fi
 
   build:
