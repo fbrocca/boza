@@ -2323,6 +2323,15 @@
    "quality": "address point"
   }
  },
+ "1200 Two Island": {
+  "census": {
+   "lat": 32.831667,
+   "lng": -79.822645,
+   "matched": "1200 TWO ISLAND CT, MOUNT PLEASANT, SC, 29466",
+   "quality": "non_exact"
+  },
+  "county": null
+ },
  "1209 Venning Rd": {
   "census": {
    "lat": 32.818884,
@@ -6277,6 +6286,20 @@
   "census": null,
   "county": null
  },
+ "212 King St": {
+  "census": {
+   "lat": 32.784833,
+   "lng": -79.875575,
+   "matched": "212 KING ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "exact"
+  },
+  "county": {
+   "lat": 32.785101,
+   "lng": -79.875509,
+   "matched": "212 KING ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "address point"
+  }
+ },
  "212 King Street": {
   "census": {
    "lat": 32.784833,
@@ -7476,6 +7499,20 @@
    "lat": 32.787342,
    "lng": -79.877588,
    "matched": "242 BENNETT ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "address point"
+  }
+ },
+ "242 Middle St": {
+  "census": {
+   "lat": 32.778383,
+   "lng": -79.868285,
+   "matched": "242 MIDDLE ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "exact"
+  },
+  "county": {
+   "lat": 32.778369,
+   "lng": -79.867832,
+   "matched": "242 MIDDLE ST, MOUNT PLEASANT, SC, 29464",
    "quality": "address point"
   }
  },
@@ -10343,6 +10380,20 @@
    "quality": "address point"
   }
  },
+ "416 Church St": {
+  "census": {
+   "lat": 32.78849,
+   "lng": -79.877661,
+   "matched": "416 CHURCH ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "exact"
+  },
+  "county": {
+   "lat": 32.788719,
+   "lng": -79.877741,
+   "matched": "416 CHURCH ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "address point"
+  }
+ },
  "416 Church Street": {
   "census": {
    "lat": 32.78849,
@@ -11417,6 +11468,10 @@
    "quality": "address point"
   }
  },
+ "54 Smoke & Vape Signage": {
+  "census": null,
+  "county": null
+ },
  "545 Belle Station Blvd": {
   "census": {
    "lat": 32.842242,
@@ -11637,6 +11692,20 @@
    "lat": 32.785812,
    "lng": -79.867908,
    "matched": "603 ATLANTIC ST, MOUNT PLEASANT, SC, 29464",
+   "quality": "address point"
+  }
+ },
+ "603 Royall Ave": {
+  "census": {
+   "lat": 32.78275,
+   "lng": -79.869582,
+   "matched": "603 ROYALL AVE, MOUNT PLEASANT, SC, 29464",
+   "quality": "exact"
+  },
+  "county": {
+   "lat": 32.78259,
+   "lng": -79.869659,
+   "matched": "603 ROYALL AV, MOUNT PLEASANT, SC, 29464",
    "quality": "address point"
   }
  },

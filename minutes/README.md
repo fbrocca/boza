@@ -1,6 +1,6 @@
 # Board of Zoning Appeals minutes
 
-104 sets of minutes from the Town of Mount Pleasant, SC [Agenda Center](https://sc-mountpleasant2.civicplus.com/AgendaCenter), 2017 to 2026. Updated 2026-11-05.
+104 sets of minutes from the Town of Mount Pleasant, SC [Agenda Center](https://sc-mountpleasant2.civicplus.com/AgendaCenter), 2017 to 2026. Updated 2026-12-07.
 
 Files are named by meeting date. Machine-readable index: [`index.csv`](index.csv). Canceled meetings have no minutes.
 
@@ -9,6 +9,7 @@ Files are named by meeting date. Machine-readable index: [`index.csv`](index.csv
 
 | Meeting | Minutes | Source |
 |---|---|---|
+| 2026-12-07 | Canceled | [agenda](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_12072026-2298) |
 | 2026-09-28 | [PDF](2026-09-28.pdf) | [Town minutes](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_09282026-2265) / [agenda](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_09282026-2265) |
 | 2026-08-31 | [PDF](2026-08-31.pdf) | [Town minutes](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_08312026-2249) / [agenda](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_08312026-2249) |
 | 2026-07-27 | [PDF](2026-07-27.pdf) | [Town minutes](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_07272026-2224) / [agenda](https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_07272026-2224) |

@@ -1330,6 +1330,22 @@
   "split": false,
   "zoning_link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-134647"
  },
+ "517-04-00-106": {
+  "overlays": [
+   {
+    "name": "VSP-OD",
+    "link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-135369"
+   }
+  ],
+  "height": "55 Feet",
+  "height_note": "within 50 feet of residential 40 feet height applies see UCOD for details",
+  "flu": "Community Scale Commercial",
+  "zoning": [
+   "AB-1"
+  ],
+  "split": false,
+  "zoning_link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-134647"
+ },
  "517-04-00-268": {
   "overlays": [],
   "height": "35 Feet, if in Flood Zone 40 Feet",
@@ -5922,6 +5938,27 @@
   "height": "45 Feet",
   "height_note": "within 50 feet of residential 40 feet height applies see UCOD for details",
   "flu": "Community Scale Commercial",
+  "zoning": [
+   "AB-1"
+  ],
+  "split": false,
+  "zoning_link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-134647"
+ },
+ "532-02-00-032": {
+  "overlays": [
+   {
+    "name": "NP-OD",
+    "label": "Old Mount Pleasant",
+    "link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-135175"
+   },
+   {
+    "name": "VSP-OD",
+    "link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-135369"
+   }
+  ],
+  "height": "45 Feet",
+  "height_note": "within 50 feet of residential 40 feet height applies see UCOD for details",
+  "flu": "Mixed Neighborhood",
   "zoning": [
    "AB-1"
   ],
@@ -13878,6 +13915,17 @@
   ],
   "split": false,
   "zoning_link": "https://codelibrary.amlegal.com/codes/mtpleasantsc/latest/mpleasant_sc/0-0-0-134647"
+ },
+ "558-00-00-304": {
+  "overlays": [],
+  "height": "35 Feet, if in Flood Zone 40 Feet",
+  "height_note": "35 Feet unless in Flood Zone, then 40 Feet",
+  "flu": "Community Scale Commercial",
+  "zoning": [
+   "PD"
+  ],
+  "split": false,
+  "zoning_link": null
  },
  "558-00-00-340": {
   "overlays": [],
