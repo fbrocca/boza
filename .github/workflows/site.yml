@@ -44,6 +44,8 @@ jobs:
           python3 tools/neighborhoods.py
           python3 tools/faq_build.py
       - name: Upcoming agendas and meeting videos
+        timeout-minutes: 45   # a slow county service must not hold up agendas, alerts and the deploy
+        continue-on-error: true
         run: |
           python3 tools/upcoming.py
           python3 tools/market.py || echo "county sales lookup failed; keeping data/market.json"
