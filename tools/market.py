@@ -69,13 +69,13 @@ def main():
     except (OSError, ValueError, KeyError):
         prev = {}
     out, failed = dict(prev), []
-    def query(rings):
-        """Every parcel intersecting the outline with a market sale since SINCE; None if the county failed."""
-        geom = json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}})
+    def query(rings=None, envelope=None):
+        """Every parcel intersecting the outline (or envelope) with a market sale since SINCE; None if the county failed."""
+        geom = json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}}) if rings else envelope
         feats, offset = [], 0
         while True:  # the service caps each answer; page until it says there is no more
             d = call(LAYER + "/query", {"where": f"{q('SALE_PRICE')} >= 1000 AND {q('DOC_DATE')} >= DATE '{SINCE}'",
-                                        "geometry": geom, "geometryType": "esriGeometryPolygon", "inSR": 4326,
+                                        "geometry": geom, "geometryType": "esriGeometryPolygon" if rings else "esriGeometryEnvelope", "inSR": 4326,
                                         "spatialRel": "esriSpatialRelIntersects", "outFields": ",".join(fields),
                                         "returnGeometry": "false", "orderByFields": q("PID"),
                                         "resultOffset": offset, "resultRecordCount": 1000})
@@ -111,13 +111,31 @@ def main():
             rec["sales"] = sorted(rec["sales"] + [sale])
         out[t] = rec
 
-    # Town-wide first (Town of Mount Pleasant boundary, data/town-boundary.json; holes are unincorporated
-    # pockets); then each neighborhood outline sets the neighborhood.
-    town = json.load(open(os.path.join(DATA, "town-boundary.json")))["rings"]
-    feats = query(town)  # one polygon, so each unincorporated hole stays with the outline around it
-    town_ok = feats is not None
-    for f in feats or []:
-        keep(f, None, True)
+    # Town-wide first. Sending the county the whole Town boundary as one shape came back cut short (995
+    # parcels, no "more" flag), so ask in ~2 km rectangles over the town's extent and keep parcels on the
+    # Town's own list of zoned parcels (data/town-parcels.json, from its zoning layer: every parcel in town
+    # limits, unincorporated pockets excluded). Then each neighborhood outline sets the neighborhood.
+    town_pids = set(json.load(open(os.path.join(DATA, "town-parcels.json")))["pids"])
+    pts = [pt for r in json.load(open(os.path.join(DATA, "town-boundary.json")))["rings"] for pt in r]
+    x0, x1 = min(p[0] for p in pts), max(p[0] for p in pts)
+    y0, y1 = min(p[1] for p in pts), max(p[1] for p in pts)
+    step, town_ok, cells = 0.02, True, 0
+    x = x0
+    while x < x1:
+        y = y0
+        while y < y1:
+            feats = query(envelope=f"{x},{y},{min(x + step, x1)},{min(y + step, y1)}")
+            cells += 1
+            if feats is None:
+                town_ok = False
+            for f in feats or []:
+                pid = str(f["attributes"].get(q("PID")) or "")[:10]
+                if pid in town_pids:
+                    keep(f, None, True)
+            time.sleep(0.5)
+            y += step
+        x += step
+    print(f"town: {cells} rectangles queried")
     for hood, rings in sorted(shapes.items()):
         feats = query(rings)
         if feats is None:
