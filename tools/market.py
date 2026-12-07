@@ -81,10 +81,13 @@ def main():
                                         "resultOffset": offset, "resultRecordCount": 1000})
             if d is None:
                 return None
-            feats += d.get("features", [])
-            if not d.get("exceededTransferLimit") or not d.get("features"):
+            page = d.get("features", [])
+            feats += page
+            # Keep paging while pages come back full: this service doesn't always set exceededTransferLimit
+            # (the first town-wide run stopped at 995 parcels).
+            if not page or (len(page) < 1000 and not d.get("exceededTransferLimit")):
                 return feats
-            offset += len(d["features"])
+            offset += len(page)
 
     def keep(f, hood, in_town):
         a = {k.split(".")[-1]: v for k, v in f["attributes"].items()}

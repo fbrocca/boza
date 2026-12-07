@@ -105,7 +105,9 @@ def main(site):
     props = load("properties.json", {"properties": []})["properties"]
     links = {p["tms"]: f"p/{prop_slug(p)}/" for p in props if p.get("tms")}
     today = datetime.date.today()
-    in_town = {t: r for t, r in parcels.items() if r.get("town")} or parcels
+    # Town-wide: inside the Town boundary, plus everything found inside a neighborhood outline (so a short
+    # or failed town query can't shrink the figures).
+    in_town = {t: r for t, r in parcels.items() if r.get("town") or (r.get("hood") and r.get("hood") != "other-areas")}
     hoods = collections.defaultdict(dict)
     for t, r in parcels.items():
         hoods[r.get("hood") or "other-areas"][t] = r
