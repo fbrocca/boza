@@ -46,6 +46,7 @@ jobs:
       - name: Upcoming agendas and meeting videos
         run: |
           python3 tools/upcoming.py
+          python3 tools/market.py || echo "county sales lookup failed; keeping data/market.json"
           python3 tools/videos.py || echo "video sources unavailable; keeping data/videos.json and data/video-moments.json"
       # Private archive of every Town document the record cites (tools/archive_docs.py). Temporary
       # credentials from an IAM role that only this repository's main branch can assume; no stored keys.
