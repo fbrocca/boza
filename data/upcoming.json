@@ -113,7 +113,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone NC-1, Neighborhood Commercial District 1.",
-     "status": null
+     "status": null,
+     "lat": 32.789133,
+     "lng": -79.876497
     },
     {
      "case": "R-32-26",
@@ -122,7 +124,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone OP-1, O\ufb03ce Professional District 1.",
-     "status": null
+     "status": null,
+     "lat": 32.818635,
+     "lng": -79.861437
     },
     {
      "case": "R-33-26",
@@ -131,7 +135,9 @@
      "address": null,
      "kind": "Public Hearing",
      "request": "Request to rezone CC, Community Conservation District a 1.62-acre portion of the subject parcel.",
-     "status": null
+     "status": null,
+     "lat": 32.846532,
+     "lng": -79.830096
     },
     {
      "case": null,
@@ -203,7 +209,9 @@
      "address": null,
      "kind": "Sketch Plan",
      "request": "Request to create two lots on 1.06 acres. Subject Parcel is zoned R-1 Residential District.",
-     "status": null
+     "status": null,
+     "lat": 32.818757,
+     "lng": -79.862773
     },
     {
      "case": null,
