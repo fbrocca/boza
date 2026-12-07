@@ -58,3 +58,15 @@ a.h-li-main:hover { color: var(--link); text-decoration: none; }
   .h-section { padding: 14px 0 6px; }
   .topbar { grid-template-columns: auto 1fr auto; }
 }
+
+/* Home sales */
+.h-market h3 { font: 500 11.5px var(--font-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted-foreground); margin: 22px 0 6px; }
+.h-market .h-tiles { margin-bottom: 4px; }
+.h-tile small { font-size: 18px; margin-left: 2px; }
+.h-years { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.h-years th { text-align: left; font: 12px var(--font-mono); color: var(--muted-foreground); width: 48px; padding: 3px 0; font-weight: 400; }
+.h-years td { padding: 3px 0; }
+.h-years .bar span { display: block; height: 10px; background: var(--accent-blue); }
+.h-years .n { text-align: right; font: 12.5px var(--font-mono); width: 76px; }
+.h-list.compact li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; }
+.h-list.compact .h-li-main { font-size: 15px; }

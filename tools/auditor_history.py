@@ -2,6 +2,7 @@
 October 2011), for parcels given on the command line or a neighborhood's parcels.
 
     python3 tools/auditor_history.py --hood old-village      # parcels in the record and in data/market.json
+    python3 tools/auditor_history.py --market                 # every parcel in data/market.json
     python3 tools/auditor_history.py 517-15-00-074 ...
 
 Site: https://prcweb.charlestoncounty.gov/ (search by parcel ID). It has no robots.txt and its legal
@@ -65,8 +66,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("tms", nargs="*")
     ap.add_argument("--hood")
+    ap.add_argument("--market", action="store_true", help="every parcel in data/market.json")
     args = ap.parse_args()
-    todo = args.tms or parcels_for(args.hood)
+    if args.market:
+        todo = sorted(json.load(open(os.path.join(DATA, "market.json")))["parcels"])
+    else:
+        todo = args.tms or parcels_for(args.hood)
     store = json.load(open(OUT)) if os.path.exists(OUT) else {}
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
     opener.addheaders = [("User-Agent", UA)]

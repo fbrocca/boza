@@ -2,7 +2,7 @@
 
     python3 tools/market.py
 
-For each neighborhood outline (data/neighborhood-shapes.json), asks Charleston County's ProVal parcel
+For the Town boundary (data/town-boundary.json) and each neighborhood outline (data/neighborhood-shapes.json), asks Charleston County's ProVal parcel
 map service (the same one tools/sales.py and the Plan page use) for every parcel inside it whose last
 recorded transfer was a market sale ($1,000 or more) since 2017, and writes data/market.json:
 
@@ -69,7 +69,8 @@ def main():
     except (OSError, ValueError, KeyError):
         prev = {}
     out, failed = dict(prev), []
-    for hood, rings in sorted(shapes.items()):
+    def query(rings):
+        """Every parcel intersecting the outline with a market sale since SINCE; None if the county failed."""
         geom = json.dumps({"rings": rings, "spatialReference": {"wkid": 4326}})
         feats, offset = [], 0
         while True:  # the service caps each answer; page until it says there is no more
@@ -79,37 +80,55 @@ def main():
                                         "returnGeometry": "false", "orderByFields": q("PID"),
                                         "resultOffset": offset, "resultRecordCount": 1000})
             if d is None:
-                break
+                return None
             feats += d.get("features", [])
             if not d.get("exceededTransferLimit") or not d.get("features"):
-                break
+                return feats
             offset += len(d["features"])
-        if d is None:
+
+    def keep(f, hood, in_town):
+        a = {k.split(".")[-1]: v for k, v in f["attributes"].items()}
+        pid = str(a.get("PID") or "")
+        if len(pid) < 10:
+            return
+        t = f"{pid[:3]}-{pid[3:5]}-{pid[5:7]}-{pid[7:]}"
+        sale = [day(a.get("DOC_DATE")), round(a["SALE_PRICE"]), a.get("DEED_BOOK_PAGE")]
+        rec = out.get(t, {"sales": []})
+        if hood or not rec.get("hood"):
+            rec["hood"] = hood or "other-areas"
+        if in_town:
+            rec["town"] = True
+        rec.update({"address": " ".join(str(x) for x in (a.get("PROP_ST_NO"), a.get("PROP_ST_NAME")) if x).strip(),
+                    "class": a.get("CLASS_CODE"), "acres": round(a["ACRES_CAL"], 3) if a.get("ACRES_CAL") else None,
+                    "appraisal": a.get("APPRAISAL"), "land": a.get("LAND_APPR"), "building": a.get("IMP_APPR")})
+        sizes = [a.get(s) for s in size_fields if isinstance(a.get(s), (int, float)) and a.get(s) > 0]
+        if sizes:
+            rec["size"] = max(sizes)
+        if sale[0] and sale not in rec["sales"]:
+            rec["sales"] = sorted(rec["sales"] + [sale])
+        out[t] = rec
+
+    # Town-wide first (Town of Mount Pleasant boundary, data/town-boundary.json; holes are unincorporated
+    # pockets); then each neighborhood outline sets the neighborhood.
+    town = json.load(open(os.path.join(DATA, "town-boundary.json")))["rings"]
+    feats = query(town)  # one polygon, so each unincorporated hole stays with the outline around it
+    town_ok = feats is not None
+    for f in feats or []:
+        keep(f, None, True)
+    for hood, rings in sorted(shapes.items()):
+        feats = query(rings)
+        if feats is None:
             failed.append(hood)
             continue
         for f in feats:
-            a = {k.split(".")[-1]: v for k, v in f["attributes"].items()}
-            pid = str(a.get("PID") or "")
-            if len(pid) < 10:
-                continue
-            t = f"{pid[:3]}-{pid[3:5]}-{pid[5:7]}-{pid[7:]}"
-            sale = [day(a.get("DOC_DATE")), round(a["SALE_PRICE"]), a.get("DEED_BOOK_PAGE")]
-            rec = out.get(t, {"sales": []})
-            rec.update({"hood": hood, "address": " ".join(str(x) for x in (a.get("PROP_ST_NO"), a.get("PROP_ST_NAME")) if x).strip(),
-                        "class": a.get("CLASS_CODE"), "acres": round(a["ACRES_CAL"], 3) if a.get("ACRES_CAL") else None,
-                        "appraisal": a.get("APPRAISAL"), "land": a.get("LAND_APPR"), "building": a.get("IMP_APPR")})
-            sizes = [a.get(s) for s in size_fields if isinstance(a.get(s), (int, float)) and a.get(s) > 0]
-            if sizes:
-                rec["size"] = max(sizes)
-            if sale[0] and sale not in rec["sales"]:
-                rec["sales"] = sorted(rec["sales"] + [sale])
-            out[t] = rec
+            keep(f, hood, False)
         time.sleep(1)
     with open(path, "w") as fh:
         json.dump({"updated": datetime.date.today().isoformat(), "fields": size_fields,
                    "parcels": dict(sorted(out.items()))}, fh, separators=(",", ":"))
     n = sum(len(r["sales"]) for r in out.values())
     print(f"market: {len(out)} parcels with a market sale since {SINCE}, {n} sales; "
+          f"{sum(1 for r in out.values() if r.get('town'))} inside the Town boundary" + ("" if town_ok else " (town query partly failed)") + "; "
           f"{len(shapes) - len(failed)} of {len(shapes)} neighborhoods queried" + (f"; failed: {failed}" if failed else ""))
 
 

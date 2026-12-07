@@ -211,6 +211,29 @@ class Links:
         return " · ".join(out)
 
 
+SALES = {}
+
+
+def sale_history(p):
+    """Market-price sales of one parcel, newest first: Auditor record cards (1987-2011), the county's latest sale,
+    and every sale tools/market.py has seen. Transfers under $1,000 (family, trusts, corrections) are left out."""
+    t = p.get("tms")
+    if not t:
+        return []
+    seen = {}
+    for d, pr, *_ in SALES.get("auditor", {}).get(t, []):
+        if d and pr and pr >= 1000:
+            seen[d] = pr
+    for d, pr, *_ in (SALES.get("market", {}).get(t) or {}).get("sales", []):
+        if d and pr and pr >= 1000:
+            seen[d] = pr
+    s = p.get("sale") or {}
+    for d, pr, *_ in s.get("history") or ([[s.get("date"), s.get("price")]] if s.get("date") else []):
+        if d and pr and pr >= 1000:
+            seen[d] = pr
+    return sorted(seen.items(), reverse=True)
+
+
 def property_pages(site, props, hoods, assign, links, meet_of):
     urls = []
     for p in props:
@@ -233,10 +256,13 @@ def property_pages(site, props, hoods, assign, links, meet_of):
             facts.append("Zoned " + E(", ".join(z)))
         if hood and hood.get("page"):
             facts.append(f'<a href="n/{E(hood["slug"])}/">{E(hood["name"])}</a>')
-        sale = p.get("sale") or {}
+        hist = sale_history(p)
         sale_html = ""
-        if sale.get("price") and not sale.get("nominal"):
-            sale_html = f'<p class="note">Last recorded sale: ${sale["price"]:,.0f}, {day(sale.get("date"), "%B %Y")} (Charleston County records).</p>'
+        if hist:
+            rows = "".join(f'<tr><th>{day(d, "%b %-d, %Y")}</th><td>${pr:,.0f}</td></tr>' for d, pr in hist)
+            sale_html = (f'<h2>Sale history</h2><table class="t"><thead><tr><th>Sale date</th><td>Price</td></tr></thead><tbody>{rows}</tbody></table>'
+                         '<p class="note">Recorded sales with a market price, from Charleston County property records and the Auditor&#39;s '
+                         'record cards (1987 to 2011). Sales between 2012 and the latest one may be missing.</p>')
         blocks = []
         for c in cases:
             f = c.get("facts") or {}
@@ -451,6 +477,8 @@ def main(site, root):
     links, meet_of = Links(), collections.defaultdict(list)
     urls = [(SITE, TODAY), (SITE + "map/", TODAY), (SITE + "plan.html", TODAY), (SITE + "n/", TODAY)]
     urls += [(f"{SITE}n/{h['slug']}/", TODAY) for h in nb["hoods"] if h.get("page")]
+    SALES["auditor"] = load("auditor-sales.json", {})
+    SALES["market"] = load("market.json", {}).get("parcels", {})
     urls += property_pages(site, props, hoods, nb.get("assign", {}), links, meet_of)
     urls += meeting_pages(site, meet_of, links)
     urls += guide_pages(site, props, faq, meet_of)
