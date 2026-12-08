@@ -275,7 +275,7 @@
      "address": null,
      "kind": "Historic review",
      "request": "Final Review for the removal of a previously approved pool and replacement with a new patio.",
-     "status": null,
+     "status": "withdrawn",
      "property": "tms-532-05-00-235",
      "lat": 32.784163,
      "lng": -79.873561
@@ -310,11 +310,23 @@
      "title": "102 Pitt St.",
      "address": null,
      "kind": "Historic review",
-     "request": "Final Review for the alteration of an existing historic business and replacement of front walkaway hardscaping. Staff Approvals",
+     "request": "Final Review for the alteration of an existing historic business and replacement of front walkaway hardscaping.",
      "status": null,
      "property": "tms-532-01-00-090",
      "lat": 32.787175,
      "lng": -79.876327
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-057",
+     "title": "328 Bennett St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the removal and replacement of sunroom and deck addition on the rear of the house with new sunroom and covered porch addition. Staff Approvals",
+     "status": null,
+     "property": "tms-532-01-00-057",
+     "lat": 32.786067,
+     "lng": -79.876308
     },
     {
      "case": null,
