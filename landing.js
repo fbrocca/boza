@@ -21,14 +21,15 @@
     e.preventDefault();
     const q = $('q').value.trim();
     track('landing/search', 'Landing search');
-    if (q && S.isAddress(q)) {
+    if (q && S.isAddress(q) && $('qMsg').dataset.q !== q) {
       // A street address must be one the Town knows: open it, offer the near matches, or say so.
       try { await S.load(); } catch (x) { location.href = `map/?q=${encodeURIComponent(q)}`; return; }
       const it = S.exact(q);
       if (it) return go(it);
       if (S.search(q).length) { $('q').focus(); sg.show('Several addresses match. Pick one.'); return; }
       track('landing/search-nomatch', 'Landing: address not found');
-      say(`No Mount Pleasant address matches “${q}”. Check the house number and street name.`);
+      say(`No Mount Pleasant address matches “${q}”. Check the house number and street name, or press Find again to search the case record.`);
+      $('qMsg').dataset.q = q;
       return;
     }
     location.href = q ? `map/?q=${encodeURIComponent(q)}` : 'map/';
