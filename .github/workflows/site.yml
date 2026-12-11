@@ -103,7 +103,7 @@ jobs:
           M=_site/mount-pleasant
           mkdir -p $M
           cp root/index.html root/404.html icons/favicon.ico _site/
-          cp -r index.html site.webmanifest icons landing.css landing.js pages.css map app.js style.css shared.js suggest.js follow.js plan.html plan.js plan.css hood.js hood.css vendor data $M/   # minutes PDFs are not published: pages link the Town's copy, S3 keeps ours
+          cp -r index.html site.webmanifest icons landing.css landing.js pages.css map app.js style.css shared.js suggest.js follow.js email plan.html plan.js plan.css hood.js hood.css vendor data $M/   # minutes PDFs are not published: pages link the Town's copy, S3 keeps ours
           python3 tools/hood_pages.py $M
           python3 tools/feeds.py $M
           python3 tools/landing_data.py $M
