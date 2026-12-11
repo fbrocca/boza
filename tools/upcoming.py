@@ -178,6 +178,8 @@ def parse_item(b, body):
     if not title and address:
         title, address = address, None
     request = clean(" ".join(rest))
+    # The last item before a new agenda section carries the section's heading ("Staff Approvals", "Adjourn", ...).
+    request = re.sub(r"\s*\b(Staff Approvals?|Draft Review of|Discussion of Items|Adjourn|Commission may enter|Board may enter|Executive Session)\b.*$", "", request).strip()
     if not kind:
         kind = {"V": "Variance", "A": "Appeal", "S": "Special exception", "R": "Rezoning / PD", "SP": "Sketch plan"}.get(
             cm.group(1) if cm else "", {"hdpc": "Historic review", "drb": "Design review"}.get(body))
@@ -189,6 +191,8 @@ def parse_item(b, body):
         kind = "Real estate"
     if not kind and not case and not tms:
         kind = "Discussion"
+    if body in ("hdpc", "drb") and request.startswith("Approved for"):  # listed under Staff Approvals: already decided
+        kind, status = "Staff approval", status or "Approved by staff"
     if body in ("pcom", "council"):
         title, request = clean(text), ""
         title = STATUS.sub("", title).strip()

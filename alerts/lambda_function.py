@@ -1,11 +1,15 @@
 """Alerts signup endpoint (AWS Lambda, Python 3.12, function URL).
 
-  POST {"email": ..., "hoods": ["old-village", ...] or ["all"], "website": ""}  -> subscribe; sends a confirmation email
+  POST {"email": ..., "follows": [{"type": "all"} | {"type": "hood", "slug", "name"} | {"type": "addr", "label", "lat", "lng"}],
+        "source": "home", "website": ""}                                       -> subscribe; sends a confirmation email
+       (older form {"hoods": ["old-village"] or ["all"]} still accepted)
   GET  ?a=confirm&t=<token>                                                       -> confirm the address
   GET  ?a=unsub&t=<token>                                                         -> unsubscribe (the record is deleted)
   POST ?a=unsub&t=<token>                                                         -> same, for one-click unsubscribe in mail apps
 
-Subscribers live in DynamoDB (TABLE), keyed by email. Nothing is sent to an address until it is confirmed
+Subscribers live in DynamoDB (TABLE), keyed by email. What they follow is a list of strings: "all",
+"hood:<slug>" or "addr:<lat>,<lng>|<label>" (an address and a quarter mile around it); records from before
+follows have "hoods" instead, which tools/send_alerts.py reads the same way. A new follow is added on confirm. Nothing is sent to an address until it is confirmed
 (double opt-in). If the confirmation email can't be sent (e.g. SES still in its sandbox), the record is
 marked and tools/send_alerts.py retries it daily. Deployed by hand from this file; see README "Alerts".
 """
@@ -27,6 +31,41 @@ db = boto3.resource("dynamodb").Table(TABLE)
 ses = boto3.client("sesv2")
 EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,255}\.[A-Za-z]{2,}$")
 SLUG_RE = re.compile(r"^[a-z0-9-]{1,60}$")
+SOURCE_RE = re.compile(r"^[a-z-]{1,20}$")
+
+
+def follow_key(f):
+    """A follow from the signup form as its stored string, or None if it isn't valid."""
+    if not isinstance(f, dict):
+        return None
+    t = f.get("type")
+    if t == "all":
+        return "all"
+    if t == "hood" and SLUG_RE.match(str(f.get("slug", ""))):
+        name = re.sub(r"[^\w .,'&-]", "", str(f.get("name") or ""))[:60]
+        return f"hood:{f['slug']}" + (f"|{name}" if name else "")
+    if t == "addr":
+        try:
+            lat, lng = float(f["lat"]), float(f["lng"])
+        except (KeyError, TypeError, ValueError):
+            return None
+        label = re.sub(r"[^\w .,'&#/-]", "", str(f.get("label") or ""))[:80].strip()
+        if label and 32.6 < lat < 33.2 and -80.2 < lng < -79.4:
+            return f"addr:{lat:.5f},{lng:.5f}|{label}"
+    return None
+
+
+def describe(follows):
+    """What a list of follows covers, in words."""
+    parts = []
+    for f in follows:
+        if f == "all":
+            return "all of Mount Pleasant"
+        if f.startswith("hood:"):
+            parts.append(f.split("|", 1)[1] if "|" in f else "a neighborhood")
+        elif f.startswith("addr:"):
+            parts.append(f.split("|", 1)[1] + " and a quarter mile around it")
+    return " and ".join(parts) or "all of Mount Pleasant"
 
 
 def page(title, body, status=200):
@@ -50,12 +89,12 @@ def parse_token(t):
         return None, None
 
 
-def send_confirm(email, tok, hoods):
+def send_confirm(email, tok, follows):
     link = f"{SELF}?a=confirm&t={token_for(email, tok)}"
-    where = "all of Mount Pleasant" if "all" in hoods else f"{len(hoods)} neighborhood{'s' if len(hoods) != 1 else ''}"
-    text = (f"Confirm your zoning alerts\n\nYou asked for an email when the Town of Mount Pleasant posts zoning items for {where}.\n"
+    where = describe(follows)
+    text = (f"Confirm your zoning alerts\n\nYou asked to follow zoning in {where}: an email when the Town posts an agenda item there, and a short brief on Fridays.\n"
             f"Confirm here: {link}\n\nIf you didn't ask, ignore this email; nothing more will be sent.\n\nThe Zoning Record · {SITE}")
-    body = (f'<p style="font:16px/1.5 Georgia,serif">You asked for an email when the Town of Mount Pleasant posts zoning items for {html.escape(where)}.</p>'
+    body = (f'<p style="font:16px/1.5 Georgia,serif">You asked to follow zoning in {html.escape(where)}: an email when the Town posts an agenda item there, and a short brief on Fridays.</p>'
             f'<p><a href="{html.escape(link)}" style="background:#191b18;color:#f5f2ea;padding:10px 18px;text-decoration:none;font:500 15px sans-serif">Confirm alerts</a></p>'
             f'<p style="font:13px sans-serif;color:#74776f">If you didn\'t ask, ignore this email; nothing more will be sent.<br>The Zoning Record · <a href="{SITE}">{SITE}</a></p>')
     ses.send_email(FromEmailAddress=SENDER, Destination={"ToAddresses": [email]},
@@ -71,7 +110,12 @@ def subscribe(evt):
     if data.get("website"):  # honeypot field, invisible to people
         return {"statusCode": 200, "body": json.dumps({"ok": True})}
     email = str(data.get("email", "")).strip().lower()
-    hoods = [h for h in data.get("hoods") or [] if isinstance(h, str) and SLUG_RE.match(h)][:60] or ["all"]
+    follows = [k for k in (follow_key(f) for f in (data.get("follows") or [])[:3]) if k]
+    if not follows:  # older form: {"hoods": [...]}
+        hoods = [h for h in data.get("hoods") or [] if isinstance(h, str) and SLUG_RE.match(h)][:60]
+        follows = ["all"] if not hoods or "all" in hoods else [f"hood:{h}" for h in hoods]
+    source = str(data.get("source") or "")
+    source = source if SOURCE_RE.match(source) else "unknown"
     if not EMAIL_RE.match(email):
         return {"statusCode": 400, "body": json.dumps({"ok": False, "error": "Please enter a valid email address."})}
     now = int(time.time())
@@ -81,12 +125,14 @@ def subscribe(evt):
     tok = secrets.token_urlsafe(24)
     status = "sent"
     try:
-        send_confirm(email, tok, hoods)
+        send_confirm(email, tok, follows)
     except Exception:
         status = "unsent"
     db.update_item(Key={"email": email},
-                   UpdateExpression="SET pending_hoods = :h, tok = :t, confirm_sent = :n, confirm_status = :s, created = if_not_exists(created, :n), confirmed = if_not_exists(confirmed, :f)",
-                   ExpressionAttributeValues={":h": hoods, ":t": tok, ":n": now, ":s": status, ":f": False})
+                   UpdateExpression="SET pending_follows = :p, pending_source = :src, tok = :t, confirm_sent = :n, confirm_status = :s, "
+                                    "created = if_not_exists(created, :n), confirmed = if_not_exists(confirmed, :f), #src = if_not_exists(#src, :src)",
+                   ExpressionAttributeNames={"#src": "source"},
+                   ExpressionAttributeValues={":p": follows, ":src": source, ":t": tok, ":n": now, ":s": status, ":f": False})
     return {"statusCode": 200, "body": json.dumps({"ok": True})}
 
 
@@ -107,9 +153,19 @@ def lambda_handler(evt, ctx):
     if q.get("a") == "confirm":
         if not item:
             return page("Link expired", "This confirmation link is no longer valid. Sign up again from the map.", 404)
-        db.update_item(Key={"email": item["email"]}, UpdateExpression="SET confirmed = :t, hoods = :h, confirmed_at = :n",
-                       ExpressionAttributeValues={":t": True, ":h": item.get("pending_hoods") or ["all"], ":n": int(time.time())})
-        return page("You're subscribed", "You'll get an email when the Town posts zoning items for the areas you chose. Every email has a one-click unsubscribe link.")
+        had = list(item.get("follows") or [])
+        if not had and item.get("confirmed"):  # confirmed before follows existed
+            hoods = list(item.get("hoods") or ["all"])
+            had = ["all"] if "all" in hoods else [f"hood:{h}" for h in hoods]
+        new = list(item.get("pending_follows") or [])
+        if not new and item.get("pending_hoods"):
+            ph = list(item["pending_hoods"])
+            new = ["all"] if "all" in ph else [f"hood:{h}" for h in ph]
+        follows = list(dict.fromkeys(had + (new or ["all"])))[-20:]
+        db.update_item(Key={"email": item["email"]}, UpdateExpression="SET confirmed = :t, follows = :f, confirmed_at = :n REMOVE pending_follows, pending_hoods",
+                       ExpressionAttributeValues={":t": True, ":f": follows, ":n": int(time.time())})
+        return page("You're following", f"You'll get an email when the Town posts an agenda item in {html.escape(describe(new or ['all']))}, "
+                    "and a short brief on Fridays with what's coming up and what was decided. Every email has a one-click unsubscribe link.")
     if q.get("a") == "unsub":
         # A plain link click (GET) only asks: mail scanners open every link in an email, and must not
         # unsubscribe people. The button POSTs; mail apps' one-click unsubscribe POSTs directly.

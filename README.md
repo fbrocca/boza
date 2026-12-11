@@ -71,14 +71,19 @@ file and agenda the record cites is now copied to a private S3 bucket
 
 ## Alerts (`alerts/lambda_function.py`, `tools/send_alerts.py`)
 
-Email alerts when the Town posts zoning items for a neighborhood a subscriber chose (or all of Mount Pleasant).
+"Follow": email alerts for an address (and a quarter mile around it), a neighborhood, or all of Mount Pleasant.
+An email when the Town posts an agenda item near what someone follows, and a brief on Fridays with what's coming up
+and what was decided (outcomes added to the record that week, with the vote and one-line reason from the minutes).
 
-- **Signup:** the "Get alerts" dialog posts to an AWS Lambda function URL (`alerts/lambda_function.py`, deployed by
+- **Signup:** Follow buttons and inline forms (`follow.js`: map, address and property cards, neighborhood pages,
+  property pages, home page) post to an AWS Lambda function URL to an AWS Lambda function URL (`alerts/lambda_function.py`, deployed by
   hand; code in this repo). Subscribers are stored in DynamoDB `zoningrecord-alerts` (us-east-1), never in this repo.
+  Each subscriber has a list of follows and the place they signed up (`source`), to measure which placement works.
   Double opt-in: nothing is sent until the address is confirmed. One confirmation per address per 10 minutes; a
   hidden honeypot field drops bots. Unsubscribing deletes the record.
 - **Sending:** `tools/send_alerts.py` runs in the daily job after the agendas update. One email per subscriber with
-  only items they haven't been sent, via Amazon SES from `alerts@zoningrecord.com`, with a one-click unsubscribe
+  only items they haven't been sent; on Fridays the brief instead. Which outcomes are new is tracked in
+  `data/brief-state.json`. Emails go via Amazon SES from `alerts@zoningrecord.com`, with a one-click unsubscribe
   link and List-Unsubscribe headers. It also retries confirmations that couldn't be sent at signup.
 - **Credentials:** the job's IAM role (GitHub OIDC) may scan and update the table and send from that address only.
 
@@ -272,8 +277,8 @@ not coded yet: they show the automatic outcome until coded.
 
 `.github/workflows/site.yml` publishes the site to GitHub Pages on every push
 to `main`. Every day it refreshes posted agendas and meeting videos, sends alerts,
-archives new Town documents to S3, commits data changes and redeploys. On the 5th
-of each month it also downloads new minutes, checks every cited link, rebuilds the
+archives new Town documents to S3, commits data changes and redeploys. Every
+Thursday it also downloads new minutes (in time for Friday's brief), checks every cited link, rebuilds the
 data and regenerates the pages. Running it by hand from the Actions tab ("Update and
 publish" → Run workflow) does the full rebuild unless "rebuild" is unticked.
 

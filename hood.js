@@ -126,7 +126,8 @@
         <h1>${esc(h.name)}</h1>
         <p class="h-sub">${main.length} zoning ${main.length === 1 ? 'case' : 'cases'} since ${first.slice(0, 4)}</p>
         <div class="h-share">
-          <button class="btn btn-primary btn-sm" type="button" id="shareBtn">Share</button>
+          <button class="btn btn-primary btn-sm" type="button" data-follow="${esc(JSON.stringify({ type: 'hood', slug: h.slug, name: h.name }))}" data-source="hood">${window.MPFollow ? MPFollow.BELL : ''}Follow ${esc(h.name)}</button>
+          <button class="btn btn-outline btn-sm" type="button" id="shareBtn">Share</button>
           <a class="btn btn-outline btn-sm" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}" target="_blank" rel="noopener" data-track="hood/share-facebook">Facebook</a>
           <span class="muted small" id="shareMsg" aria-live="polite"></span>
         </div>
@@ -284,6 +285,8 @@
         <p class="eyebrow">Mount Pleasant</p>
         <h1>Neighborhoods</h1>
         <p class="h-sub">What's been filed, approved and coming up, in ${list.length} neighborhoods.</p>
+        <div class="h-share"><button class="btn btn-primary btn-sm" type="button" data-follow='{"type":"all"}' data-source="hoods-index">${window.MPFollow ? MPFollow.BELL : ''}Follow Mount Pleasant</button>
+          <span class="muted small">Agenda items and a Friday brief by email</span></div>
       </section>
       <section class="h-tiles">
         ${MEASURES.slice(0, 2).map((m) => `<div class="h-tile"><span class="h-tile-label">${esc(m.label)}</span><b>${pct(town[m.key].k, town[m.key].n)}%</b><span class="h-tile-sub">${town[m.key].k} of ${town[m.key].n}, 2017–2026</span></div>`).join('')}

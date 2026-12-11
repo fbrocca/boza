@@ -174,6 +174,7 @@ def shell(base, title, desc, url, body, ld=None, crumbs=None):
   <span>The Zoning Record · Mount Pleasant. Independent; not affiliated with the Town. Not legal advice. The Town's minutes are authoritative.</span>
   <span><a href="p/">Properties</a> · <a href="m/">Meetings</a> · <a href="g/">Guides</a> · <a href="feeds/meetings.ics">Calendar</a> · <a href="https://github.com/fbrocca/boza">Method and data</a></span>
 </div></footer>
+{'<script src="follow.js" defer></script>' if 'follow-inline' in body else ''}
 <script>window.goatcounter = {{ path: function () {{ return location.pathname; }} }};</script>
 <script data-goatcounter="https://fbrocca.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
@@ -234,6 +235,17 @@ def sale_history(p):
     return sorted(seen.items(), reverse=True)
 
 
+def follow_form(p):
+    """Inline Follow form (follow.js): this address and a quarter mile around it."""
+    f = {"type": "addr", "label": p["address"], "lat": p["lat"], "lng": p["lng"]} if p.get("lat") else {"type": "all"}
+    what = "this address" if p.get("lat") else "Mount Pleasant"
+    return f"""<form class="follow-inline" novalidate data-follow="{E(json.dumps(f))}" data-source="page">
+  <label for="followEmail"><b>Follow {what}.</b> An email if anything within a quarter mile goes on an agenda, plus a short brief on Fridays.</label>
+  <div class="f-row"><input id="followEmail" type="email" placeholder="you@example.com" autocomplete="email" required><input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp"><button type="submit">Follow</button></div>
+  <p class="follow-msg" aria-live="polite"></p>
+</form>"""
+
+
 def property_pages(site, props, hoods, assign, links, meet_of):
     urls = []
     for p in props:
@@ -292,6 +304,7 @@ def property_pages(site, props, hoods, assign, links, meet_of):
 <h1>{E(p['address'])}</h1>
 <p class="lede">{lead}</p>
 <p class="facts">{' · '.join(facts)}</p>
+{follow_form(p)}
 {sale_html}
 <p class="actions"><a class="btn" href="map/#{E(p['id'])}">Open on the map</a> <a href="plan.html?address={E(p['address'])}">Plan a request here</a></p>
 {''.join(blocks)}
