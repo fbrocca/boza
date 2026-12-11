@@ -123,3 +123,20 @@ sup a { font: 500 10px var(--mono); color: var(--marsh); text-decoration: none; 
   .method ol { grid-template-columns: 1fr; }
   .caption { flex-direction: column; gap: 4px; }
 }
+
+/* Follow (follow.js): inline form on the home page and property pages */
+.follow-inline { margin: 34px 0 0; max-width: 560px; }
+.doc .follow-inline { margin: 18px 0 26px; padding: 14px 16px; background: var(--paper-2); border-left: 3px solid var(--marsh); }
+.follow-inline label { display: block; font: 15px/1.45 var(--sans); color: var(--ink-2); margin-bottom: 8px; }
+.follow-inline label b { color: var(--ink); font-weight: 600; }
+.follow-inline .f-row { display: flex; border-bottom: 1.5px solid var(--ink); max-width: 460px; }
+.follow-inline input[type=email] { flex: 1; min-width: 0; border: 0; background: transparent; font: 17px var(--serif); padding: 7px 0; color: var(--ink); outline: 0; }
+.follow-inline input::placeholder { color: var(--ink-3); }
+.follow-inline button { border: 0; background: var(--ink); color: var(--paper); font: 500 13.5px var(--sans); padding: 0 16px; margin: 4px 0; cursor: pointer; }
+.follow-inline button:hover { background: var(--marsh); }
+.follow-inline button:disabled { opacity: .6; cursor: default; }
+.follow-inline .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+.follow-inline .follow-msg { margin: 8px 0 0; font-size: 13.5px; color: var(--marsh); min-height: 0; }
+.follow-inline .follow-msg:empty { display: none; }
+.follow-inline .follow-msg.err { color: var(--deny); }
+.follow-inline.done .f-row { display: none; }

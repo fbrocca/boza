@@ -163,8 +163,14 @@ a.badge:hover { background: var(--accent); }
   .suggest { position: fixed; top: var(--topbar-h); left: 0; right: 0; min-width: 0; max-height: 60dvh; }
 }
 .topbar-right { justify-self: end; display: flex; align-items: center; gap: 10px; }
-.alerts-btn.icon-only { width: 36px; padding: 0; }
-.alerts-btn.icon-only span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+@media (max-width: 760px) {
+  .alerts-btn { width: 36px; padding: 0; }
+  .alerts-btn span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+}
+/* Follow (follow.js) */
+.follow-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 16px; padding: 12px 14px; background: var(--card); border-left: 3px solid var(--accent-blue); }
+.follow-dlg .f-what { margin: 2px 0 6px; }
+.follow-dlg .f-what .linklike { font-size: 13px; }
 
 /* ---------- Layout ---------- */
 .layout { display: grid; grid-template-columns: minmax(380px, 1fr) minmax(0, 1.2fr); height: calc(100dvh - var(--topbar-h)); }

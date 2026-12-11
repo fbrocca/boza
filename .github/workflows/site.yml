@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 11 5 * *"   # 5th of each month, 11:17 UTC: new minutes, full rebuild
+    - cron: "17 11 * * 4"   # Thursdays, 11:17 UTC: new minutes, full rebuild (in time for Friday's brief)
     - cron: "23 10 * * *"   # daily, 10:23 UTC: agendas posted for upcoming meetings
   workflow_dispatch:
     inputs:
@@ -34,8 +34,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -q requests boto3   # check_links, archive_docs, send_alerts
-      - name: Monthly rebuild from minutes
-        if: (github.event_name == 'workflow_dispatch' && inputs.rebuild) || github.event.schedule == '17 11 5 * *'
+      - name: Weekly rebuild from minutes
+        if: (github.event_name == 'workflow_dispatch' && inputs.rebuild) || github.event.schedule == '17 11 * * 4'
         run: |
           python3 tools/fetch_minutes.py
           python3 tools/agenda_docs.py
@@ -77,7 +77,7 @@ jobs:
             echo "No changes."
           else
             git commit -m "Update map data and upcoming agendas ($(date -u +%Y-%m-%d))"
-            # main may have moved during a long run (the monthly rebuild takes about an hour): replay this
+            # main may have moved during a long run (the weekly rebuild takes about an hour): replay this
             # data commit on top of it, keeping this run's data files where both changed, and retry.
             for i in 1 2 3; do
               git pull --rebase -X theirs origin main && git push && exit 0
@@ -103,7 +103,7 @@ jobs:
           M=_site/mount-pleasant
           mkdir -p $M
           cp root/index.html root/404.html icons/favicon.ico _site/
-          cp -r index.html site.webmanifest icons landing.css landing.js pages.css map app.js style.css shared.js suggest.js plan.html plan.js plan.css hood.js hood.css vendor data $M/   # minutes PDFs are not published: pages link the Town's copy, S3 keeps ours
+          cp -r index.html site.webmanifest icons landing.css landing.js pages.css map app.js style.css shared.js suggest.js follow.js plan.html plan.js plan.css hood.js hood.css vendor data $M/   # minutes PDFs are not published: pages link the Town's copy, S3 keeps ours
           python3 tools/hood_pages.py $M
           python3 tools/feeds.py $M
           python3 tools/landing_data.py $M

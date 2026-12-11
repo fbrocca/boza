@@ -574,6 +574,7 @@
         ${p.acres ? `<span class="badge badge-outline">${p.acres} acres</span>` : ''}
         <span class="badge badge-outline">${p.cases.length} ${p.cases.length === 1 ? 'case' : 'cases'}</span>
         ${p.lat ? `<a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=${p.lat},${p.lng}" target="_blank" rel="noopener">${ICON.ext}Google Maps</a>` : ''}
+        ${p.lat ? followBtn({ type: 'addr', label: p.address, lat: p.lat, lng: p.lng }, 'property', 'Follow') : followBtn({ type: 'all' }, 'property', 'Follow')}
       </div>
       ${saleHtml(p)}
       ${agendaBanner(p)}
@@ -584,7 +585,6 @@
         ${hoodLink(p)}
         <div class="detail-btns">
           <a class="btn btn-primary btn-sm" href="plan.html?address=${encodeURIComponent(p.address)}">Plan a request here</a>
-          <button class="btn btn-outline btn-sm" type="button" data-alerts="property" data-pid="${esc(p.id)}">Get alerts nearby</button>
           <a class="btn btn-ghost btn-sm" href="p/${propSlug(p)}/" data-track="property/permalink">Permanent page</a>
         </div>
         ${p.geo ? `<p class="geo-note">${esc(GEO_LABEL[p.geo] || p.geo)}</p>` : ''}
@@ -696,6 +696,8 @@
         <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lng}" target="_blank" rel="noopener">${ICON.ext}Google Maps</a>
       </div>
       <p class="addr-none">No zoning cases on this lot in the record: no variances, rezonings, or design or historic reviews since ${esc(String(propsMeta.first || '2017').slice(0, 4))}.</p>
+      <div class="follow-cta">${followBtn({ type: 'addr', label: a.label, lat: a.lat, lng: a.lng }, 'address', 'Follow this address')}
+        <span class="muted small">We'll email you if anything within a quarter mile goes on an agenda, plus a short brief on Fridays.</span></div>
       <div class="addr-zoning"></div>
       <p class="hood-link addr-hood" hidden></p>
       <h3 class="section-h">${near.length ? `Nearest cases <span class="muted small">within half a mile · ${near.length}</span>` : 'No cases within half a mile'}</h3>
@@ -705,7 +707,6 @@
       <div class="detail-actions">
         <div class="detail-btns">
           <a class="btn btn-primary btn-sm" href="plan.html?address=${encodeURIComponent(a.label)}">Plan a request here</a>
-          <button class="btn btn-outline btn-sm" type="button" data-alerts="address">Get alerts nearby</button>
         </div>
         <p class="geo-note">Address and location from the Town of Mount Pleasant address list. Zoning from the Town's zoning map.</p>
       </div>`;
@@ -742,7 +743,6 @@
         const el = box.querySelector('.addr-hood');
         el.innerHTML = `Neighborhood: ${h.page ? `<a href="n/${esc(h.slug)}/" data-track="hood/from-address">${esc(h.name)}</a> <span class="muted">· ${h.cases} cases</span>` : esc(h.name)}`;
         el.hidden = false;
-        box.querySelector('[data-alerts="address"]').dataset.hood = h.page ? h.slug : '';
       }).catch(() => {});
   }
   $('detail').addEventListener('click', (e) => {
@@ -906,50 +906,9 @@
   });
   $('back').addEventListener('click', closeDetail);
 
-  // ---------- Alerts: signup (alerts/lambda_function.py stores it and sends a confirmation email) ----------
-  const ALERTS_URL = 'https://f5lvprd64h7z6xbbsh42743zoe0hxagd.lambda-url.us-east-1.on.aws/';
-  const dlg = $('alertsDlg');
-  function fillHoods() {
-    const sel = $('alertsHood');
-    if (!hoods || sel.options.length > 1) return;
-    Object.values(hoods.bySlug).filter((h) => h.page).sort((a, b) => a.name.localeCompare(b.name))
-      .forEach((h) => sel.add(new Option(h.name, h.slug)));
-  }
-  document.addEventListener('click', (e) => {
-    const b = e.target.closest('[data-alerts]');
-    if (!b) return;
-    fillHoods();
-    $('alertsAsk').hidden = false;
-    $('alertsThanks').hidden = true;
-    $('alertsErr').hidden = true;
-    const slug = b.dataset.hood || (b.dataset.pid && hoods ? hoods.assign[b.dataset.pid] : null);
-    $('alertsHood').value = slug && hoods.bySlug[slug] && hoods.bySlug[slug].page ? slug : 'all';
-    track('alerts/open-' + b.dataset.alerts, 'Opened alerts (' + b.dataset.alerts + ')');
-    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
-    setTimeout(() => $('alertsEmail').focus(), 30);
-  });
-  $('alertsForm').addEventListener('submit', async (e) => {
-    e.preventDefault();
-    const email = $('alertsEmail').value.trim();
-    const err = (msg) => { $('alertsErr').textContent = msg; $('alertsErr').hidden = false; };
-    if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return err('Please enter a valid email address.');
-    $('alertsGo').disabled = true;
-    try {
-      const r = await fetch(ALERTS_URL, { method: 'POST', headers: { 'content-type': 'application/json' },
-        body: JSON.stringify({ email, hoods: [$('alertsHood').value], website: $('alertsWebsite').value }) });
-      const d = await r.json().catch(() => ({}));
-      if (!r.ok || !d.ok) return err(d.error || 'Something went wrong. Please try again in a minute.');
-      track('alerts/subscribe', 'Subscribed to alerts (' + $('alertsHood').value + ')');
-      $('alertsEmail').value = '';
-      $('alertsAsk').hidden = true;
-      $('alertsThanks').hidden = false;
-    } catch (x) {
-      err('Could not reach the alerts service. Please try again in a minute.');
-    } finally {
-      $('alertsGo').disabled = false;
-    }
-  });
-  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });  // click on backdrop
+  // ---------- Follow (follow.js): what a Follow button on this page follows ----------
+  const followAttr = (f, source) => `data-follow="${esc(JSON.stringify(f))}" data-source="${source}"`;
+  const followBtn = (f, source, text) => `<button class="btn btn-outline btn-sm follow-btn" type="button" ${followAttr(f, source)}>${window.MPFollow ? MPFollow.BELL : ''}${text}</button>`;
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (document.querySelector('dialog[open]')) return;  // the browser closes the dialog; keep the property open
