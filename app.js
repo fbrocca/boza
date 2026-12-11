@@ -67,6 +67,7 @@
   if (tester && /^[\w-]{1,30}$/.test(tester)) track('tester/' + tester.toLowerCase(), 'Tester link: ' + tester);
 
   let props = [];
+  let propsMeta = {};
   const byId = new Map();
   const markers = new Map();
   const texts = {};  // minutes text per property, data/minutes/<id>.json (tools/split_data.py)
@@ -392,7 +393,9 @@
   function renderList() {
     const el = $('results');
     if (!shown.length) {
-      el.innerHTML = '<li class="empty">No cases match. Try clearing the search or a filter.</li>';
+      el.innerHTML = window.MPSuggest && MPSuggest.isAddress($('q').value)
+        ? '<li class="empty">No cases at this address. Pick it from the suggestions under the search box to see its zoning and the nearest cases.</li>'
+        : '<li class="empty">No cases match. Try clearing the search or a filter.</li>';
       return;
     }
     el.innerHTML = shown.slice(0, LIMIT).map(({ p, cases }) => {
@@ -551,6 +554,7 @@
   function openProperty(id, { fly = true } = {}) {
     const p = byId.get(id);
     if (!p) return;
+    addrLayer.clearLayers();
     track('open-property', p.address);
     map.closePopup();
     setActive(id);
@@ -594,6 +598,7 @@
     history.replaceState(null, '', location.pathname + location.search + '#' + encodeURIComponent(id)); // absolute: the page has <base href="../">
   }
   function closeDetail() {
+    addrLayer.clearLayers();
     setActive(null);
     $('detailView').hidden = true;
     $('listView').hidden = false;
@@ -651,6 +656,135 @@
     const b = e.target.closest('button[data-open]');
     if (b) openProperty(b.dataset.open, { fly: false });
   });
+
+  // ---------- An address with no cases: where it is, its zoning, and the nearest cases ----------
+  const addrLayer = L.layerGroup().addTo(map);
+  const TOWN_Q = 'https://maps.tompsc.com/arcgis/rest/services/Parcel_Search_New';
+  const byPid = new Map(); // county parcel number (10 digits) → property with cases
+  let hoodShapes = null;
+  function metersBetween(a, b, c, d) {
+    const k = Math.PI / 180, x = (d - b) * k * Math.cos(((a + c) / 2) * k), y = (c - a) * k;
+    return Math.sqrt(x * x + y * y) * 6371000;
+  }
+  const farText = (m) => (m < 300 ? `${Math.round(m * 3.281 / 10) * 10} ft` : `${(m / 1609.34).toFixed(m < 1609 ? 2 : 1)} mi`);
+  function inRings(lat, lng, rings) {
+    let hit = false;
+    for (const ring of rings) for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+      const [xi, yi] = ring[i], [xj, yj] = ring[j];
+      if ((yi > lat) !== (yj > lat) && lng < (xj - xi) * (lat - yi) / (yj - yi) + xi) hit = !hit;
+    }
+    return hit;
+  }
+  function openAddress(a) {
+    track('open-address', 'Opened an address with no cases');
+    map.closePopup();
+    setActive(null);
+    paneOpenIfClosed();
+    $('listView').hidden = true;
+    $('detailView').hidden = false;
+    document.body.classList.remove('show-map');
+    syncMapToggle();
+    const near = props.filter((p) => p.lat).map((p) => ({ p, m: metersBetween(a.lat, a.lng, p.lat, p.lng) }))
+      .filter((x) => x.m < 805).sort((x, y) => x.m - y.m);
+    const latest = (p) => p.cases.slice().sort((x, y) => (y.date || '').localeCompare(x.date || ''))[0];
+    const tms = a.pids.slice(0, 3).map(MPSuggest.tmsOf);
+    $('detail').innerHTML = `
+      <h2>${esc(a.label)}</h2>
+      <div class="facts">
+        ${tms.map((t) => `<span class="badge badge-outline">TMS ${esc(t)}</span>`).join('')}${a.pids.length > 3 ? `<span class="badge badge-outline">+${a.pids.length - 3} unit parcels</span>` : ''}
+        ${a.out ? '<span class="badge badge-outline" title="Charleston County, not the Town. Town boards hear a case here only after annexation.">Outside town limits</span>' : ''}
+        <a class="btn btn-ghost btn-sm" href="https://www.google.com/maps/search/?api=1&query=${a.lat},${a.lng}" target="_blank" rel="noopener">${ICON.ext}Google Maps</a>
+      </div>
+      <p class="addr-none">No zoning cases on this lot in the record: no variances, rezonings, or design or historic reviews since ${esc(String(propsMeta.first || '2017').slice(0, 4))}.</p>
+      <div class="addr-zoning"></div>
+      <p class="hood-link addr-hood" hidden></p>
+      <h3 class="section-h">${near.length ? `Nearest cases <span class="muted small">within half a mile · ${near.length}</span>` : 'No cases within half a mile'}</h3>
+      ${near.length ? `<ul class="near-list">${near.slice(0, 6).map(({ p, m }) => { const c = latest(p); return `<li><button type="button" data-open-prop="${esc(p.id)}">
+        <span class="near-a">${esc(p.address)}</span><span class="near-d">${farText(m)}</span>
+        <span class="near-c">${esc(c.kind)} · ${esc(c.status)}${c.date ? ' · ' + esc(c.date.slice(0, 4)) : ''}${p.cases.length > 1 ? ` · ${p.cases.length} cases` : ''}</span></button></li>`; }).join('')}</ul>` : ''}
+      <div class="detail-actions">
+        <div class="detail-btns">
+          <a class="btn btn-primary btn-sm" href="plan.html?address=${encodeURIComponent(a.label)}">Plan a request here</a>
+          <button class="btn btn-outline btn-sm" type="button" data-alerts="address">Get alerts nearby</button>
+        </div>
+        <p class="geo-note">Address and location from the Town of Mount Pleasant address list. Zoning from the Town's zoning map.</p>
+      </div>`;
+    $('pane').scrollTop = 0;
+    addrLayer.clearLayers();
+    L.circleMarker([a.lat, a.lng], { radius: 8, color: '#fff', weight: 3, fillColor: '#191b18', fillOpacity: 1 }).addTo(addrLayer);
+    map.flyTo([a.lat, a.lng], Math.max(map.getZoom(), 17), { duration: 0.6 });
+    history.replaceState(null, '', location.pathname + location.search + '#addr=' + encodeURIComponent(a.label));
+    const box = $('detail');
+    const still = () => box.querySelector('h2') && box.querySelector('h2').textContent === a.label;
+    // Lot outline and zoning, live from the Town's map server (no owner fields are requested).
+    if (a.pids.length) {
+      const where = encodeURIComponent(`PID IN (${a.pids.slice(0, 8).map((x) => `'${x}'`).join(',')})`);
+      fetch(`${TOWN_Q}/MPSC_Base_New/MapServer/2/query?where=${where}&outFields=PID,ACRES_CAL&outSR=4326&f=json`).then((r) => r.json()).then((d) => {
+        if (!still()) return;
+        for (const f of d.features || []) L.polygon(f.geometry.rings.map((r) => r.map(([x, y]) => [y, x])), { color: '#191b18', weight: 2, fill: true, fillOpacity: 0.08, interactive: false }).addTo(addrLayer);
+        const acres = (d.features || []).reduce((t, f) => t + (f.attributes.ACRES_CAL || 0), 0);
+        if (acres && a.pids.length === 1) box.querySelector('.facts').insertAdjacentHTML('beforeend', `<span class="badge badge-outline">${acres.toFixed(2)} acres</span>`);
+      }).catch(() => {});
+      fetch(`${TOWN_Q}/MPSC_Zoning_New/MapServer/2/query?where=${encodeURIComponent(`PARCEL_ID='${a.pids[0]}'`)}&outFields=ZONINGVALU,SPLITZONED,LINK&returnGeometry=false&f=json`).then((r) => r.json()).then((d) => {
+        const z = (d.features || [])[0];
+        if (!still() || !z) return;
+        const v = z.attributes.ZONINGVALU, link = z.attributes.LINK;
+        box.querySelector('.addr-zoning').innerHTML = `<div class="facts"><span class="zoning-label">Zoning</span> ${link
+          ? `<a class="badge badge-outline" href="${esc(link)}" target="_blank" rel="noopener" title="Zoning district (Town of Mount Pleasant)">${esc(v)}</a>`
+          : `<span class="badge badge-outline">${esc(v)}</span>`}${z.attributes.SPLITZONED === 'Y' ? ' <span class="muted small">split zoned</span>' : ''}</div>`;
+      }).catch(() => {});
+    }
+    (hoodShapes ? Promise.resolve(hoodShapes) : fetch('data/neighborhood-shapes.json').then((r) => r.json()).then((d) => (hoodShapes = d)))
+      .then((shapes) => {
+        const slug = Object.keys(shapes).find((k) => inRings(a.lat, a.lng, shapes[k]));
+        const h = slug && hoods && hoods.bySlug[slug];
+        if (!still() || !h) return;
+        const el = box.querySelector('.addr-hood');
+        el.innerHTML = `Neighborhood: ${h.page ? `<a href="n/${esc(h.slug)}/" data-track="hood/from-address">${esc(h.name)}</a> <span class="muted">· ${h.cases} cases</span>` : esc(h.name)}`;
+        el.hidden = false;
+        box.querySelector('[data-alerts="address"]').dataset.hood = h.page ? h.slug : '';
+      }).catch(() => {});
+  }
+  $('detail').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-open-prop]');
+    if (b) openProperty(b.dataset.openProp);
+  });
+  // A picked suggestion: an address with cases opens the property, any other address gets the card above.
+  function pickAddress(it) {
+    if (it.kind === 'prop') return openProperty(it.id);
+    if (it.kind === 'street') {
+      $('q').value = MPSuggest.streetQuery(it.label);
+      track('suggest/street', 'Picked a street');
+      if (!$('detailView').hidden) closeDetail();
+      setTab('cases');
+      apply();
+      return;
+    }
+    track('suggest/address', 'Picked an address');
+    $('q').value = it.label;
+    const p = it.pids.map((x) => byPid.get(x)).find(Boolean);
+    if (p) openProperty(p.id); else openAddress(it);
+  }
+  function attachSuggest() {
+    if (!window.MPSuggest) return;
+    for (const p of props) for (const t of [p.tms, ...(p.other_tms || [])]) if (t) byPid.set(MPSuggest.pidOf(t), p);
+    const casesAt = (it) => { const p = it.pids && it.pids.map((x) => byPid.get(x)).find(Boolean); return p ? p.cases.length : 0; };
+    MPSuggest.attach($('q'), {
+      pick: pickAddress,
+      // Properties with cases whose address matches, listed first (the minutes' spelling, e.g. "1437 & 1439 Venning Road").
+      extra: (q) => {
+        const toks = MPSuggest.norm(q).split(' ').filter(Boolean);
+        if (!MPSuggest.isAddress(q)) return [];
+        return props.filter((p) => { const w = MPSuggest.norm(p.address).split(' '); return toks.every((t, i) => (i === 0 ? w[0] === t || w.includes(t) : w.some((x) => MPSuggest.hit(t, x)))); })
+          .slice(0, 3).map((p) => ({ kind: 'prop', label: p.address, id: p.id, n: p.cases.length,
+            dedupe: (it) => it.pids && it.pids.some((x) => byPid.get(x) === p) }));
+      },
+      sub: (it) => {
+        const n = it.kind === 'prop' ? it.n : it.kind === 'addr' ? casesAt(it) : 0;
+        return n ? `${n} ${n === 1 ? 'case' : 'cases'}` : '';
+      },
+    });
+  }
 
   // ---------- Desktop: collapse the list so the map goes full screen ----------
   // List and map start side by side; if the visitor collapses the list, that choice is remembered (per browser).
@@ -788,7 +922,7 @@
     $('alertsAsk').hidden = false;
     $('alertsThanks').hidden = true;
     $('alertsErr').hidden = true;
-    const slug = b.dataset.pid && hoods ? hoods.assign[b.dataset.pid] : null;
+    const slug = b.dataset.hood || (b.dataset.pid && hoods ? hoods.assign[b.dataset.pid] : null);
     $('alertsHood').value = slug && hoods.bySlug[slug] && hoods.bySlug[slug].page ? slug : 'all';
     track('alerts/open-' + b.dataset.alerts, 'Opened alerts (' + b.dataset.alerts + ')');
     if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
@@ -967,6 +1101,7 @@
   // ---------- Load ----------
   fetch('data/properties.json').then((r) => r.json()).then(({ meta, properties }) => {
     props = properties;
+    propsMeta = meta;
     for (const p of props) {
       byId.set(p.id, p);
       p._search = [p.address, p.name, p.tms, ...(p.other_tms || []),
@@ -1009,7 +1144,18 @@
     loadUpcoming();
     const hash = decodeURIComponent(location.hash.slice(1));
     const fromLanding = new URLSearchParams(location.search).get('q');
+    attachSuggest();
     if (hash && byId.has(hash)) openProperty(hash);
+    else if (hash.startsWith('addr=') && window.MPSuggest) {
+      // From the landing page or a shared link: #addr=100 Ann Edwards Lane
+      const label = hash.slice(5);
+      $('q').value = label;
+      MPSuggest.load().then(() => {
+        const it = MPSuggest.byLabel(label);
+        if (it) pickAddress(it);
+        else { setTab('cases'); apply(); }
+      }).catch(() => { setTab('cases'); apply(); });
+    }
     else if (fromLanding) {
       $('q').value = fromLanding;
       setTab('cases');

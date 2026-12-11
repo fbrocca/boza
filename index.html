@@ -49,6 +49,7 @@
       <form class="search" id="search" action="map/" role="search">
         <label for="q">Look up an address or case</label>
         <div class="field"><input id="q" name="q" type="search" placeholder="e.g. 100 Ann Edwards Lane" autocomplete="off"><button type="submit">Find</button></div>
+        <p class="search-msg" id="qMsg" role="alert" hidden></p>
         <p class="try">Try <a href="n/old-village/">Old Village</a> · <a href="map/?q=R-30-26">R-30-26</a> · <a href="map/?q=Coleman">Coleman Boulevard</a></p>
       </form>
     </div>
@@ -88,6 +89,7 @@
   </div>
 </footer>
 
+<script src="suggest.js"></script>
 <script src="landing.js"></script>
 <script>window.goatcounter = { path: function () { return location.pathname; } };</script>
 <script data-goatcounter="https://fbrocca.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
