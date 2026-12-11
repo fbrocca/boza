@@ -7,11 +7,30 @@
   const fmt = (n) => Number(n).toLocaleString('en-US');
   const today = new Date(); const iso = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
 
-  // Search: hand the query to the map, which opens the property when there's one match.
-  $('search').addEventListener('submit', (e) => {
+  // Search: suggestions from the Town's address list as you type. An address opens on the map;
+  // a street or a case number goes to the map's case list.
+  const S = window.MPSuggest;
+  const go = (it) => {
+    track('landing/suggest-' + it.kind, 'Landing: picked ' + it.kind);
+    location.href = it.kind === 'street' ? `map/?q=${encodeURIComponent(S.streetQuery(it.label))}` : `map/#addr=${encodeURIComponent(it.label)}`;
+  };
+  const sg = S.attach($('q'), { anchor: document.querySelector('#search .field'), pick: go });
+  const say = (msg) => { $('qMsg').textContent = msg; $('qMsg').hidden = !msg; };
+  $('q').addEventListener('input', () => say(''));
+  $('search').addEventListener('submit', async (e) => {
     e.preventDefault();
     const q = $('q').value.trim();
     track('landing/search', 'Landing search');
+    if (q && S.isAddress(q)) {
+      // A street address must be one the Town knows: open it, offer the near matches, or say so.
+      try { await S.load(); } catch (x) { location.href = `map/?q=${encodeURIComponent(q)}`; return; }
+      const it = S.exact(q);
+      if (it) return go(it);
+      if (S.search(q).length) { $('q').focus(); sg.show('Several addresses match. Pick one.'); return; }
+      track('landing/search-nomatch', 'Landing: address not found');
+      say(`No Mount Pleasant address matches “${q}”. Check the house number and street name.`);
+      return;
+    }
     location.href = q ? `map/?q=${encodeURIComponent(q)}` : 'map/';
   });
   document.addEventListener('click', (e) => {
