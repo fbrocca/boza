@@ -27,6 +27,10 @@ TABLE = os.environ["TABLE"]
 SENDER = os.environ["SENDER"]
 SITE = os.environ.get("SITE", "https://zoningrecord.com/mount-pleasant/")
 SELF = os.environ.get("SELF_URL", "")
+# Links in emails point to this page on the site (email/index.html), which POSTs here with f=json:
+# links to the sender's own domain, not to an AWS address, keep the emails out of spam folders.
+LINKS = SITE + "email/"
+JSON_MODE = False  # set per request
 db = boto3.resource("dynamodb").Table(TABLE)
 ses = boto3.client("sesv2")
 EMAIL_RE = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,255}\.[A-Za-z]{2,}$")
@@ -69,6 +73,9 @@ def describe(follows):
 
 
 def page(title, body, status=200):
+    if JSON_MODE:
+        return {"statusCode": status, "headers": {"Content-Type": "application/json"},
+                "body": json.dumps({"ok": status < 400, "title": title, "message": re.sub(r"<[^>]+>", "", body)})}
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)} · The Zoning Record</title>
 <style>body{{margin:0;background:#f5f2ea;color:#191b18;font:18px/1.5 Georgia,serif;display:grid;place-items:center;min-height:100vh;padding:0 16px}}
@@ -90,7 +97,7 @@ def parse_token(t):
 
 
 def send_confirm(email, tok, follows):
-    link = f"{SELF}?a=confirm&t={token_for(email, tok)}"
+    link = f"{LINKS}?a=confirm&t={token_for(email, tok)}"
     where = describe(follows)
     text = (f"Confirm your zoning alerts\n\nYou asked to follow zoning in {where}: an email when the Town posts an agenda item there, and a short brief on Fridays.\n"
             f"Confirm here: {link}\n\nIf you didn't ask, ignore this email; nothing more will be sent.\n\nThe Zoning Record · {SITE}")
@@ -145,9 +152,12 @@ def by_token(t):
 
 
 def lambda_handler(evt, ctx):
+    global JSON_MODE
     method = evt.get("requestContext", {}).get("http", {}).get("method", "GET")
     q = evt.get("queryStringParameters") or {}
-    if method == "POST" and q.get("a") != "unsub":  # one-click unsubscribe (RFC 8058) POSTs to the unsub link
+    JSON_MODE = q.get("f") == "json"  # from the site's email/ page
+    # POST without a=confirm/unsub is a signup; one-click unsubscribe (RFC 8058) POSTs to the unsub link.
+    if method == "POST" and q.get("a") not in ("unsub", "confirm"):
         return subscribe(evt)
     item = by_token(q.get("t"))
     if q.get("a") == "confirm":

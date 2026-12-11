@@ -33,6 +33,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 DATA = os.path.join(ROOT, "data")
 STATE = os.path.join(DATA, "brief-state.json")
 SITE = "https://zoningrecord.com/mount-pleasant/"
+LINKS = SITE + "email/"  # confirm and unsubscribe links: a page on the site (email/index.html), not the AWS address
 FN_URL = "https://f5lvprd64h7z6xbbsh42743zoe0hxagd.lambda-url.us-east-1.on.aws/"
 SENDER = "The Zoning Record <alerts@zoningrecord.com>"
 TABLE = "zoningrecord-alerts"
@@ -121,7 +122,9 @@ def wrap(parts_h, unsub, why):
 
 
 def headers(unsub):
-    return [{"Name": "List-Unsubscribe", "Value": f"<{unsub}>"}, {"Name": "List-Unsubscribe-Post", "Value": "List-Unsubscribe=One-Click"}]
+    """One-click unsubscribe (RFC 8058): mail apps POST to this URL, so it must be the function itself."""
+    one_click = unsub.replace(LINKS, FN_URL)
+    return [{"Name": "List-Unsubscribe", "Value": f"<{one_click}>"}, {"Name": "List-Unsubscribe-Post", "Value": "List-Unsubscribe=One-Click"}]
 
 
 def h2(text):
@@ -129,7 +132,7 @@ def h2(text):
 
 
 def confirm_email(email, tok, follows, names):
-    link = f"{FN_URL}?a=confirm&t={token(email, tok)}"
+    link = f"{LINKS}?a=confirm&t={token(email, tok)}"
     where = describe(follows, names)
     text = (f"Confirm your zoning alerts\n\nYou asked to follow zoning in {where}: an email when the Town posts an agenda item there, "
             f"and a short brief on Fridays.\nConfirm here: {link}\n\nIf you didn't ask, ignore this email; nothing more will be sent.\n\nThe Zoning Record · {SITE}")
@@ -156,7 +159,7 @@ def agenda_parts(groups):
 
 
 def alert_email(email, tok, groups, why):
-    unsub = f"{FN_URL}?a=unsub&t={token(email, tok)}"
+    unsub = f"{LINKS}?a=unsub&t={token(email, tok)}"
     n = sum(len(items) for _, items in groups)
     subject = f"{n} zoning item{'s' if n != 1 else ''} coming up near what you follow"
     if why == "all of Mount Pleasant":
@@ -167,7 +170,7 @@ def alert_email(email, tok, groups, why):
 
 
 def brief_email(email, tok, groups, decided, minor, why):
-    unsub = f"{FN_URL}?a=unsub&t={token(email, tok)}"
+    unsub = f"{LINKS}?a=unsub&t={token(email, tok)}"
     n_up = sum(len(items) for _, items in groups)
     bits = ([f"{len(decided)} decided"] if decided else []) + ([f"{n_up} coming up"] if n_up else [])
     subject = "Zoning this week: " + ", ".join(bits)

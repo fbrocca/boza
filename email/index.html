@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zoning alerts · The Zoning Record</title>
+<!-- Confirm and unsubscribe links in alert emails land here (links to the sender's own domain keep the
+     emails out of spam), and this page calls the alerts service (alerts/lambda_function.py). -->
+<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../landing.css">
+<style>
+  .em { max-width: 540px; margin: 0 auto; padding: 64px 16px; }
+  .em .rule { border-top: 3px solid var(--ink); padding-top: 18px; }
+  .em h1 { font: 500 36px/1.1 var(--serif); margin: 0 0 12px; letter-spacing: -.015em; }
+  .em p { font-size: 17px; color: var(--ink-2); margin: 0 0 18px; }
+  .em button { border: 0; background: var(--ink); color: var(--paper); font: 500 15px var(--sans); padding: 11px 20px; cursor: pointer; }
+  .em button:hover { background: var(--marsh); }
+  .em button:disabled { opacity: .6; cursor: default; }
+  .em .home { font-size: 14px; }
+  .em .home a { color: var(--marsh); }
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <a class="logo" href="../"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><path d="M8 8H56V56H8Z"/><path d="M8 30H56M30 8V56"/></g><path class="lot" d="M32 32H54V54H32Z" fill="#2e5b3f"/></svg><span>The Zoning Record</span><i>Mount Pleasant</i></a>
+</div></header>
+<main class="em"><div class="rule">
+  <h1 id="t">One moment…</h1>
+  <p id="m"></p>
+  <p><button type="button" id="go" hidden>Unsubscribe</button></p>
+  <p class="home"><a href="../">The Zoning Record · Mount Pleasant</a></p>
+</div></main>
+<script>
+(function () {
+  'use strict';
+  var API = 'https://f5lvprd64h7z6xbbsh42743zoe0hxagd.lambda-url.us-east-1.on.aws/';
+  var q = new URLSearchParams(location.search), a = q.get('a'), tok = q.get('t') || '';
+  var $ = function (id) { return document.getElementById(id); };
+  function show(title, msg) { $('t').textContent = title; $('m').textContent = msg || ''; }
+  function call() {
+    return fetch(API + '?a=' + encodeURIComponent(a) + '&t=' + encodeURIComponent(tok) + '&f=json', { method: 'POST' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { show(d.title, d.message); })
+      .catch(function () { show('Something went wrong', 'The alerts service could not be reached. Please try the link again in a minute.'); });
+  }
+  if (a === 'confirm' && tok) {
+    show('Confirming…', '');
+    call();
+  } else if (a === 'unsub' && tok) {
+    show('Unsubscribe from zoning alerts?', 'You will stop getting emails from The Zoning Record, and your address will be deleted.');
+    $('go').hidden = false;
+    $('go').addEventListener('click', function () { $('go').disabled = true; call().then(function () { $('go').hidden = true; }); });
+  } else {
+    show('Zoning alerts', 'This page confirms or cancels email alerts. Follow an address, a neighborhood or all of Mount Pleasant from the site.');
+  }
+})();
+</script>
+</body>
+</html>
