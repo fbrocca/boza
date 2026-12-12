@@ -1,5 +1,5 @@
 /* The Zoning Record: map app (map/index.html).
- * Data: data/properties.json  one entry per parcel; each has cases (Zoning Appeals,
+ * Data: data/props-lite.json (deploy) or data/properties.json  one entry per parcel; each has cases (Zoning Appeals,
  *                              planning or design review), each a timeline of hearings
  *       data/minutes/<id>.json  minutes text for one property, fetched on demand
  * Styles: style.css (paper, ink and marsh tokens shared with landing.css).
@@ -551,9 +551,19 @@
       </article>`;
   }
 
-  function openProperty(id, { fly = true } = {}) {
+  // The map loads data/props-lite.json; the full record (zoning, sale, case facts, documents)
+  // comes from data/prop/<id>.json the first time a property is opened.
+  function openProperty(id, opts) {
     const p = byId.get(id);
     if (!p) return;
+    if (p._full) return renderProperty(p, opts);
+    fetch(`data/prop/${encodeURIComponent(id)}.json`).then((r) => (r.ok ? r.json() : null))
+      .then((full) => { if (full) Object.assign(p, full); })
+      .catch(() => { /* render what the lite record has */ })
+      .finally(() => { p._full = true; renderProperty(p, opts); });
+  }
+  function renderProperty(p, { fly = true } = {}) {
+    const id = p.id;
     addrLayer.clearLayers();
     track('open-property', p.address);
     map.closePopup();
@@ -1058,10 +1068,14 @@
   }
 
   // ---------- Load ----------
-  fetch('data/properties.json').then((r) => r.json()).then(({ meta, properties }) => {
+  // props-lite.json is written at deploy (tools/split_data.py); a local checkout only has properties.json.
+  fetch('data/props-lite.json').then((r) => (r.ok ? r.json() : Promise.reject()))
+    .catch(() => fetch('data/properties.json').then((r) => r.json()).then((d) => { d.full = true; return d; }))
+    .then(({ meta, properties, full }) => {
     props = properties;
     propsMeta = meta;
     for (const p of props) {
+      if (full) p._full = true;
       byId.set(p.id, p);
       p._search = [p.address, p.name, p.tms, ...(p.other_tms || []),
         ...p.cases.flatMap((c) => [c.case, c.request, c.kind, c.status, ...c.events.map((e) => e.ord)])]

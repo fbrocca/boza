@@ -65,3 +65,13 @@
 .jump { display: flex; flex-wrap: wrap; gap: 4px 10px; font: 500 14px var(--mono); position: sticky; top: 0; background: var(--paper); padding: 10px 0; border-bottom: 1px solid var(--rule); z-index: 1; }
 .jump a { text-decoration: none; }
 .streets li { scroll-margin-top: 52px; }
+
+/* Phones: tap targets and a floor on label size */
+@media (max-width: 600px) {
+  .crumbs { font-size: 13px; }
+  .crumbs a { display: inline-block; padding: 10px 0; }
+  .ai span, .t thead th, .t thead td { font-size: 12px; }
+  .faq small { font-size: 13px; }
+  .hearings small { font-size: 14px; line-height: 2.6; }
+  .hearings small a { padding: 10px 0; }
+}

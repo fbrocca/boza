@@ -158,6 +158,7 @@
       if (e.key === 'ArrowDown') { e.preventDefault(); if (n) setActive((active + 1) % n); }
       else if (e.key === 'ArrowUp') { e.preventDefault(); if (n) setActive(active <= 0 ? n - 1 : active - 1); }
       else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); e.stopPropagation(); pick(active); }
+      else if (e.key === 'Enter') { clearTimeout(t); close(); } // the form's own submit takes it from here
       else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close(); }
       else if (e.key === 'Tab') close();
     });
