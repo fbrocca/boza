@@ -140,3 +140,25 @@ sup a { font: 500 10px var(--mono); color: var(--marsh); text-decoration: none; 
 .follow-inline .follow-msg:empty { display: none; }
 .follow-inline .follow-msg.err { color: var(--deny); }
 .follow-inline.done .f-row { display: none; }
+
+/* Phones: search and Follow on the first screen, tap targets near 44px */
+@media (max-width: 600px) {
+  .dateline { display: none; }
+  .hero { padding: 22px 0 32px; gap: 32px; }
+  .kicker { display: none; }
+  h1 { font-size: 34px; margin-bottom: 14px; }
+  .lede { font-size: 16.5px; line-height: 1.45; margin-bottom: 20px; }
+  .field input { font-size: 18px; }
+  .try { font-size: 14px; line-height: 2; margin-top: 6px; }
+  .try a { position: relative; }
+  .try a::after { content: ""; position: absolute; inset: -12px -3px; }
+  .follow-inline { margin-top: 22px; }
+  .follow-inline button { padding: 0 18px; min-height: 40px; }
+  .d-board { font-size: 12px; }
+  .docket-foot { font-size: 14px; }
+  .docket-foot a, .foot a { display: inline-block; padding: 10px 0; }
+  .foot { font-size: 14px; }
+  .docket li { position: relative; }
+  .docket li a::after { content: ""; position: absolute; inset: 0; }
+  nav a, .logo { padding: 10px 0; }
+}

@@ -70,3 +70,13 @@ a.h-li-main:hover { color: var(--link); text-decoration: none; }
 .h-years .n { text-align: right; font: 12.5px var(--font-mono); width: 76px; }
 .h-list.compact li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 6px 0; }
 .h-list.compact .h-li-main { font-size: 15px; }
+
+/* Phones: whole row is the tap target, small labels readable */
+@media (max-width: 760px) {
+  .h-list li { position: relative; }
+  .h-list li > a:first-child::after, .h-list li > .h-li-main > a::after { content: ""; position: absolute; inset: 0; }
+  .h-card span, .h-years th, .h-years .n { font-size: 13px; }
+  .h-market h3 { font-size: 12.5px; }
+  .h-foot, .hood-foot { font-size: 14px; }
+  .h-foot a, .hood-foot a { display: inline-block; padding: 10px 4px; }
+}
