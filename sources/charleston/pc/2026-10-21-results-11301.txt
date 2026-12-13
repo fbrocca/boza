@@ -1,0 +1,1390 @@
+                             CHARLESTON FIRE DEPARTMENT
+                                              Fire Marshal Division
+
+                       Permit Application & Plan Review Comments
+Project                                                             Project Status
+Name:       Maybank PUD concept plan                                Status:      Approved w/comments
+Address:    3298 Maybank Hwy                                        Received: July 27, 2026
+Type:       Site Plan Review                                        Reviewed: August 5, 2026
+Submittal: Revised submittal review                                 Revised plans required:     No
+Permit #:   PUD2026-000033                                          Written response required: No
+Project Contact                                                     Fire Plans Reviewer
+Name:       Andrew Todd-Burke                                       Name:        Rick Fluegge
+Company: Kimley-Horn and Associates                                 Title:       Deputy Fire Marshal
+Phone:                                                              Phone:       (843)724-5893
+Applicant’s Andrew.todd-burke@kimley-horn.com                       Reviewer’s fluegger@charleston-sc.gov
+Email:                                                              Email:
+
+ Thank you for your recent submittal. We look forward to working with you throughout this project in order to ensure
+ the safety of our citizens and our emergency responders.
+
+ The following items will need to be addressed as part to the TRC review process.
+ General:
+      1. Provide the construction type (SCBC), total square footage, stories above and below grade.
+      2. Provide the available fire flow at the site, measured at 20 PSI residual pressure, available for firefighting.
+      3. Indicate the required fire flow in accordance with an acceptable calculation method. Basic guidance may be
+           found in Appendix B of the SCFC. Flow rate reductions must be submitted for review and approval.
+      4. The required water supply for fire protection must be made available prior to combustible construction
+           material arrival at the site as required by SCFC 3313.1.
+      5. In the event the required fire department vehicle access roads is only 20’ in width, provide “No on street
+           parking” signs or an equivalent.
+      6. All residential dwellings associated supporting building systems (e.g. electrical services, fire-pump, fire-alarm,
+           HVAC units and ductwork, hot water heaters, etc.), and residential ancillary spaces within mixed-use
+           commercial buildings are prohibited below DFE and are not permitted to be dry floodproofed. Refer to
+           FEMA Technical Bulletin 3. For additional information, please contact Caroline Schnell, City of Charleston
+           Floodplain Management Manager. She can be reached at (843) 579-6481 or via e-mail at schnellc@charleston-
+           sc.gov.
+      7. Please coordinate with City GIS regarding the address for the property. Street address shall be posted in not
+           less than 4-inch letters/numbers (recommend 6 inch) in a manner that is plainly visible from the street or road
+           fronting the property as required by SCFC section 505.1. Address numbers shall be Arabic numbers or
+           alphabetical letters. Numbers shall not be spelled out. Individual suites or subdivision within the building shall
+           include the suite designation in a 4-inch minimum letter/number. Street marquees shall include the site
+           address.
+
+ Plan review by this office does not include a check of every item and does not relieve the owner, contractor, or designer
+ of meeting all code requirements. Issuance of a permit shall not be construed as authority to violate local, State, or Federal
+ rules or regulations. Work commencing prior to permitting may result in double permit fees and/or fines.
+
+
+
+
+           2 GEORGE ST, CHARLESTON, SOUTH CAROLINA 29401 • PHONE (843) 724-3429• FAX (843) 720-5857
+                                                        Version: 06/06/2018
+                       City of Charleston
+                        Department of Planning and Preservation
+                        William S. Cogswell, Jr., Mayor          Robert Summerfield, Director
+
+
+
+                                TECHNICAL REVIEW COMMITTEE COMMENTS
+
+
+To:              HLA, Inc.
+
+From:            Ana Harp, Senior Zoning Planner
+                 harpa@charleston-sc.gov
+
+Date:            August 6, 2026
+
+Re:              Maybank PUD
+                 Planned Unit Development – 3rd Rev
+
+TMS#:            2790000006, 008, 009, 0017, 288, 3130000047, 237
+
+City ID:         PUD2026-000033
+
+Comments:        Yes
+
+
+
+      Title Sheet:
+      1. Correct City ID# to read PUD2026-000033.
+
+      Site Survey/Existing Conditions:
+      1. Include width, ownership and maintenance of all rights-of-way on all plan sheets.
+          Response indicates that it has been added to the plans but I’m not sure where it is.
+      2. The legend includes grades for grand tree but none of the trees on the plan have the
+          corresponding grades. Revise as needed. .
+
+      Land Use Plan:
+      1. Show grand trees with species and size. Add the trees shown on Existing Conditions to
+         the Land Use Plan. Not shown as indicated on response to this comment. The trees
+         should be shown on all sheets of the PUD.
+
+      Sec. 4 – Zoning Criteria
+      1.01 – Commercial District (CD)
+      1. On dimensional standards table, change Charleston County Stormwater Manual to City
+          of Charleston Stormwater Manual as the Charleston County standards do not apply.
+
+      1.02 – Residential District (RD)
+      1. Add a note that on-street parking will be provided as required in the Zoning
+         Ordinance.
+
+           2 George Street · 3RD Floor · Charleston, South Carolina 29401 · Tel. (843) 724-3765
+Sec. 5 – Open Space
+1.03 – Conceptual Plan for Open Space
+1. Based on the Open Space exhibit, provide the acreage of Open Space and usable
+      Open Space required and provided to ensure the requirement is being met.
+
+Sec. 8 – Right-of-Way
+8.03 – Sidewalks
+1. Include verbiage that speaks to the “Johns Island Greenway” requirement for
+     providing sidewalks. State that the alignment shall be discussed with City staff
+     (Planning, T&T, Parks) at a later time. Keep in mind that a wider sidewalk is not what
+     is envisioned and it must be off the rights-of-way.
+
+Additional notes:
+1. PUD must be approved by Planning Commission and City Council after receiving TRC
+   approval.
+2. Additional comments may be provided upon review of future submittals and/or upon
+   review of the project by the Zoning Administrator.
+
+
+Subdivision Concept Plan Submittal:
+
+ *The plans submitted under the PUD document and for Concept Plan review are
+ different as the CP set does not include the County parcel 006. The plans must be
+ the same and parcel 006 must be included on all sheets. Revise as needed.
+
+Layout Plan
+ 1. Revise Title Block to include the name of this project.
+ 2. Purpose Note: Add the purpose note shown on the cover sheet and on the Layout
+    Plan.
+ 3. Land Use/Site Data Table - Provide the following information for the entire
+    subdivision: Land use area acreage (e.g. commercial acres, mixed-use, single-
+    family, multi-family, etc.), including % area per Zoning Ordinance requirements.
+    Total maximum number of lots, including HOA lots and if the alley will be its
+    own parcel. Total number of residential units for attached and detached single
+    family residential.
+ 4. Label easements as existing and proposed with description and width.
+ 5. Include the green line across the two pocket parks, plan southwest on the Open
+    Space plan, on the site plan legend
+ 6. For Concept Plan, show lots only. Do not include setbacks as they may be
+    confused with building footprints.
+ 7. Move cross-sections to a separate sheet. Reminder that on-street parking is
+    required and must be shown on the cross-sections.
+
+ Trails and Open Space
+ 1. Include the green line across the two pocket parks, plan southwest, on the stie plan
+     legend
+
+ Grading and Drainage Plan
+ 1. Refer to Engineering, Zoning and Stormwater comments.
+
+ Utility Plan
+ 1. Refer to Engineering, Zoning and Stormwater comments.
+     2 George Street · 3RD Floor · Charleston, South Carolina 29401 · Tel. (843) 724-3765
+Fire Protection Plan
+1. Provide information as requested by the Fire Marshal.
+
+Additional comments:
+1. Planning Commission must approve the Concept Plan prior to submitting for
+   Preliminary Plat and Road Construction Plans. The plans presented to PC must be
+   reviewed and approved by TRC at least two weeks prior to the PC monthly
+   meeting to allow time to provide the approved plans to the Planning
+   Commissioners in a timely manner.
+
+
+
+
+   2 George Street · 3RD Floor · Charleston, South Carolina 29401 · Tel. (843) 724-3765
+WILLIAM S. COGSWELL, JR.
+
+        MAYOR
+                                   City of Charleston                                ROBERT SUMMERFIELD
+
+                                                                                          DIRECTOR
+
+
+                    Department of Planning, Preservation and Sustainability
+                                   T E C HN IC A L R E V I E W C O M M IT T E E
+        Zoning Division Comments
+        August 6, 2026
+        Prepared by: Eric Schultz, #843.724.3790 or Schultze@charleston-sc.gov
+        Agenda Item #11 – Maybank Hwy/Fern Hill Dr., Maybank Hwy. PUD.
+        TMS #279-00-00-008.
+
+        Paperwork Only.
+        Section 5.
+           1.) Please make a reference to the project providing & building a segment
+               of the Johns Island Greenway Plan. Note that the applicant will
+               consult with the city ’s Mobility Planner as the g reenway may traverse
+               through the HOA lots with a public access easement during the plat
+               and road constr uction plan review process.
+           2.) Path should be a minimum of 8’ wide, may need to modify the
+               ‘east/west’ street cross -section.
+
+
+
+
+                           7 2 GEORGE STREET • CHARLESTON, SOUTH CAROLINA • 29401-3506
+           THE SITE PLAN MUST REFLECT THE PLAN APPROVED BY THE BZA -SD PHONE: (843) 724-3765 •
+                                                 FAX: (843) 724-3772
+              Department of Stormwater Management                                                                                             Page 1 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+
+Date: 8/5/26                                                                             Lewis, Alicia lewisa@charleston-sc.gov
+To:   Kimley-Horn                                                                 Project Name:          Maybank PUD
+        Andrew Todd-Burke Andrew.Todd-Burke@kimley-horn.com                       Project Type:          PUD and Concept Plan
+From: Ardurra                                                                     Project ID #:          PUD2026-000033
+      Jason Sesler jsesler@ardurra.com                                            TMS #:                 2790000017, -008, -009, -010, -288,
+cc:   City of Charleston                                                                                 3130000047, -237
+      Bucci, Ron buccir@charleston-sc.gov                                         Submittal Review #: 3rd Review – Comments provided
+      Yazgan, Yesim Yazgany@charleston-sc.gov
+
+*Comments provided for 1st Review Submittal (1) on 3/10/2026 for TRC meeting on 3/12/2026.
+** Comments provided for 2nd Review Submittal (2) on 5/26/2026 for TRC meeting on 5/28/2026.
+*** Comments provided for 3rd Review Submittal (3) on 8/5/2026 for TRC meeting on 8/6/2026.
+
+
+
+
+            SHEET /
+  #                                                   COMMENT                                               RESOLUTION/RESPONSE
+            PAGE #
+
+  1             ---         (1) While some specific comments have been provided, a          (1) Stormwater documentation has been revised and
+                            complete review cannot be performed until all required          resubmitted. A comprehensive Stormwater Memo has been
+                            forms, documentation and design in conformance with the         provided that includes updated hydrologic and hydraulic
+                            City of Charleston Stormwater Design Standards Manual           modeling, ICPR input/output files, revised drainage areas,
+                            (SWDSM) and TRC Procedure Manual are provided.                  updated curve number calculations, and supporting exhibits
+                                                                                            prepared in accordance with the 2025 City of Charleston
+                                                                                            Stormwater Design Standards Manual.
+                                                                                            (2)Acknowledged. No further action for PUD process. Specific
+                                                                                            comments will be added when appropriate.
+  2       Construction      (1) Provide a completed, original Construction Activity         (1) A completed Construction Activity Application (CAA) will be
+            Activity        Application (CAA) using the most current version provided in    submitted under separate cover using the current City of
+           Application      the City’s Stormwater Design Standards Manual (SWDSM). A        Charleston form prior to construction plan approval.
+             (CAA)          fillable form version is available at https://www.charleston-   (2) Acknowledged. No further action for PUD process.
+                            sc.gov/351/Stormwater-Design-Standards-Manual.
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                Page 2 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                   RESOLUTION/RESPONSE
+            PAGE #
+  3            CAA          (1) Provide stormwater plan review fee: $500.00 base fee plus       (1) The required stormwater plan review fee will be
+                            $200.00 per disturbed acre rounded up to the next whole             coordinated with the City of Charleston Stormwater
+                            acre (up to $5,000.00 maximum fee). Please reach out to the         Administrator based on the final disturbed acreage identified
+                            Stormwater Administrator to generate an invoice for this fee.       in the revised Stormwater Memo.
+                                                                                                (2) Provide receipt upon payment.
+                                                                                                (3) Still outstanding. The Stormwater Review Fee is different
+                                                                                                from the TRC review fee.
+ PUD Plan Set Comments
+  1      All Plan Sheets    (1) Please update labels of Stormwater Management Devices           (1) Stormwater Management Device labels have been updated
+                            to tie into the 2025 Stormwater Design Manual BMPs. If              throughout the plan set and stormwater memo to align with
+                            utilizing Wet Pond, change label to Wet Detention Pond. If          the 2025 City of Charleston Stormwater Design Standards
+                            the design is utilizing Bioretention, change label to               Manual.
+                            Bioretention Basin. If utilizing Infiltration Basin, change label   (2) Complied.
+                            to Infiltration Basin.
+  2                         (1) Ensure Stormwater BMP designs adhere to City 2025               (1) All proposed stormwater BMPs have been designed in
+                            Stormwater Design Manual and Low Impact Development in              accordance with the 2025 City of Charleston Stormwater
+                            Coastal South Carolina: A Planning and Design Guide.                Design Standards Manual and the Low Impact Development in
+                                                                                                Coastal South Carolina: A Planning and Design Guide.
+                                                                                                (2) Complied.
+  3       Survey Sheet      (1) Survey sheets need to include survey of Project Area of Lot     (1) Survey coverage has been expanded to include the full
+                            6 & Lot 7 of Charleston Real Estate.                                Project Area for Lot 6 and Lot 7 and is reflected on the
+                                                                                                updated survey sheets.
+
+                                                                                                A signed and sealed survey will be provided prior to plan
+                                                                                                approval.
+                                                                                                (2) Acknowledged.
+                                                                                                (3) Comment still open.
+  4      C3-00 (Grading     (1) Per Section 3.9.3, All designs must also account for the        (1) Site grading and drainage have been revised to address
+          and Drainage      discharge rates and volumes into the downstream and                 rear-lot and offsite drainage conditions. Runoff is routed to
+              Plan)         adjacent properties if proper easements and permissions are         proposed stormwater management BMPs where feasible, and
+                            not in place. Unless the discharge rates and total volumes for      discharge locations have been evaluated to confirm no
+                            the site’s discharge locations onto downstream and adjacent
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                               Page 3 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+                            properties match the pre-development conditions, a legal         increase in offsite discharge rates or volumes. Refer to the
+                            right from that property owner or a proper drainage              revised Stormwater Memo and drainage exhibits.
+                            easement for any increase in runoff rates and volumes would      (2) There are 2 design aspects related to the areas that don’t
+                            be required.                                                     drain to the stormwater management devices (1. Release onto
+                            There are several locations where onsite rear of LOTS            offsite properties, and 2. Providing stormwater management
+                            drainage is discharging offsite to adjacent properties and not   for areas that don’t drain to infiltration basins.) Please
+                            draining to Stormwater Management Devices. Examples              respond to specific lots mentioned in this review comment.
+                            include LOTS 46-49, unclear if LOTS 50-53 drain to proposed      Lots 46-50 are discharging offsite to Alexander Nosov
+                            Pond 1, LOTS 33-37, and LOTS 44-45. In addition, Pond #4         property, and rates & volumes are assumed to be increasing
+                            outlet pipe discharges offsite onto an adjacent property, and    onto the Nosov property. Please review Lots 33-37 & Lots 44-
+                            the outlet pipe extends onto the adjacent offsite property.      45. Calculations will be required to confirm post conditions
+                                                                                             are not increasing from pre conditions. Refer to original
+                                                                                             review comment for complete requirements. How is
+                                                                                             stormwater management being provided for the lots/areas
+                                                                                             not draining to the proposed infiltration basins? As an
+                                                                                             example, how is stormwater management being provided for
+                                                                                             Lots 46-50? Please also refer to Stormwater Memo Comment
+                                                                                             #16 for Stormwater Management requirements.
+                                                                                             (2) Any runoff that is going to the adjacent/neighboring
+                                                                                             properties is undisturbed, and there are no changes being
+                                                                                             proposed to the existing drainage patterns for these
+                                                                                             undisturbed areas.
+                                                                                             (3) To add additional information to the above response, per
+                                                                                             6/9/2026 meeting with the City, applicant stated that all
+                                                                                             houses (Impervious Areas) will drain from rear of lot to front
+                                                                                             of lot (drain to street R/W) and therefore will discharge to the
+                                                                                             infiltration basins. It was specifically mentioned that this
+                                                                                             applies to Lots 33-37 and 46-50. Comment closed.
+  5        Wet Pond         (1) Aquatic Bench: The proposed wet detention ponds must         (1) This comment is no longer applicable as wet detention
+                            incorporate aquatic benches in accordance with section           ponds are no longer proposed. Stormwater treatment is
+                            3.10.3 of the SWDSM. This will have an effect on the             provided via infiltration basins.
+                            configuration of the ponds as presented in the concept plan.     (2) Acknowledged. Stormwater management wet pond no
+                            Please revise the design to account for the contours             longer in project; therefore, comment N/A (Typical).
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                            Page 4 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                              RESOLUTION/RESPONSE
+            PAGE #
+                            associated with the aquatic benches. A minimum 10-foot-
+                            wide aquatic bench around the perimeter of the wet
+                            stormwater detention facility (with exception of the forebay
+                            area) with the inside edge of the shelf 6” below the
+                            permanent pool level and the outside edge 6” above the
+                            permanent pool level with a resulting slope of 10H:1V.
+  6        Wet Pond         (1) The wet stormwater detention facility must incorporate     (1) This comment is no longer applicable as wet detention
+                            several (minimum of three (3)) diverse native species of       ponds are no longer proposed. Stormwater treatment is
+                            shallow water emergent and shall land herbaceous vegetation    provided via infiltration basins.
+                            on the vegetated shelf. Landscaping meets requirements of      (2) Comment N/A.
+                            the Wet Detention Practice Landscaping Criteria.
+  7        Wet Pond         (1) Bottom of all detention and retention ponds graded shall   (1) This comment is no longer applicable as wet detention
+                            have a slope of not less than 0.5% towards the outlet          ponds are no longer proposed. Stormwater treatment is
+                            structure(s) and side slopes no steeper than 3:1 unless        provided via infiltration basins.
+                            adequately protected.                                          (2) Comment is still applicable. All ponds need to comply with
+                                                                                           comment.
+                                                                                           (2) Please see sheet C3-00 for revised basin grading. A 0.5%
+                                                                                           slope towards the outlet control structure is shown where
+                                                                                           applicable.
+                                                                                           (3) Per coordination with the City, infiltration basins do not
+                                                                                           need to provide the min. 0.50% slope towards the outlet
+                                                                                           structure(s). All other types of ponds would need to meet this
+                                                                                           min. slope requirement. Infiltration basins can be sloped 0.0%
+                                                                                           along the bottom of the basin. Comment Closed.
+  8        Wet Pond         (1) Total water balance and base flow conversion computed      (1) This comment is no longer applicable as wet detention
+                            using Equation 4.11-1 and 4.11-2 or other approved             ponds are no longer proposed. Stormwater treatment is
+                            methodology in Low Impact Development in Coastal South         provided via infiltration basins.
+                            Carolina manual.                                               (2) Comment N/A.
+
+  9        Wet Pond         (1) Documentation that the permanent pools will not draw       (1) This comment is no longer applicable as wet detention
+                            down by more than 2' after a 30-day summer drought (see        ponds are no longer proposed. Stormwater treatment is
+                                                                                           provided via infiltration basins.
+                                                                                           (2) Comment N/A.
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                               Page 5 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+                            equations in Wet Detention Pond Design Criteria in Low
+                            Impact Development in Coastal South Carolina manual)
+  10       Wet Pond         (1) Geotechnical testing and analysis as necessary (see under   (1) Geotechnical evaluations have been completed, including
+                            table 4.11-1 in Low Impact Development in Coastal South         infiltration testing and seasonal high water table
+                            Carolina manual).                                               determination, and results are summarized in the Stormwater
+                                                                                            Memo.
+                                                                                            (2) Complied.
+  11     Stormwater         (1) Geotechnical testing and analysis as required per City 2025 (1) Geotechnical evaluations have been completed, including
+         Management         design manual and Low Impact Development in Coastal South infiltration testing and seasonal high water table
+            BMPs            Carolina manual). Infiltration rates, seasonal high-water       determination, and results are summarized in the Stormwater
+                            table, number of tests, etc. to be determined. Refer to         Memo.
+                            Appendix B in LID in Coastal South Carolina manual and City     (2) Number of test pits/infiltration test borings required needs
+                            Design Manual Sections 3.10.4, Section 6.9, Technical           to comply with Appendix B SC LID manual. Please incorporate
+                            Procedure Document #9.                                          all of Appendix B requirements into project design. For
+                                                                                            example, Infiltration Basin #1 will require approx. 5 total test
+                                                                                            pits/infiltration tests. Test locations should be equally spaced
+                                                                                            within the Infiltration Basin footprint. Testing needs to
+                                                                                            include Seasonal high-water table as well.
+                                                                                            (2) Through conversations with the City of Charleston and
+                                                                                            third-party reviewer, this will not be a requirement at this
+                                                                                            time. Kimley-Horn is aware this will be reviewed in full TRC.
+                                                                                            (3) Comment Closed.
+  12       Wet Pond         (1) Permanent pool depth not to exceed 8' or be less than 3'.   (1) This comment is no longer applicable as wet detention
+                            The 4 wet ponds as currently shown and modeled are not          ponds are no longer proposed. Stormwater treatment is
+                            providing the required min. 3’ permanent pool depth.            provided via infiltration basins.
+                                                                                            (2) Comment N/A.
+  13         Wet       (1) Per Section 3.16, An access easement with a width of 20           (1) Drainage and access easements have been incorporated
+        Pond/Detention feet, minimum, shall be provided from the right-of-way to the         into the conceptual layout to meet minimum width and access
+            Pond       pond. In addition, the entire pond and sufficient access room         requirements of the City of Charleston Stormwater Design
+                       on the perimeter shall be included as part of the drainage            Standards Manual.
+                       easement that will include a minimum width of 20 feet                 (2) City requires 20’ outward from the top of the bank with
+                       outward from the top of the bank for the bench. The                   max 10:1 slope. 20’ width is not provided for any of the
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                 Page 6 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                  RESOLUTION/RESPONSE
+            PAGE #
+                            perimeter easement around the top of the bank of a pond           Infiltration Basins. Please provide min. 20’ width at required
+                            shall have a maximum cross slope of 10H:1V.                       slope. In addition, for Basins adjacent to proposed street
+                                                                                              right-of-way, applicant needs to provide min. 5' from back of
+                                                                                              sidewalk at max 10:1 slope. If 20' is not being provided then
+                                                                                              please detail how access will be made available.
+                                                                                              (2) Per section 3.16.4 of the City of Charleston Stormwater
+                                                                                              Design Standards Manual, an easement width of 10’ is
+                                                                                              acceptable. Where basins are adjacent to proposed right-of-
+                                                                                              way (basin 3), 5’ at max 10:1 is provided.
+                                                                                              (3) 2026-07-08 email, Design Exception agreed to with City for
+                                                                                              Basin #3 & #4 with 5’ width from back of sidewalk at 10:1
+                                                                                              slope. Design Exceptions will be formally reviewed and
+                                                                                              approved by the City during RCP submittal review process.
+                                                                                              2026-06-09 meeting & email, Per 3.16.4, City agreed to 10’
+                                                                                              easement for infiltration basins only. If infiltration basins are
+                                                                                              changed to detention basins, then a 20’ easement width
+                                                                                              would be required. Comment Closed.
+  14      WQv & Wet         (1) Determine the rainfall depth to be used for WQv required      (1) The Water Quality Volume (WQv) has been calculated
+            Pond            based on Table 3-6 (tiered system, see equation 3-1). Note        based on the applicable Tier I and Tier II rainfall depth and
+                            that WQv is based on the rainfall depth applied to the entire     managed through infiltration basin storage in accordance with
+                            construction project area. Different tiers may be used for        the City of Charleston Stormwater Design Standards Manual.
+                            different portions of the site if different practices are used.   (2) In Stormwater Memo please explain why Tier II are being
+                            Designer may manage more on one area than other to                used with Pond #1 & Ponds #2 and why Pond #1 & #2 are
+                            compensate for portions where they cannot obtain water            using underdrains?
+                            quality volume. Wet Ponds (Detention) are Tier III = 2.8.         (2) Only Tier 1 is being proposed now. Underdrains and Tier II
+                                                                                              practices have been removed.
+                                                                                              (3) Comment Closed.
+  15       Wet Pond         (1) Ponds need to show the stage of the water quality volume      (1) Infiltration basin drawdown times have been evaluated
+                            based on the rainfall depth and show that the pond will drain     and demonstrate drainage within the required 24- to 72-hour
+                            longer than 24 hours and no more than 72 hours for that           timeframe following the design storm.
+                            volume to meet the water quality requirement. Water               (2) Complied.
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                              Page 7 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                RESOLUTION/RESPONSE
+            PAGE #
+                            Quality required volume begins at the Permanent Pool
+                            elevation and increases in stage until reaching the required
+                            water quality volume.
+  16       Wet Pond         (1) The proposed stormwater practice must incorporate            (1) Pretreatment concepts have been incorporated upstream
+                            forebays as applicable with the SWDSM. While not required        of infiltration basins where appropriate, and impacts to
+                            to be shown during the conceptual plan submittals, this will     available storage volume have been accounted for.
+                            have an effect on the configuration of the ponds as              (2) Complied. Min. Depth of forebay requirements will be
+                            presented. As a result, please make sure the potential loss of   reviewed in greater detail during RCP submittal review
+                            storage is accounted for in the design.                          process.
+                            The forebay shall be sized to contain 0.1 inch of runoff per
+                            impervious acre of contributing area. The forebay shall be a
+                            minimum of 2 feet deep with the top of the associated berm
+                            being no more than 0.5’ below the normal water level. The
+                            volume in the forebay counts towards the total water quality
+                            volume requirements of the BMP if it is above the normal
+                            water level. As an alternative, the forebay may be designed to
+                            meet a sediment trapping efficiency of 60 percent.
+  17       MTDs/ Wet        (1) MTDs are being proposed within the R/W and for               (1) Manufactured treatment devices are not proposed.
+             Pond           treatment of a residential project. Manufactured treatment       Stormwater treatment is provided through infiltration basins
+                            devices (MTDs), often referred to as water quality devices       and upstream pretreatment mechanisms.
+                            (WQDs), are not recommended and are typically not                (2) Acknowledged. Stormwater treatment devices are no
+                            approved for subdivisions due to the long-term maintenance       longer included in the project; therefore, comment N/A.
+                            concerns for HOAs. If the applicant would like to propose the
+                            use of MTDs, additional discussions with the City's
+                            Development Services and Legal departments will be
+                            required.
+  18       MTDs/ Wet        (1) If approved for the site, manufactured treatment devices     (1) Forebay calculations and considered are provided in
+             Pond           (MTDs) are not permitted in the right-of-way and are not to      resubmittal.
+                            be maintained by the City. Location will need to be discussed    (2) Complied.
+                            with the City and the long-term operation and maintenance
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                Page 8 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+                            will need to be addressed in the Covenants for Permanent
+                            Maintenance of Stormwater Facilities agreement.
+ New Plan Comments 2nd Review (2):
+  19     C3-00 (Grading     (2) Where are the Infiltration Basin Emergency spillways          (2) Please see sheet C3-00 for emergency spillway locations.
+          and Drainage      located? Please note this will be checked in greater detail       Discharge going to adjacent properties will not exceed existing
+              Plan)         during RCP submittal review process as more detailed              conditions, as these areas will be undisturbed.
+                            information will be presented in the construction plans.          (3) Complied.
+                            However, applicant needs to be mindful of requirements for
+                            discharge rates, volumes, and stages onto offsite properties,
+                            cannot exceed existing conditions (discharge location specific)
+                            unless property owner is in agreement.
+  20     C3-00 (Grading     (2) Project Property Line Boundary along Fern Hill Drive,         (2) Property linework has been corrected.
+          and Drainage      Infiltration Basin #4, Alfred Grant, and Pollard-Grand            (3) Acknowledged, comment closed.
+              Plan)         properties do not look correct, and do not match property
+                            linework that was shown on existing survey sheet in Submittal
+                            #1. IPF symbols are shown without property linework going
+                            to/through them, and property linework extends well into
+                            Fern Hill Drive. Correct Proposed Property Line Boundary,
+                            update project area if incorrect, and show existing property
+                            lines adjacent to proposed project (Alfred Grant, etc.).
+  21     C3-00 (Grading     (2) Driveway culverts for proposed subdivision entrance road      (2) Please see updated plans and model for culvert
+          and Drainage      appear to be required for Southwick Drive and Fern Hill Drive.    information.
+              Plan)         Please refer to previously provided culvert pipe sizing           (3) Culverts added. Comment Closed.
+                            requirements comment from Review #1.
+  22     C3-00 (Grading     (2) Is Proposed Grass Swale within 30’ City Drainage              (2) Please see sheet C3-00 for updated grass swale. The
+          and Drainage      Easement intended to flow into Infiltration Basin #3? If so,      proposed swale is now a 2’ depth V-shape swale with an 18”
+              Plan)         Storm drain pipe will be needed. Grass channels will need to      RCP pipe connecting to infiltration basin 3.
+                            adhere to Open Channel requirements of Section 3.4.6.8 and        (3) Applicant is showing a 30’ drainage easement. The City will
+                            City will need to approve easement width. 30’ easement            need detailed computations showing that the flow is
+                            width provided does not seem adequate to comply with              contained within the ditch and the culvert pipe meets design
+                            Section 3.16.2.
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                              Page 9 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                RESOLUTION/RESPONSE
+            PAGE #
+                                                                                             requirements as a part of the RCP submittal review process.
+                                                                                             Comment closed.
+  23     C3-00 (Grading     (2) Position/move and add Inlets at proposed road entrances      (2) Please see revised grading and drainage plan.
+          and Drainage      to pick-up as much onsite drainage as possible, and bypass       (3) Looks like an additional inlet can/should be added on
+              Plan)         offsite less.                                                    opposite side of street adjacent Basin #2 near intersection
+                                                                                             with Southwick Drive. This can be reviewed during RCP
+                                                                                             submittal review process. Comment closed.
+ New Plan Comments 3rd Review (3):
+  24     C3-00 (Grading     (3) Infiltration Basin #5 will require pretreatment measures.
+          and Drainage      In response, please describe the pretreatment measures.
+              Plan)         Provide calculations in Stormwater Report.
+
+ Stormwater Memo - Maybank PUD Comments
+  1                         (1) Provide ICPR Model Files.                                    (1) ICPR model files have been provided with the resubmittal.
+                                                                                             (2) Complied.
+  2        All Sheets/      (1) Stormwater management design to adhere to 2025               (1) Statement for stormwater management design to adhere
+          Calculations      Stormwater Design Manual.                                        to 2025 Stormwater Design manual is included within the
+                                                                                             Stormwater Memo.
+                                                                                             (2) Complied.
+  3        All Sheets/      (1) Please update Stormwater Management Device                   (1) This comment is no longer applicable as wet detention
+          Calculations      references throughout document/calculations to tie to 2025       ponds are no longer proposed. Stormwater treatment is
+                            Stormwater Design Manual BMPs. If utilizing Wet Pond,            provided via infiltration basins.
+                            change to Wet Detention Pond. If utilizing Bioretention,         (2) Complied.
+                            change to Bioretention Basin. If utilizing Infiltration Basin,
+                            change to Infiltration Basin.
+  4             1           (1) State the design follows the 2025 Stormwater Design          (1) Statement for stormwater management design to adhere
+                            Manual.                                                          to 2025 Stormwater Design manual is included within the
+                                                                                             Stormwater Memo.
+                                                                                             (2) Complied.
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                              Page 10 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+  5             1           (1) Include a description of how the conceptual design is         (1) The conceptual stormwater design is consistent with the
+                            consistent with the City’s adopted comprehensive plan (the        City’s adopted Comprehensive Plan (Century V Plan) and the
+                            Century V Plan) and the Johns Island Community Plan as            Johns Island Community Plan through the application of Low
+                            relates to stormwater management and Low Impact                   Impact Development (LID) and Green Infrastructure (GI)
+                            Development (LID)/Green Infrastructure (GI) design elements.      principles. The project prioritizes infiltration-based
+                                                                                              stormwater management, preservation of natural drainage
+                                                                                              patterns where feasible, minimization of impervious cover,
+                                                                                              and distributed stormwater treatment to reduce runoff
+                                                                                              volume and improve water quality. Proposed infiltration
+                                                                                              basins, vegetated buffers, and grassed conveyance features
+                                                                                              manage stormwater close to its source, consistent with City
+                                                                                              policies supporting context-sensitive development, protection
+                                                                                              of coastal resources, and reduced downstream impacts. These
+                                                                                              approaches align with the City’s long-term objectives for
+                                                                                              sustainable growth, resilient infrastructure, and
+                                                                                              environmentally responsible development on Johns Island.
+                                                                                              (2) Complied.
+  6             2           (1) D soils are being used in the CN calcs. Please add            (1) Soils within the project area include dual hydrologic soil
+                            description of the dual HSG soils into the Narrative per City’s   group classifications. In accordance with City of Charleston
+                            requirement to utilize the undrained soil type condition (i.e.    requirements, all hydrologic analyses (including Curve Number
+                            for Type A/D soils, the Type D HSG classification is to be used   calculations) utilize the undrained soil condition, with dual
+                            in the hydrologic determinations) for new development and         HSG soils modeled as Hydrologic Soil Group D for both pre‑
+                            redevelopment projects.                                           and post‑development conditions. The Stormwater Memo has
+                                                                                              been updated to include this clarification within the soils and
+                                                                                              hydrology narrative, consistent with City stormwater design
+                                                                                              standards and Technical Procedure Documents.
+                                                                                              (2) Complied.
+
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                               Page 11 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                  RESOLUTION/RESPONSE
+            PAGE #
+  7             2           (1) Infiltration Rate: Refer to City Design Manual Technical      (1) Max infiltration rate is mentioned. Design exception will be
+                            Procedure Document #9, max infiltration rate is 3 in/hr after     pursued.
+                            factor of safety incorporated unless design exception             (2) City will need to review and approve the requested Design
+                            requested. Update narrative and calcs with infiltration rate to   Exception. It is noted that only Infiltration Basin #3 will have
+                            be utilized.                                                      an infiltration rate greater than 3.0 in/hr when incorporating
+                                                                                              the 2x factor of safety.
+                                                                                               •    Please provide Separate Design Exception Request
+                                                                                                    Letter per Section 4.10 and include Letter in Stormwater
+                                                                                                    Memo.
+                                                                                                • In Narrative Soils Section where describe project
+                                                                                                    Infiltration rates and the design exception, please
+                                                                                                    include reference to the included design exception in
+                                                                                                    the Stormwater Report.
+                                                                                              (2) An email has been sent to Yesim regarding requested
+                                                                                              design exceptions.
+                                                                                              (3) Per 2026-07-08 email, formal review of design exception
+                                                                                              request will be reviewed during RCP submittal review process.
+                                                                                              Applicant will need to submit design exception request letter
+                                                                                              during RCP process for review by the City. Comment Closed.
+
+
+  8             3           2.8.3 Site Planning                                               (1) LID techniques have been updated with a description
+                            The City requires the designer to consider the incorporation      included.
+                            of low impact development (LID) or green infrastructure (GI)      (2) Complied.
+                            stormwater management techniques into the project to
+                            provide runoff reduction from the site along with enhanced
+                            water quality. Utilization of such practices may reduce the
+                            overall footprint of any proposed detention areas.
+                            Approaches to be considered are further detailed in section
+                            2.8.3 of the SWDSM, and the resubmittal must specifically
+                            account for how each of these site planning and design
+                            elements (2.8.3.1 – 6) were addressed or considered.
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                              Page 12 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                  RESOLUTION/RESPONSE
+            PAGE #
+                            Only 5 of the 6 low impact development techniques are
+                            mentioned. Please include the category “Minimization of
+                            Impervious Cover”. In addition, add and describe Infiltration
+                            Basin, preservation of Wetlands and natural drainage ways to
+                            appropriate categories. Also, update to change names of
+                            BMPs being utilized.
+  9             3           (1) Special Protection Area: Update the narrative to detail the   (1) Narrative detailing requirements per 2025 stormwater
+                            requirements per 2025 stormwater design manual and state          design manual and meeting.
+                            project meeting or not meeting X% required reduction.             (2) Please update narrative SPA Section to replace 2020
+                                                                                              Stormwater requirements with 2025 requirements. Narrative
+                                                                                              currently includes 2020 version 3.6.1 requirements.
+                                                                                              (2) Please see revised stormwater narrative for updated
+                                                                                              language.
+                                                                                              (3) Per original comment, in SPA and 1% analysis sections in
+                                                                                              narrative, state if project is meeting or not meeting SPA and
+                                                                                              1% requirements. Per included tables of results, Project is
+                                                                                              NOT currently meeting 2-, 10-, or 25-year rate and volume
+                                                                                              reduction requirements. In addition, check tables reduction
+                                                                                              % numbers because many are incorrect. Results in these
+                                                                                              submittal #03 tables are significantly lower than Submittal #02
+                                                                                              where Submittal #02 showed 40%-70% reductions. Project is
+                                                                                              required to meet SPA requirements.
+  10           4-7          (1) For all Tables, list % storm events with frequency storm      (1) % AEP storm event now listed.
+                            events i.e. 2-year (50%)                                          (2) Complied.
+  11            4           (1) Update Table 1.2, Percent Reduction Column numbers.           (1) All tables have been revised
+                            Discrepancy with percent reduction numbers as numbers             (2) Complied.
+                            should be lower values.
+  12           4-5          (1) Remove Tables 2.1-2.4 as the same 24-hour volume              (1) All tables have been revised
+                            information is shown in Tables 3.1-3.2.                           (2) Complied.
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                               Page 13 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+  13           4- 6         (1) Provide Table of POA-1 Pre & Post 2-yr, 10-yr, etc. storm    (1) All tables have been revised
+                            events with Stages.                                              (2) Please provide a table of POA 1 Pre & Post 2-yr, 10yr, etc.
+                                                                                             storm events with stages.
+                                                                                             (2) Please see Table 4: 24-Hour Runoff Volume Summary.
+                                                                                             (3) Complied.
+  14           6-7          (1) Tables 4.1-4.5: Update Stormwater BMP Name to tie to         (1) All tables have been revised
+                            City Stormwater Manual BMP name. Add Bottom elevation,           (2) Please add bottom of elevation, permanent pool elevation,
+                            Permanent Pool elevation, Water Quality Volume elevation,        water quality volume elevation, and top berm elevation to
+                            and Top berm elevation to tables.                                tables.
+                                                                                             (2) Bottom elevation, water quality volume and top of berm
+                                                                                             have been added to table 5. As for permanent pool elevation,
+                                                                                             these are infiltration basins and are not designed to hold
+                                                                                             water permanently.
+                                                                                             (3) In table 5, the bottom elevation does not match the initial
+                                                                                             stage in the model. Please correct the initial node stages in the
+                                                                                             model or update the table if the table is incorrect. Please
+                                                                                             check all ponds, and if subsequent updates are made ensure
+                                                                                             latest design is incorporated throughout plans and models.
+  15            7           (1) Water Quality Volume – Report mentions several different     (1) Narrative has been revised to meet WQV requirements.
+                            rainfall depths (0.5”, 1”, and 2.8”). Please remove/update       (2) Complied. However, please explain in Narrative why
+                            narrative based upon stormwater management devices               Underdrains are being included for Pond #1 & #2 (Tier II).
+                            proposed and adherence to City requirements.
+                                                                                             (2) Underdrains are no longer needed and have been
+                                                                                             removed.
+                                                                                             (3) Comment N/A.
+  16            7           (1) Describe and account for how water quality requirements      (1) Rear yards are not treated due to site BMPs required
+                            will be addressed for rear lot drainage not routed through the   WQVs, which is allowable per City of Charleston Stormwater.
+                            proposed collection/conveyance and detention pond systems.       (2) Please refer to Plan Set comment #4 for additional
+                            The use of vegetated filter strip would be an acceptable         requirements. If the applicant’s response/justification is that
+                            approach; however, those buffers will need to be accounted       Infiltration Basins are oversized for the rear lots that bypass
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                  Page 14 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                   RESOLUTION/RESPONSE
+            PAGE #
+                            for in the concept plans relative to grading and vegetation        the infiltration basins, this does not appear to be a correct
+                            (preserved and/or planted) as well as locating those buffers       statement. For example Basin #1 WQv calcs DA = 3.74 acres
+                            within common HOA parcels as opposed to individual lots.           and Drainage Area map DA-2A.1 = 4.15 acres. Please review
+                                                                                               all other project areas/basins. Once the applicant determines
+                                                                                               their approach, this will probably require additional discussion
+                                                                                               with the City for City’s concurrence.
+                                                                                               (2) Please see revised post development drainage map and
+                                                                                               calculations for basins that bypass proposed BMP’s. These
+                                                                                               areas are treated as undisturbed and will not generate
+                                                                                               additional runoff to neighboring properties.
+                                                                                               (3) To add additional information to the above response, per
+                                                                                               6/9/2026 meeting with the City, applicant stated that all
+                                                                                               houses (Impervious Areas) will drain from rear of lot to front
+                                                                                               of lot (drain to street R/W) and therefore will discharge to the
+                                                                                               infiltration basins. It was specifically mentioned that this
+                                                                                               applies to Lots 33-37 and 46-50. It is understood that all
+                                                                                               impervious areas will be treated in the infiltration basins, and
+                                                                                               impervious areas will not bypass the stormwater management
+                                                                                               infiltration basins. Rear lot areas consisting of grass areas only
+                                                                                               (or primarily grass areas, no house impervious areas) will drain
+                                                                                               offsite following the existing drainage patterns and therefore
+                                                                                               will bypass the infiltration basins. Comment closed.
+  17            8           (1) List, address and fully describe any design exceptions to be   (1) Design exceptions for additional infiltrate have been listed.
+                            requested in accordance with Chapter 4 of the SWDSM.               (2) Complied. If other Design Exceptions are requested, then
+                                                                                               please include them in the Design Exception Letter. See
+                                                                                               Stormwater Memo Comment #7 for complete applicable
+                                                                                               response and next steps.
+                                                                                               (2) Noted.
+                                                                                               (3) Applicant is seeking 2 Design Exceptions: 1: Infiltration rate
+                                                                                               exceeding 3 in/hr and 2: basin access of 5’ width from back of
+                                                                                               sidewalk at 10:1 slope. Applicant will be required to submit
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                             Page 15 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                RESOLUTION/RESPONSE
+            PAGE #
+                                                                                             Design Exception Request Letter for City’s review during RCP
+                                                                                             review submittal process. Comment Closed.
+  18            8           (1) A discussion of issues relating to other State and Federal   (2) Please address outstanding comment.
+                            permits needed or regulations to be followed.                    (2) Wetland impacts have been submitted to the Army Corps
+                                                                                             of Engineers, and we are awaiting feedback.
+                                                                                             (3) Acknowledged. USACE Jurisdictional Determination to be
+                                                                                             reviewed during RCP submittal review process. During RCP
+                                                                                             submittal review process, please include description of
+                                                                                             wetlands, wetland impacts, associated permits, other permits
+                                                                                             required in the narrative. Comment Closed.
+  19           11           (1) Soils map shows B soils within Project Area. Please          (1) Modeling a more conservative D soil to ensure flows will
+                            account for in Pre and Post CN calculations.                     adequately drain in a more conservative preliminary design
+                                                                                             approach.
+                                                                                             (2) Please account for soil group B (Seabrook loamy fine sand)
+                                                                                             for pre and post curve number calculations.
+                                                                                             (2) B soils now shown and accounted for in CN calculations.
+                                                                                             (3) Complied
+
+
+  20     Pre-/Post-Dev       • Please provide TC flow paths on the Pre- and Post-            (1) Revised.
+         Drainage Maps         Development Drainage Maps.                                    (2) Please provide the flow paths for pre- and post-
+         14-16 & 81-83       • Provide Pre & Post Development Maps with Model Nodes          development drainage maps. Also, please add the links and
+                               and Links shown. Ensure Map and calculations naming           nodes to the drainage maps. Change the legend from Woods,
+                               conventions are consistent.                                   Poor to Woods, Good as curve number calculations use
+                             • Pre & Post Development Drainage Area Maps &                   Woods Good conditions. Update the legend for the post-
+                               calculations need to account for Offsite DA from Fenwick      development drainage map to reflect the solid blue color.
+                               Woods Residential HOA (Exist. Wet Pond, located adjacent      Also, please use a curve number value of 100 for all proposed
+                               Prop Pond #2) with apparent discharge to existing drainage    wet ponds.
+                               ditch & eventually to POA 1. Also, need to evaluate offsite   (2) Flow paths provided in pre and post development drainage
+                               drainage along Southwick Drive to the west to determine       exhibits. See Appendix B – 1b and Appendix C – 1b for
+                               drainage area that reaches POA 1.                             drainage maps with link and node information. Legend has
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                            Page 16 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                               RESOLUTION/RESPONSE
+            PAGE #
+                             • Pre & Post Development Drainage Area Maps need to           been changed to Woods, Good. Drainage area boundary in
+                               show all drainage area boundaries while still showing the   legend showing as solid line. Wet ponds are no longer
+                               Project Property Lines. Many of the drainage area           proposed; they have been converted to infiltration basins.
+                               boundaries are not shown for the Pre and a couple are not   (3) Items addressed per original comment except for the
+                               shown for the Post. Please add road labels and show         following: Evaluate and include Offsite DA from Fenwick
+                               existing contours with some contour labels enough to        Woods Residential HOA….. into 100-year (1%) analysis (POA
+                               evaluate general basin boundaries.                          analysis). This will be reviewed in greater detail during RCP
+                             • Change Legend from Woods, Poor to Woods, Good as CN         submittal review process. Comment Closed.
+                               calcs use Woods Good Conditions of 77 for D soils.
+                             • It appears Existing Wetlands & Prop. Wet Ponds are
+                               calculating CN with 98 per City Design Manual Technical
+                               Procedure Document #6. Suggest add a separate column
+                               for Wetlands/Prop Wet Ponds CN calculations and add a
+                               separate pattern to show in DA maps.
+                             • For 1% AEP Analysis per Section 3.9.4 and Technical
+                               Procedure Document #4, Offsite Undeveloped properties
+                               use Current Zoning, Offsite Developed properties use land
+                               use curve numbers. The Offsite Wood areas need to be
+                               changed to the Current Zoning. Update land use for recent
+                               project developments. Review and update CN. Review
+                               and update TC calcs based upon current land use/recent
+                               project developments.
+
+
+  21       15 & 82/83       (1) Update & Review CN calcs. The “Total” Row is not adding    (1) Calcs revised
+                            all the basins areas.                                          (2) Pre-development curve number calculations do not
+                                                                                           account for all basin areas.
+                                                                                           (2) Please see updated drainage report and ICPR model for
+                                                                                           updated pre-development calculations. Please see updated
+                                                                                           drainage report and ICPR model that reflects these changes.
+                                                                                           (3) The pre-development curve numbers used in the model do
+                                                                                           not match the calculated curve numbers presented on page
+                                                                                           132 of the report. Please update either the model inputs or
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                             Page 17 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                RESOLUTION/RESPONSE
+            PAGE #
+                                                                                            the report calculations so that the values are consistent
+                                                                                            throughout the analysis.
+  22           16           3.4.5 Time of Concentration                                     (1) Shallow concentrated flow does not exceed 1200 ft
+                            Shallow concentrated flow cannot exceed 1200 ft.                (2) Basin 1B and 1D both exceed 1200 ft for shallow
+                                                                                            concentrated flow.
+                                                                                            (2) Please see updated TC calculations.
+                                                                                            (3) Complied
+  23        Post-Dev        (1) Post Development Drainage Area Map and CN calcs need        (1) DA maps revised
+         Drainage Maps      to show and label all onsite drainage areas that bypass the     (2) Please show and label all onsite drainage areas that bypass
+             81-83          stormwater management treatment devices. Ensure the             the stormwater management treatment devices.
+                            bypass drainage areas are properly accounted for in the
+                                                                                            (2) Please see post development drainage map for added
+                            calculations and models. Some of the Rear of Lots are not
+                                                                                            bypass areas.
+                            draining to the Stormwater Management Devices. Most of
+                            the Onsite Woods shown will not be Woods, but wetlands,         (3) Complied
+                            stormwater management device, and grass areas.
+  24     Pre- and Post-     (1) If end up using grass areas for CN in pre-development,      (1) Using good condition for all grassed areas
+         Dev CN Calcs       please explain if using fair grass. Please explain poor grass   (2) Please explain the use of grassed (poor) for on-site
+            15 & 82         use for post-development CN calculations.                       disturbed areas.
+                                                                                            (2) Please see updated basin calculations where no grassed
+                                                                                            (poor) area is accounted for.
+                                                                                            (3) Complied
+  25      TC Post Calcs     (1) If end up using values above min. TC of 6 min., please      (1) TC calcs not needed
+                            include TC for post-development.                                (2) Please provide the time of concentration calculations for
+                                                                                            post-development.
+                                                                                            (2) Please see updated time of concentration calculations. All
+                                                                                            disturbed areas are modeled with a TC of 6 min, while all
+                                                                                            undisturbed areas have calculated time of concentrations.
+
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                  Page 18 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                     RESOLUTION/RESPONSE
+            PAGE #
+  26         47 & All       (1) The manning’s N value used for Existing & Proposed RCP           (1) Manning n values state 0.011 – 0.013. Does city require
+                            pipe of 0.011 is not typically used. Higher values are typically     0.013?
+                            used. Justification for this value will need to be provided.         (2) Where is the above 0.011-0.013 information taken from?
+                                                                                                 Typical Manning’s n value commonly accepted for concrete
+                                                                                                 pipe is 0.013. If applicant intends to use 0.011 detailed
+                                                                                                 justification will need to be submitted for review and approval
+                                                                                                 during RCP submittal review process.
+                                                                                                 (2) Mannings n for concrete pipe updated to 0.013 in model.
+                                                                                                 (3) Complied
+  27         55 & All       (1) Why are Proposed improvements shown/included in the              (1) No longer included
+                            Existing Conditions model? Pg 55 has information on                  (2) Complied.
+                            Infiltration Pond 4, Bioretention. Existing conditions output
+                            pages have many examples of proposed information included.
+  28    172 (Wet Pond)      (1) Please check all Pond Outlet Control Structures updating         (1) Outlet control structure dimensions have been reviewed
+                            orifice and weir sizes, elevations, and associated notes.            and coordinated with revised weir configurations.
+                            Typical comment applicable to all 4 wet detention ponds:             (2) Complied.
+                            Pond #1 low flow orifice invert of 17’ coincides with bottom
+                            elevation of wet pond. Wet pond requires a permanent pool;
+                            therefore, low flow orifice with bottom of pond @ 17’ would
+                            need to be higher at approx. 20.5’ in order to provide the
+                            min. 3’ permanent pool depth and provide the 0.5% slope
+                            along bottom of pond. In addition, water quality volume
+                            stage/storage begins at the Permanent Pool elevation.
+  29       Infiltration     (1) If utilizing Infiltration Basins, a low flow orifice would not   (1) Infiltration basins are modeled without low-flow orifices,
+             Basins         be installed in the Outlet Control Structure as the intent is for    with overflow structures provided for larger storm events.
+                            the stormwater to infiltrate into the underlying soils.              (2) Complied.
+                            However, an overflow weir for larger storm events could be
+                            utilized. Update Calcs and models if/where utilizing an
+                            Infiltration Basin.
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                   Page 19 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                    RESOLUTION/RESPONSE
+            PAGE #
+  30       172 (Outlet      (1) Pond #1, with weir #2 bottom width of 25’, what is the size     (1) Weirs modeled separately from OCS. Widths will be top.
+             Control        (Length x Width) of the Outlet Control Structure? This              (2) Complied.
+            Structure)      comment may be applicable to other Pond Outlet Control
+                            Structures. Please review all Pond Outlet Control Structures.
+  31      Input Report      (1) Please include the simulation manager ICPR input report         (1) Simulation manager included
+                            into the stormwater memo for pre- and post-development              (2) Complied.
+                            scenarios.
+  32        Modeling        (1) Modeling Existing Wetlands: Refer to City Design Manual         (1) Existing wetlands are modeled with CN 98
+            Existing        Technical Procedure Document #6. Individual wetlands must           (2) Please include a wetlands classification in the land use
+            Wetlands        be modeled with a Curve Number of 98 unless documented.             category and apply a curve number of 98 for all related
+                                                                                                calculations.
+                                                                                                (2) Please see revised basin calculations for existing wetlands
+                                                                                                land use category.
+                                                                                                (3) Complied
+  33        Tailwater       (1) Please state which tailwater is used in the ICPR models i.e., (1) Tailwater is 6” above normal crown of Southwick Drive
+                            static and dynamic and describe how starting elevation was        (2) Please include a statement in the narrative on why you
+                            determined.                                                       used a value of 13.89 ft for the boundary condition.
+                                                                                              (2) Please see narrative for statement of chosen tailwater
+                                                                                              value.
+                                                                                              A static tailwater of 13.89’ was used because this is the
+                                                                                              downstream invert elevation of the existing 36” RCP pipe at
+                                                                                              the POA. Since there is an elevation change of over 5’ across
+                                                                                              the existing ditch that the site outfalls to, a free outfall can be
+                                                                                              modeled.
+                                                                                              (3) Complied
+  34       1. Table of      (1) Please provide a table of contents.                             (2) Please provide a table of contents.
+            Contents                                                                            (2) Table of contents is now provided at the beginning of the
+                                                                                                stormwater memo.
+                                                                                                (3) Complied
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                               Page 20 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                  RESOLUTION/RESPONSE
+            PAGE #
+  35         Exhibits       (1) Please provide a FEMA, USGS, Soils, and NWI exhibit and       (1) Exhibits are provided
+                            ensure the project area is shown on each exhibit.                 (2) Please identify the site location on the FEMA FIRM map.
+                            The FEMA FIRM reference and associated flood zone(s) must         (2) Please see updated FEMA FIRM map.
+                            be updated to reflect the new Charleston County flood maps
+                                                                                              (3) Complied
+                            that became effective on 01/29/2021.
+  36          303d          (1) Please list the nearest SCDES Water Quality Monitoring        (2) Please address outstanding comment.
+                            Station (WQMS) that the site’s stormwater discharges drain        (2) Please see the third paragraph of the Background section.
+                            to and the waterbody on which it is located (If nearest WQMS
+                                                                                              (3) Complied
+                            is listed on the latest 303(d)).
+  37     Disturbed Area     (1) Please include the total disturbed area in the stormwater     (1) Total disturbed area included
+                            memo.                                                             (2) Please include the total disturbed area in the stormwater
+                                                                                              memo.
+                                                                                              (2) Please see the third paragraph of the Background section.
+                                                                                              (3) Complied
+  38      Maintenance       (1) Please include a summary of the maintenance of the            (1) Maintenance plan added
+                            stormwater system and arrangements for post-construction          (2) Complied.
+                            maintenance responsibility.
+  39                        3.4.6.2 Culverts                                                  (1) Section and language added
+                            Please include a section in the Stormwater Memo describing        (2) Pipe link “Dual 40 RCP” requires a 25 percent factor safety.
+                            the proposed culvert crossing (E.0 to E.1) design and             Please reduce the pipe size in the model or utilize a bottom
+                            demonstrating how it meets the requirements of the                clip to obtain the necessary factor of safety. Also, please
+                            referenced manual section. Provide sufficient design              include a statement in the narrative explain how the use of a
+                            information to confirm that the crossing will not create          smaller culvert or bottom clip was utilized to satisfy 3.4.6.2.
+                            adverse impacts to upstream conditions and that adequate          (2) Bottom clip of 1.125’ assigned to “Dual 54” RCP” link to
+                            roadway clearance is maintained.                                  account for the 25% factor of safety required in section
+                                                                                              3.4.6.2. This methodology was applied to all culverts in the
+                            A full culvert analysis is not required at this stage; however,   model.
+                            the applicant should ensure the proposed culvert is planned       (3) 4 total culverts underneath roadways are now in project.
+                                                                                              All of these culverts require the 25% factor of safety. The dual
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                Page 21 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                   RESOLUTION/RESPONSE
+            PAGE #
+                            in accordance with the 2025 City of Charleston Stormwater          54” pipe culver factor of safety is correct, and acceptable. The
+                            Design Standards Manual (SWDSM), Section 3.4.6.2.                  other 3 culverts either need the factor of safety added or
+                                                                                               corrected. For the 36” culvert, the factor of safety is not
+                                                                                               meeting the required 25%. It appears that there are 3 total
+                                                                                               proposed culverts in the model. Please note the project is
+                                                                                               showing 4 proposed culverts. This will be reviewed in greater
+                                                                                               detail during RCP submittal review process. Comment Closed.
+  40                        3.9.3 Project Discharge                                            (1) Easements and language included
+                            The Drainage Memo states that “all on-site runoff for              (2) Discharges onto Adjacent properties is discussed in other
+                            Maybank PUD will discharge directly to a right-of-way and will     comments, please refer to those comments.
+                            not impact any other private properties without permission
+                                                                                               For existing drainage ditch, applicant has provided Recorded
+                            from the site owners and the City of Charleston.” However,
+                                                                                               Plats as Exhibit N within Maybank PUD document.
+                            the plans show outfalls discharging to a private drainage
+                            easement and to private property (TMS No. 279-00-00-002).
+                            All designs must account for discharge rates and volumes to        For the existing drainage ditch, a proposed COC Drainage
+                            downstream and adjacent properties when easements or               Easement that meets City requirements per 3.16.2 is required
+                            permissions are not in place. Unless post-development              at this stage of review (with the appropriate maintenance
+                            discharge rates and total volumes match pre-development            shelf). The existing drainage ditch is over 4’ deep for the
+                            conditions at these discharge points, a legal right of discharge   portion adjacent to Infiltration Basin #2 and other sections of
+                            or a properly recorded drainage easement is required.              the ditch are at least 2’ deep.
+                                 • Provide City of Charleston Drainage Easements for
+                                     the ditch outfall, and provide documentation that the     Then City will need detailed computations showing that the
+                                     existing private drainage easement permits the            flow is contained within the ditch and the culvert meets design
+                                     proposed outfall in the design.                           requirements as a part of the RCP submittal review process.
+                                 • For the outfall to private property (TMS No.                Also make sure COC DEs for all proposed pipes where
+                                     279-00-00-002), ensure the design meets 2025              applicable are shown. As currently shown, there are concerns
+                                     SWDSM requirements and does not increase total            that a sufficient COC DE for the existing ditch will not be able
+                                     discharge volume, or obtain written permission from       to be provided, especially near Lot 62 and this may affect
+                                     the property owner.                                       Infiltration Basin #1 & #2 size/layout/configuration.
+                                                                                               (2) Please see plans for updated COC drainage easement
+                                                                                               where the ditch reaches 4’ in depth.
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                              Page 22 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                 RESOLUTION/RESPONSE
+            PAGE #
+                                                                                              Please see stormwater calculations for post developed
+                                                                                              conditions and staging of existing ditch.
+                                                                                              (3) For the existing drainage ditch and proposed required City
+                                                                                              easement, applicant is showing 15’ easement width
+                                                                                              apparently from near the top of existing bank on each side of
+                                                                                              existing ditch where project property occurs. Existing
+                                                                                              drainage ditch exceeds 4’ depth from Infiltration Basin #1
+                                                                                              through downstream end of property. Please provide an
+                                                                                              exhibit (to include showing existing and proposed contours,
+                                                                                              existing spot elevations in the bottom ditch, etc., depth of
+                                                                                              existing ditch at various locations throughout site) that does
+                                                                                              a better job of presenting the proposed easement
+                                                                                              information with explanation and justification for proposed
+                                                                                              drainage ditch easement width. City will review information
+                                                                                              once provided.
+  41       Easements        (1) Per Section 54-822(c) of the Zoning Code, easements,          (1) Easements provided.
+                            when required for drainage or sewage for the area to be           (2) Memo includes discussion on required easements for
+                            subdivided, shall be of such width as necessary to permit         storm drain pipes, channels, and stormwater management
+                            proper construction of drainage facilities based on the           ponds; however, please update based upon reviewer
+                            drainage system of the area. No subdivision shall block or        comments and applicant responses. In addition, add
+                            obstruct the natural drainage of an adjoining area. Existing      description of existing drainage ditch and provide a proposed
+                            natural drainage shall be maintained or replaced where            City drainage easement for the existing drainage ditch.
+                            possible or feasible. Please address how this requirement is to
+                                                                                              (2) Please see updated plans for additional easements based
+                            be satisfied as part of the site design. Also include the
+                                                                                              on City comments.
+                            identification of any off-site drainage easements needed for
+                            stormwater conveyance or storage.                                 (3) Complied.
+
+  42         USACE          (1) Provide a Unites States Army Corps of Engineers (USACE)       (1)A USACE Jurisdictional Determination and accompanying
+                            Jurisdictional Determination and the accompanying wetland         wetland delineation exhibit have been provided.
+                            survey plat.                                                      (2) Army Corps of Engineers Jurisdictional Determination has
+                                                                                              not been included. Didn’t see in submittal package if included.
+                                                                                              Did see Wetland plot map included in Exhibits with Maybank
+                                                                                              PUD document. Please provide USACE Jurisdictional
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                                  Page 23 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                                     RESOLUTION/RESPONSE
+            PAGE #
+                                                                                                 Determination & indicate where the documents are located
+                                                                                                 within the submittal documents.
+                                                                                                 (2) USACE determination is still underway. Based on meeting
+                                                                                                 with City and 3rd party reviewer, this can be looked at during
+                                                                                                 full submittal.
+                                                                                                 (3) Acknowledged. USACE Jurisdictional Determination to be
+                                                                                                 reviewed during RCP submittal review process. Comment
+                                                                                                 Closed.
+ New Stormwater Memo Comments 2nd Review (2):
+  43          Calcs         (2) 0.5’ Min. Freeboard above 100-year WSEL NOT provided             (2) 0.5’ min freeboard now met for all infiltration basins.
+                            for most of the Infiltration Basins. Check all Infiltration Basins   (3) Please see comment #14 above about the node initial stage
+                            and provide min. 0.5’.                                               invert not matching the bottom elevation.
+  44     C3-00 (Grading     (2) Reviewing existing ground elevations and contours on             (2) Please see updated plans and storm calculations,
+          and Drainage      grading plan and from existing survey from submittal #1,             Infiltration basin #4 has been raised to have a bottom
+              Plan)         Infiltration Basin #4 SHWT elevation = approx. 20.75’ (18”           elevation of 21.25’, given the SHWT being at 20.75’.
+                            below existing ground of approx. 22.25’) is higher than              (3) Please update the initial stage of node, “INFILTRATION
+                            elevation of bottom of infiltration basin (20.50’). 0.5’             BASIN 4”, in the post-development model to an elevation of
+                            required separation from bottom of basin to SHWT elevation           21.25’ and update Table 5.
+                            is not provided.
+  45     C3-00 (Grading     (2) How is existing commercial property (Bright Oaks                 (2) The Bright Oaks Property will not be receiving any
+          and Drainage      Property) being accounted for in the project? Please describe        stormwater improvements. Labels updated throughout plan to
+              Plan)         stormwater management approach for this portion of the               show an existing wet pond.
+                            project. The existing pond does not appear to be an                  (3) Per 2026-06-09 meeting with the City, applicant provided
+                            infiltration basin. Per aerial images it appears to be a wet         the below existing preschool information: Offsite developed
+                            pond. On grading plan, existing pond is labeled as an existing       Property included within PUD. Not changing existing
+                            dry pond, please verify. Update plans and stormwater memo.           preschool development, being included because need to
+                                                                                                 include Commercial property component in PUD. Comment
+                                                                                                 Closed.
+
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+              Department of Stormwater Management                                                                                            Page 24 of 24
+              Stormwater/MS4 Review Comment Sheet
+
+
+            SHEET /
+  #                                                   COMMENT                                               RESOLUTION/RESPONSE
+            PAGE #
+  46    Calcs & C3-00       (2) Basin #2 100-year and less storm events WSEL will bypass   (2) Please see updated stormwater model and report, the
+        (Grading and        pond by discharging/overtopping proposed grass channel and     channel is no longer overtopping.
+        Drainage Plan)      convey downstream.                                             (3) The upstream and downstream invert of the grass channel
+                                                                                           stages higher than 22 feet for the 100-year, thus the flow will
+                                                                                           not be contained in the grass channel. Please update the
+                                                                                           channel dimensions so that the flow will be contained.
+  47       StormWise        (2) Pipe link “Existing 18 RCP” has a downstream invert of     (2) Please see revised ICPR model for corrected downstream
+             Model          15.68 ft in the pre- and post-development model and the        invert elevation of 15.65’.
+                            survey shown on sheet C1-00 shows an invert of 15.65 ft.       (3) Complied.
+                            Please correct the pre- and post-development model to
+                            match the survey.
+  48       StormWise        (2) For simple basin “DA-1D” please use the rainfall name,     (2) Please see revised ICPR model, DA-1D Offsite is using the
+             Model          Scsiii for post-development.                                   Scsiii rainfall name.
+                                                                                           (3) Complied.
+  49       StormWise        (2) Please update the Post-Development Drainage Area Map       (2) Please see updated Post Development Drainage Area Map,
+             Model          to match the inputs used for the post-development simple       all drainage areas match inputs used for simple basins.
+                            basins.                                                        (3) The Post Development Drainage Map does not match the
+                                                                                           time of concentration values in the model for basins, DA-2A.1
+                                                                                           (UNDISTURBED), DA-1D OFFSITE, DA-1E OFFSITE, and DA-1B.
+
+
+
+
+Maybank PUD (PUD and Concept Plan) - PUD2026-000033
+                                                                                                 EREVIEW
+                                         City of Charleston
+                                        Department of Parks
+                                    Technical Review Committee Comments
+
+PROJECT ID:         PUD2026-000033                              AGENDA #:           4
+PROJECT NAME:       MAYBANK PUD AND CONCEPT PLAN                DATE:               08/06/2026
+ADDRESS:            3298 MAYBANK HWY                            REVIEW:             3RD REVIEW
+TMS #:              C2790000010                                 REVIEW TYPE:        PUD AND CONCEPT PLAN
+
+COMMENTS
+
+______ COMMENTS ______ NO COMMENTS
+
+1. There are no comments.
+
+
+
+
+Submitted by:
+
+
+Rodney H. Porter, PLA
+porterr@charleston-sc.gov
+City of Charleston, Department of Parks, 823 Meeting Street, Charleston, SC 29403
+843.637.9518 (m), 843.724.7322 (o)
+             Department of Public Service – Engineering                                                                                        Page 1 of 4
+             Division
+             Engineering Review Comment Sheet
+
+Date: 12-Mar-2026, 04-Jun-2026, 06-Aug-2026                                        Project Name:       Maybank PUD and Concept Plan
+To:   Kimley-Horn and Associate, Inc.                                              Project Type:       PUD Master Plan and Concept Plan
+From: Moshtaba Vedad, Civil Engineer I                                             Project TMS:        C279-00-00-010
+      vedadm@charleston-sc.gov or 843-619-6086                                     Project ID #:       PUD2026-000033
+                                                                                   Submittal Review #: 1st review – Comments Provided
+                                                                                                        2nd Review-Paperwork
+                                                                                                        3rd review-Paperwork
+
+ Documents Reviewed:
+  Ref#     Review #  Document Title:                                         Rev           Ref#       Review #      Document Title:                          Rev
+ SWDSM        all    City of Charleston Storm water Design Standards Manual,
+                     January 2020
+
+
+
+
+ Please provide a response to each review comment below (match text coloring to review for clarity) to show how the comment was addressed within your submittal.
+ This will help provide a thorough project review and ensure proper communication between the reviewer and the applicant. Without responses to comments,
+ subsequent submittals may not be reviewed. Resolution column is for City use only – A blank cell in this column indicates issue is still outstanding.
+ Please return the completed Word document to the Engineering Division concurrently with your next TRC (re)submittal.
+
+         Sheet/                                                                                                                                 Resolution
+  #                                            Review Comment                                              Response (Applicant)
+         Page #                                                                                                                                 (City Staff)
+  1.     All PDF     Please provide functional PDF bookmarks with sheet/page numbers     Functional PDF bookmarks with sheet/page numbers is   Resolved
+          Files:     (and abbreviated sheet/chapter titles) to expedite review. Check   provided.
+                     function of ‘action’ prior to submitting.
+
+  2.     Cover:      Include City PUD ID # PUD2026-000033 on cover. Provide a            PUD review case # with a description of work to be    Resolved
+                     description of all work being done at this stage.                  completed is included on cover sheet.
+
+
+
+
+ENGG-PUD2026-000033_3rd Review-Maybank PUD and Concept
+Plan
+             Department of Public Service – Engineering                                                                                                         Page 2 of 4
+             Division
+             Engineering Review Comment Sheet
+         Sheet/                                                                                                                                                       Resolution
+  #                                             Review Comment                                                      Response (Applicant)
+         Page #                                                                                                                                                       (City Staff)
+  3.     Cover:      Add the new 811 number with logo for the Palmetto Utility                  New 811 number with logo has been included on all sheets.           Resolved
+                     Protection Service (PUPS).
+
+                     Place Logo on any sheet(s) shows Excavation, Demolition, and any tree
+                     removal.
+
+
+
+
+  4.   Site Plan     Although individual lots do not have to be shown, the                       All lots are proposed to be single-family. Additional information is Resolved
+          – Lots:    types of lots/uses proposed should be provided (e.g.,                      provided on the site
+                                                                                                development summary within the land use section of sheet C2-00.
+                     single-family, townhouse, multi-family, commercial,
+                     civic)
+
+
+  5.    Site Plan:   Open space, public use areas, amenity areas and                             Requested information included within the Site Plan and Open       Resolved
+                     recreational areas, identify location (Provide more detail on Open         space Plan.
+                     Space).
+                     For PUD projects, label Street Types
+
+
+ 6.    Site Plan –   Show proposed street layout within the development including             Street layout is provided. Additional information to note R/W         Resolved
+        Streets:     connections to existing streets and adjacent properties. Streets should widths  and maintenance
+                                                                                             responsibilities is included on the Site Plan.
+                     be identified as public or private. Note R/W width and provide all
+                     right-of-way elements.
+
+
+
+
+ENGG-PUD2026-000033_3rd Review-Maybank PUD and Concept
+Plan
+             Department of Public Service – Engineering                                                                                                  Page 3 of 4
+             Division
+             Engineering Review Comment Sheet
+              Sheet/                                                                                                                                             Resolution
+     #                                                    Review                                                   Response (Applicant)
+              Page #                                                                                                                                             (City Staff)
+                                                         Comment
+     7.      Existing   Provide a topographic survey of the existing conditions and a          Surveyor is obtaining additional information as it relates to    Paperwork
+           Conditions / boundary survey or plat, both properly certified (signed and sealed) other comments within this concept
+              Survey:   by a Land Surveyor registered in South Carolina responsible for the review and was not able to return prior to resubmittal. A
+                        preparation of the survey.                                            signed and sealed certified copy of the
+                        All Surveyed sheets must be signed and sealed by a surveyor           survey will be provided prior to Concept Approval.
+                        registered in South Carolina responsible for the preparation of the
+                        survey.
+     8.     Site Plan – Rights-of-way/Streets: show the locations, names, and ROW widths All proposed improvements are being shown within row.                   Resolved
+             Streets:   of all existing streets within 150 feet of the property boundary with Names of streets will be reserved at time
+                        ownership and maintenance (state, county, city, community, private of preliminary plat. All existing streets and maintenance
+                        etc.) noted. Show all proposed improvements to existing public        responsibilities are provided.
+                        roadways (i.e., widening existing streets for turn lanes, etc.).
+
+
+
+     9.     Site Plan –   Provide ROW Cross-Section or roadway typical to show roadway           Multiple typical sections are being proposed as part of this   Paperwork
+             Streets:     length and width, sidewalk width, Curb and gutter dimensions and      PUD. All typical sections are provided
+                          concrete PSI being used.                                              on sheet C2-00. Additional notes for HMA, curb and gutter,
+                          Show all types of HMA being used, indicate Yield (lb./sq. yd or       concrete sidewalk, etc. are provided
+                          inches compacted).                                                    within the Road Notes.
+                          No typical are shown in plan sheet C2-00
+     10.     Site Plan:   Provide a concept site “Master Plan” layout with principal            Noted.                                                           Resolved
+                          dimensions. This must be prepared by a professional land.
+                          surveyor, Civil Engineer, or professional land planning consultant.
+
+
+             Site Plan:   Pedestrian trails and bike paths: Show circulation within the         Pedestrian trails and bike paths are provided. See open space    Resolved
+     11.                  Development if it will be in proposed design include connections to plan.
+                          existing streets and adjacent properties. Identify whether items will
+                          be within or outside of proposed ROW areas. Note width of trails
+                          and bike paths.
+
+
+
+
+ENGG-PUD2026-000033_3rd Review-Maybank PUD and Concept
+Plan
+            Department of Public Service – Engineering                                                                                                              Page 4 of 4
+            Division
+12..        Engineering
+        Grading         Reviewa Comment
+                and Provide               Sheet and drainage plan, labelling all
+                                complete grading                                                  Complete grading and drainage plan with drainage intent clearly        Resolved
+         Drainage.:     drainage stormwater pipes and structures.                                illustrated is provided.
+                       Clearly illustrate intended direction of stormwater run-off on all
+                       surfaces.
+
+13.     Grading and Provide all the information for any temporary Grading (cut and Fill) Cut and fill provided on grading plan. All easements shown are                  Resolved
+         Drainage: and drainage for this stage. Ensure all easements shown are           consistent with City design
+                    consistent with the width requirements of the City’s Stormwater      standards manual.
+                    Design Standards Manual (SWDSM).
+
+
+
+
+14.      Utility Plan: Provide a complete Utility Plan, showing all existing and proposed    Complete Utility Plan is provided. Electric power, gas, etc. shall be       Resolved
+                       connections to water, sewer, electric power, and gas, as applicable. coordinated  by owner within
+                       Provide a conceptual Utility Plan, showing any existing utility      the ROW   or GUE as needed during preliminary plat plan review
+                       easements, including any to be abandoned, or relocated. Show new     process.
+                       utility easements for new transmission lines (water, sewer, gas
+                       and/or electricity).
+
+
+15.         PUD:       Provide letter from St. John’s Water Co., Inc indicating public water     Letter from St. Johns Water Co is provided.                             Resolved
+                       and/or sewer capacity and availability for all the proposed new
+                       developments.
+
+
+
+
+ENGG-PUD2026-000033_3rd Review-Maybank PUD and Concept
+Plan
+             Department of Public Service – Engineering   Page 5 of 4
+             Division
+             Engineering Review Comment Sheet
+
+
+
+
+ENGG-PUD2026-000033_3rd Review-Maybank PUD and Concept
+Plan
+      Approval              Conditional Approval              Comments                      Agenda Item #_04_
+
+
+                                CITY OF CHARLESTON
+              DEPARTMENT OF TRAFFIC & TRANSPORTATION TRC REQUIREMENTS
+                    TRANSPORTATION PROJECT MANAGEMENT DIVISION
+                                      (843) 724-7372
+                                WallaceJ@charleston-sc.gov
+
+SITE: Maybank PUD and Concept Plan                                                         DATE: 8/06/2026
+TMS #: 279-00-00-010                           PLEASE NOTE: Final approval is contingent upon implementation of comments.
+3rd Review Comments: TRC-PUD2026-000033
+No TRC Comments.
+Other comments:
+1.   Request from Mayor at T&T Committee – Create an easy to understand aerial/concept plan showing the final
+     configuration of the signal, roadway network, and Heritage driveway.
+
+
+
+
+                                                       1
+
