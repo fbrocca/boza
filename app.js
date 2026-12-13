@@ -7,12 +7,20 @@
 (function () {
   'use strict';
 
-  const CENTER = [32.8323, -79.8284];
+  // Per-city settings (city.js next to the page). Mount Pleasant is the default.
+  const C = Object.assign({
+    slug: 'mount-pleasant', name: 'Mount Pleasant', gov: 'Town of Mount Pleasant', center: [32.8323, -79.8284],
+    boards: { boza: 'Zoning Appeals', planning: 'Planning', design: 'Design review' },
+    gisBase: 'https://maps.tompsc.com/arcgis/rest/services/Parcel_Search_New',
+    layers: [['Zoning districts', 'MPSC_Zoning_New', 2, 16], ['Flood zones (FEMA 2021)', 'MPSC_FloodZones', 3, 0], ['Future land use', 'MPSC_Land_Use_New', 3, 0]],
+    addressCard: true,
+  }, window.CITY || {});
+  const CENTER = C.center;
   const GROUPS = [
     { key: 'approved', label: 'Approved / adopted', test: (s) => /^(Approved|Adopted by Council|Approved by staff|Reversed)$/.test(s) },
     { key: 'conditions', label: 'Approved with conditions', test: (s) => s === 'Approved with conditions' },
     { key: 'denied', label: 'Denied', test: (s) => /^(Denied|Denied by Council|Upheld)$/.test(s) },
-    { key: 'pending', label: 'Pending / recommendation only', test: (s) => /^(Recommended approval|Recommended denial|Passed first reading|Deferred|No recommendation|Comments only)$/.test(s) },
+    { key: 'pending', label: 'Pending / recommendation only', test: (s) => /^(Recommended approval|Recommended denial|Passed first reading|Deferred|No recommendation|Comments only|Results not posted)$/.test(s) },
     { key: 'withdrawn', label: 'Withdrawn', test: (s) => s === 'Withdrawn' },
     { key: 'other', label: 'Other / see minutes', test: () => true },
   ];
@@ -23,7 +31,7 @@
   const eventTone = (d) => tone(/denied/i.test(d) ? 'denied' : /conditions/i.test(d) ? 'conditions'
     : /approv|adopt/i.test(d) && !/recommend/i.test(d) ? 'approved'
     : /withdr/i.test(d) ? 'withdrawn' : /defer|recommend|pending|comments only/i.test(d) ? 'pending' : 'other');
-  const BOARD = { boza: 'Zoning Appeals', planning: 'Planning', design: 'Design review' };
+  const BOARD = C.boards;
   const SHORT = { 'Annexation and zoning': 'Annexation', 'PD / development agreement amendment': 'PD amendment', 'Subdivision plat': 'Plat', 'Special exception': 'Special exc.' };
   const RELIEF = {
     front_setback: 'Front setback', side_setback: 'Side setback', rear_setback: 'Rear setback', multiple_setbacks: 'Several setbacks',
@@ -42,6 +50,7 @@
     'Recommended approval': 'Commission recommended approval. No Council decision found yet.',
     'Recommended denial': 'Commission recommended denial. No Council decision found yet.',
     'Passed first reading': 'Council passed first reading. Final reading not found yet.',
+    'Results not posted': 'Heard, but the City has not posted this meeting\'s results yet.',
   };
   const GEO_LABEL = {
     'parcel': 'Pin and outline from the county parcel record',
@@ -143,7 +152,7 @@
   ]);
   /* Town GIS layers drawn by the Town's map server for the current view (MapServer export),
      with the server's own legend shown while a layer is on. */
-  const TOWN_GIS = 'https://maps.tompsc.com/arcgis/rest/services/Parcel_Search_New';
+  const TOWN_GIS = C.gisBase;
   const legendBox = L.DomUtil.create('div', 'gis-legend');
   legendBox.hidden = true;
   map.getContainer().appendChild(legendBox);
@@ -185,11 +194,10 @@
     group.on('remove', () => { map.off('moveend', refresh); group.clearLayers(); shown = null; activeLegends.delete(name); renderLegends(); });
     return group;
   }
-  L.control.layers({ 'Map': streets, 'Satellite': satellite }, {
-    'Zoning districts': townLayer('Zoning districts', 'MPSC_Zoning_New', 2, 16), // drawn at 1:12,000 and closer
-    'Flood zones (FEMA 2021)': townLayer('Flood zones', 'MPSC_FloodZones', 3),
-    'Future land use': townLayer('Future land use', 'MPSC_Land_Use_New', 3),
-  }, { position: 'topright' }).addTo(map);
+  // [label, map service, layer id, min zoom]; Mount Pleasant's zoning is drawn at 1:12,000 and closer
+  L.control.layers({ 'Map': streets, 'Satellite': satellite },
+    Object.fromEntries(C.layers.map(([label, service, id, mz]) => [label, townLayer(label.replace(/ \(.*\)$/, ''), service, id, mz || 0)])),
+    { position: 'topright' }).addTo(map);
   const cluster = L.markerClusterGroup({
     // Group widely at city scale, tighter near street level, none from zoom 18.
     showCoverageOnHover: false, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 18,
@@ -513,7 +521,7 @@
     const badge = (href, title, text) => (href
       ? `<a class="badge badge-outline" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(title)}">${text}</a>`
       : `<span class="badge badge-outline" title="${esc(title)}">${text}</span>`);
-    if (z.zoning) parts.push(badge(z.zoning_link, 'Zoning district (Town of Mount Pleasant)', `Zoning ${esc(z.zoning.join(' / '))}${z.split ? ' (split)' : ''}`));
+    if (z.zoning) parts.push(badge(z.zoning_link, `Zoning district (${C.gov})`, `Zoning ${esc(z.zoning.join(' / '))}${z.split ? ' (split)' : ''}`));
     for (const o of z.overlays || []) parts.push(badge(o.link, o.label || 'Overlay district', `${esc(o.name)}${o.label ? ' · ' + esc(o.label) : ''}`));
     if (z.height) parts.push(`<span class="badge badge-outline" title="${esc(z.height_note || '')}">Height ${esc(z.height)}</span>`);
     if (z.flu) parts.push(`<span class="badge badge-outline" title="Comprehensive Plan future land use">Plan: ${esc(z.flu)}</span>`);
@@ -918,7 +926,8 @@
 
   // ---------- Follow (follow.js): what a Follow button on this page follows ----------
   const followAttr = (f, source) => `data-follow="${esc(JSON.stringify(f))}" data-source="${source}"`;
-  const followBtn = (f, source, text) => `<button class="btn btn-outline btn-sm follow-btn" type="button" ${followAttr(f, source)}>${window.MPFollow ? MPFollow.BELL : ''}${text}</button>`;
+  // Alerts read Mount Pleasant's agendas only; a city without them shows no Follow buttons (city.js follow: false).
+  const followBtn = (f, source, text) => C.follow === false ? '' : `<button class="btn btn-outline btn-sm follow-btn" type="button" ${followAttr(f, source)}>${window.MPFollow ? MPFollow.BELL : ''}${text}</button>`;
   document.addEventListener('keydown', (e) => {
     if (e.key !== 'Escape') return;
     if (document.querySelector('dialog[open]')) return;  // the browser closes the dialog; keep the property open
@@ -949,7 +958,7 @@
     const n = Math.round((new Date(iso + 'T12:00:00') - new Date(today + 'T12:00:00')) / 864e5);
     return n > 1 && n < 8 ? `in ${n} days` : '';
   }
-  const SHORT_BOARD = { boza: 'Zoning Appeals', pc: 'Planning Commission', pcom: 'Planning Committee', council: 'Town Council', hdpc: 'Historic District', drb: 'Design Review' };
+  const SHORT_BOARD = Object.assign({ boza: 'Zoning Appeals', pc: 'Planning Commission', pcom: 'Planning Committee', council: 'Town Council', hdpc: 'Historic District', drb: 'Design Review' }, C.shortBoards || {});
   function soonPopup(m, it) {
     return `<div class="preview-body">
       <span class="eyebrow">${esc(it.kind || '')} · ${esc(m.label)}</span>

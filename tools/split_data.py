@@ -33,8 +33,8 @@ def lite_prop(p):
     return out
 
 
-def main(site):
-    texts = json.load(open(os.path.join(DATA, "minutes-text.json")))
+def main(site, data=DATA):
+    texts = json.load(open(os.path.join(data, "minutes-text.json")))
     by_prop = collections.defaultdict(dict)
     for eid, t in texts.items():
         if t:
@@ -44,7 +44,7 @@ def main(site):
     for pid, d in by_prop.items():
         with open(os.path.join(out, f"{pid}.json"), "w") as f:
             json.dump(d, f, separators=(",", ":"))
-    full = json.load(open(os.path.join(DATA, "properties.json")))
+    full = json.load(open(os.path.join(data, "properties.json")))
     props = full["properties"]
     pdir = os.path.join(site, "data", "prop")
     os.makedirs(pdir, exist_ok=True)
@@ -64,4 +64,4 @@ def main(site):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(*sys.argv[1:])  # <site_dir> [<data_dir>]

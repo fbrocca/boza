@@ -199,6 +199,32 @@ the requirement and flags when most comparables were decided under the old code.
 PD and some special districts are not tabulated. Update the JSON when the code
 is amended.
 
+## City of Charleston (`/charleston/`, `tools/charleston/`)
+
+The same map, for the City of Charleston, at zoningrecord.com/charleston/. First release:
+Board of Zoning Appeals (Zoning, and Site Design), Planning Commission, and City Council
+zoning-map ordinances, from 2013. Not yet: Board of Architectural Review, Design Review Board,
+upcoming agendas, alerts, neighborhood pages, property pages.
+
+- `fetch.py` reads the City's CivicPlus Agenda Center (categories 3, 2, 5, 7). The BZA records
+  decisions in a "Meeting Results" file per meeting (before about 2019, the agenda marked
+  "APPROVED XX"); the Planning Commission and Council post minutes. Only the text is kept, in
+  `sources/charleston/<board>/`, with every row of the Agenda Center listed in
+  `sources/charleston/index.csv`. The City's robots.txt asks for 10 seconds between requests;
+  the script waits for it and resumes where it stopped.
+- `extract.py` reads BZA items (application number, TMS, neighborhood, zoning, request,
+  decision, vote). `extract_pc.py` reads Planning Commission items and the motion that follows
+  them. `extract_council.py` reads zoning-map ordinances and the reading each got. Owner and
+  applicant lines are never read.
+- `build.py` groups hearings into cases per parcel (BZA by application number; Commission items
+  joined to Council ordinances by TMS within 18 months) and writes
+  `data/charleston/properties.json` in the Mount Pleasant format. Parcels come from Charleston
+  County GIS (`tools/parcels.py`). Meetings whose results the City has not posted show
+  "Results not posted".
+- `tools/city_site.py` builds `/charleston/` from the Mount Pleasant front end: `city.js` holds
+  the city's settings (map centre, the City's zoning layers, no Follow), and the map page and a
+  short home page get the city's text.
+
 ## What's here
 
 | Path | What |
