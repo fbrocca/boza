@@ -25,7 +25,7 @@ import sys
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SRC = os.path.join(ROOT, "sources", "charleston")
 
-ORD = re.compile(r"(?:^|\n)\s*(?:(\d{4}-\d{1,3})\s+)?AN ORDINANCE TO AMEND THE ZONING ORDINANCE(.{0,1600}?)CLASSIFICATION\s*\.", re.S | re.I)
+ORD = re.compile(r"(?:^|\n)\s*(?:(\d{4}\s*[-–—]\s*\d{1,3})\s*[-–—]?\s+)?AN ORDINANCE TO AMEND THE ZONING ORDINANCE(.{0,1600}?)CLASSIFICATION\s*\.", re.S | re.I)
 TMS10 = re.compile(r"(\d{3})-?(\d{2})-?(\d{2})-?(\d{3})")
 READING = [
     (re.compile(r"ratified", re.I), "Ratified"),
@@ -61,7 +61,7 @@ def parse(text, date, url):
         to = re.search(r"\bTO (.+?)$", body, re.I) if frm else re.search(r"BE ZONED (.+?)$", body, re.I)
         reading = reading_before(text, m.start())
         out.append({
-            "date": date, "ord": m.group(1), "tms": tms,
+            "date": date, "ord": re.sub(r"\s|[–—]", lambda x: "" if x.group().isspace() else "-", m.group(1)) if m.group(1) else None, "tms": tms,
             "address": addr.group(1).strip(" ,").title() if addr else None,
             "from": frm.group(1).strip().title() if frm else None,
             "to": to.group(1).strip().title() if to else None,
