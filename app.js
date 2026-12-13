@@ -13,7 +13,7 @@
     boards: { boza: 'Zoning Appeals', planning: 'Planning', design: 'Design review' },
     gisBase: 'https://maps.tompsc.com/arcgis/rest/services/Parcel_Search_New',
     layers: [['Zoning districts', 'MPSC_Zoning_New', 2, 16], ['Flood zones (FEMA 2021)', 'MPSC_FloodZones', 3, 0], ['Future land use', 'MPSC_Land_Use_New', 3, 0]],
-    addressCard: true,
+    addressCard: true, plan: true, pages: true, parcelSource: 'county', excerptLabel: 'Minutes',
   }, window.CITY || {});
   const CENTER = C.center;
   const GROUPS = [
@@ -53,7 +53,7 @@
     'Results not posted': 'Heard, but the City has not posted this meeting\'s results yet.',
   };
   const GEO_LABEL = {
-    'parcel': 'Pin and outline from the county parcel record',
+    'parcel': `Pin and outline from the ${C.parcelSource} parcel record`,
     'address point': 'Pin from the county address point',
     'address point (TMS in minutes did not match)': 'Pin from the county address point (the TMS in the minutes points elsewhere)',
     'street estimate': 'Approximate pin, estimated along the street',
@@ -464,7 +464,7 @@
   function eventLinks(e) {
     const pdf = e.town ? `${e.town}#page=${e.page}` : null;
     return `${videoLink(e)}${docLinks(e)}
-      <button class="btn btn-secondary btn-sm" type="button" data-excerpt="${esc(e.id)}" aria-expanded="false">${ICON.text}<span>Minutes</span></button>
+      <button class="btn btn-secondary btn-sm" type="button" data-excerpt="${esc(e.id)}" aria-expanded="false">${ICON.text}<span>${C.excerptLabel}</span></button>
       ${pdf ? `<a class="btn btn-ghost btn-sm" href="${esc(pdf)}" target="_blank" rel="noopener">${ICON.ext}PDF p.${e.page}</a>` : ''}
 `;
   }
@@ -601,10 +601,10 @@
       ${zoningHtml(p)}
       <div class="detail-actions">
         ${hoodLink(p)}
-        <div class="detail-btns">
-          <a class="btn btn-primary btn-sm" href="plan.html?address=${encodeURIComponent(p.address)}">Plan a request here</a>
-          <a class="btn btn-ghost btn-sm" href="p/${propSlug(p)}/" data-track="property/permalink">Permanent page</a>
-        </div>
+        ${C.plan || C.pages ? `<div class="detail-btns">
+          ${C.plan ? `<a class="btn btn-primary btn-sm" href="plan.html?address=${encodeURIComponent(p.address)}">Plan a request here</a>` : ''}
+          ${C.pages ? `<a class="btn btn-ghost btn-sm" href="p/${propSlug(p)}/" data-track="property/permalink">Permanent page</a>` : ''}
+        </div>` : ''}
         ${p.geo ? `<p class="geo-note">${esc(GEO_LABEL[p.geo] || p.geo)}</p>` : ''}
         <p class="report-row"><button type="button" class="linklike" data-report="${esc(p.id)}" data-report-label="${esc(p.address)}">Report an error</button></p>
       </div>`;
@@ -634,7 +634,7 @@
     const box = document.getElementById('ex-' + id);
     const label = btn.querySelector('span');
     if (!box.hidden) {
-      box.hidden = true; btn.setAttribute('aria-expanded', 'false'); label.textContent = 'Minutes';
+      box.hidden = true; btn.setAttribute('aria-expanded', 'false'); label.textContent = C.excerptLabel;
       return;
     }
     const pid = id.split('~')[0];

@@ -89,15 +89,42 @@ def excerpt_and_page(url, needle, length=1600):
             break
         back = prev
     chunk = t[max(0, start): i + length]
-    chunk = strip_parties(chunk.replace("\f", "\n"))
+    chunk = chunk.replace("\f", "\n")
+    # "... in Charleston County. Owner: <names>" mid-line: put the party on its own line so it is dropped
+    chunk = re.sub(r"(?<=\S)[ \t]+((?:Property )?(?:Owners?|Applicants?|Appellants?)\s*:)", r"\n\1", chunk)
+    chunk = re.sub(r"\s*The\s+propert(?:y|ies)\s+(?:is|are)\s+owned\s+by[^.]*(?:\.|$)", "", chunk, flags=re.I)
+    chunk = re.sub(r"\n[^\n]*\bminutes\b[^\n]*\bPage \d+[^\n]*", "", chunk)  # running page headers
+    chunk = strip_parties(chunk)
     # Keep the item and its motion, never the discussion (speakers at public comment are residents).
-    lines, kept = chunk.split("\n"), []
+    lines, kept, notes, seen_ord = chunk.split("\n"), [], False, False
     for k, ln in enumerate(lines):
-        if k and re.match(r"^\S", ln) and not re.match(r"^(DECISION|MOTION|MADE BY|VOTE|NOTES|APPROVED|DISAPPROVED)", ln.strip()):
+        st = ln.strip()
+        if k and re.match(r"^\S", ln) and not re.match(r"^(DECISION|MOTION|MADE BY|VOTE|NOTES|APPROVED|DISAPPROVED)", st):
             break
+        if any(x.strip() for x in kept) and re.match(r"\d{1,2}\.\s", st):  # the next agenda item
+            break
+        is_ord = re.match(r"(\d{4}\s*[-–—]\s*\d{1,3}\s*[-–—]?\s+)?An ordinance\b", st, re.I)
+        if is_ord and seen_ord:  # the next ordinance
+            break
+        if re.search(r"\bsaid\b\s*,?\s*[“\"]", st):  # Council floor discussion
+            break
+        if seen_ord and not st and re.search(r"classification\.|reading\)", "\n".join(kept[-4:]), re.I):
+            break  # end of the ordinance paragraph
+        seen_ord = seen_ord or bool(is_ord) or "ordinance" in st.lower()
+        if st.startswith("NOTES"):  # discussion notes can name audience members
+            notes = True
+            continue
+        if notes:
+            if st and not re.match(r"(DECISION|MOTION|MADE BY|VOTE)\b", st):
+                continue
+            notes = False
         kept.append(ln)
     item = "\n".join(kept).strip()
-    mot = re.search(r"On a motion of [^.]*?(?:voted|Commission)[^.]*\.", t[i:i + 20000].replace("\n", " "))
+    if seen_ord or re.search(r"\bbe\s+(?:re)?zoned\b", item, re.I):  # Council titles end "... CLASSIFICATION. <OWNER NAMES>.": stop at the classification
+        m = re.search(r"classification\s*\.", item, re.I)
+        if m:
+            item = item[:m.end()]
+    mot = re.search(r"On a motion of [^.]*?Planning Commission[^.]*\.", t[i:i + 20000].replace("\n", " "))
     if mot and "DECISION:" not in item and "APPROVED" not in item:
         item += "\n\n" + re.sub(r"\s+", " ", mot.group(0))
     chunk = item
@@ -227,6 +254,10 @@ def main():
     # ---- finish: ids, minutes text, sort
     out = []
     for p in props.values():
+        for c in p["cases"]:  # last guard: no owner or applicant names in any request text
+            c["request"] = re.sub(r"\s*\b(?:Property )?(?:Owners?|Applicants?|Appellants?|Agents?)\s*:.*?(?=\b(?:APPROVED|DENIED|DEFERRED|WITHDRAWN)\b|$)",
+                                  " ", c["request"] or "", flags=re.S).strip()
+            c["request"] = re.sub(r"\s*The\s+propert(?:y|ies)\s+(?:is|are)\s+owned\s+by[^.]*(?:\.|$)", "", c["request"], flags=re.I)
         p["cases"].sort(key=lambda c: c["date"], reverse=True)
         n = collections.Counter()
         for c in p["cases"]:

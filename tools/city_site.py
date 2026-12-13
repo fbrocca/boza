@@ -25,7 +25,7 @@ CITIES = {
         "gisBase": "https://gis.charleston-sc.gov/arcgis2/rest/services/External",
         "layers": [["Zoning districts", "Zoning", 66, 15], ["Old and Historic District", "Zoning", 4, 0],
                    ["Old City Height Districts", "Zoning", 0, 0]],
-        "addressCard": False, "follow": False,
+        "addressCard": False, "follow": False, "plan": False, "pages": False, "parcelSource": "City", "excerptLabel": "Excerpt",
         "shortBoards": {"council": "City Council"},
         "agendas": "https://www.charleston-sc.gov/AgendaCenter",
         "boards_text": "the Board of Zoning Appeals (Zoning and Site Design), the Planning Commission and City Council",
@@ -151,6 +151,12 @@ def main(site_root, city):
     with open(os.path.join(out, "index.html"), "w") as f:
         f.write(page_home(city, cfg, meta, recent))
     split_data.main(out, data)
+    # files the shared map asks for that this city does not have yet (no recordings,
+    # neighborhood pages or upcoming agendas in the first release): empty, so no 404s
+    for name, empty in (("videos", {}), ("video-moments", {}), ("neighborhoods", {"hoods": [], "assign": {}}),
+                        ("upcoming", {"meetings": []})):
+        with open(os.path.join(out, "data", name + ".json"), "w") as f:
+            json.dump(empty, f)
     print(f"{city}: {meta['properties']} properties, {meta['mapped']} mapped, site at {out}")
 
 
