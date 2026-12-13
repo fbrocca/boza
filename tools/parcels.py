@@ -85,7 +85,26 @@ def label_point(ring):
     return best or c
 
 
+# The City of Charleston's own parcel layer (same TMS numbers). Used with PARCELS=city-of-charleston,
+# for when the county service is slow or unreachable. Only TMS and acreage are requested, never OWNER.
+CITY_URL = "https://gis.charleston-sc.gov/arcgis2/rest/services/External/mapnetExternal/MapServer/4/query"
+
+
 def fetch(pids):
+    if os.environ.get("PARCELS") == "city-of-charleston":
+        q = urllib.parse.urlencode({
+            "where": "TMS IN (" + ",".join(f"'{p}'" for p in pids) + ")",
+            "outFields": "TMS,GISACRES", "outSR": 4326, "returnGeometry": "true",
+            "geometryPrecision": 6, "maxAllowableOffset": 0.00001, "f": "json",
+        })
+        with urllib.request.urlopen(CITY_URL + "?" + q, timeout=120) as r:
+            data = json.load(r)
+        if "error" in data:
+            raise RuntimeError(data["error"])
+        for ft in data["features"]:
+            a = ft["attributes"]
+            ft["attributes"] = {"PID": a["TMS"], "ACRES_CAL": a.get("GISACRES")}
+        return data["features"]
     q = urllib.parse.urlencode({
         "where": "PID IN (" + ",".join(f"'{p}'" for p in pids) + ")",
         "outFields": "PID,ACRES_CAL", "outSR": 4326, "returnGeometry": "true",
@@ -137,7 +156,7 @@ def main(out_path, *case_paths):
         for t in chunk:
             cache[t] = got.get(t.replace("-", ""))
         print(f"  {i + len(chunk)}/{len(tms)}: {len(got)} found")
-    todo = [t for t, v in cache.items() if v and "address" not in v]
+    todo = [t for t, v in cache.items() if v and "address" not in v] if os.environ.get("REVERSE", "1") == "1" else []
     with ThreadPoolExecutor(6) as pool:
         for t, a in zip(todo, pool.map(lambda t: reverse(cache[t]), todo)):
             cache[t]["address"] = a

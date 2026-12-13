@@ -150,7 +150,8 @@
     input.addEventListener('focus', () => { load().then(() => { if (document.activeElement === input && input.value.trim()) update(); }).catch(() => {}); });
     input.addEventListener('input', () => {
       clearTimeout(t);
-      t = setTimeout(() => { if (data) update(); else load().then(() => update()).catch(() => close()); }, 50);
+      // No address list for this city: still show the case suggestions (opts.extra)
+      t = setTimeout(() => { if (data) update(); else load().then(() => update()).catch(() => update()); }, 50);
     });
     input.addEventListener('keydown', (e) => {
       if (list.hidden) { if (e.key === 'ArrowDown' && input.value.trim()) { update(); setActive(0); e.preventDefault(); } return; }
