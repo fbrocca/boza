@@ -10379,5 +10379,7172 @@
 "to": "Single-Family Residential (Sr-1)",
 "reading": "First reading",
 "source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232021-6280"
+},
+{
+"date": "2021-02-09",
+"ord": "2021-011",
+"tms": [
+"463-16-03-041"
+],
+"address": "14 F Street",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227"
+},
+{
+"date": "2021-02-09",
+"ord": "2021-012",
+"tms": [
+"459-01-03-031"
+],
+"address": "578 Meeting Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227"
+},
+{
+"date": "2021-02-09",
+"ord": "2021-013",
+"tms": [
+"459-01-03-031"
+],
+"address": "578 Meeting Street",
+"from": "2.5-3 Story Old Height District",
+"to": "3.5 Story Old Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227"
+},
+{
+"date": "2021-02-09",
+"ord": "2021-015",
+"tms": [
+"358-10-00-087"
+],
+"address": "2891 Doncaster Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227"
+},
+{
+"date": "2021-02-09",
+"ord": "2021-016",
+"tms": [
+"343-07-00-113",
+"343-07-00-193"
+],
+"address": "333 Fleming Rd, Units C1-C4 And D1-D4",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227"
+},
+{
+"date": "2021-01-26",
+"ord": null,
+"tms": [
+"463-16-03-041"
+],
+"address": "14 F Street",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182"
+},
+{
+"date": "2021-01-26",
+"ord": null,
+"tms": [
+"459-01-03-031"
+],
+"address": "578 Meeting Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182"
+},
+{
+"date": "2021-01-26",
+"ord": null,
+"tms": [
+"459-01-03-031"
+],
+"address": "578 Meeting Street",
+"from": "2.5- 3 Story Old Height District",
+"to": "3.5 Story Old Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182"
+},
+{
+"date": "2021-01-26",
+"ord": null,
+"tms": [
+"358-10-00-087"
+],
+"address": "2891 Doncaster Drive",
+"from": null,
+"to": "Single-Family Residence (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182"
+},
+{
+"date": "2021-01-26",
+"ord": null,
+"tms": [
+"343-07-00-113",
+"343-07-00-193"
+],
+"address": "333 Fleming Road, Units C1-C4 And D1-D4",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182"
+},
+{
+"date": "2021-01-12",
+"ord": "2021-004",
+"tms": [
+"310-12-00-061"
+],
+"address": "363 Lynwood Drive",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122021-6138"
+},
+{
+"date": "2020-12-15",
+"ord": null,
+"tms": [
+"310-12-00-061"
+],
+"address": "363 Lynwood Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152020-6096"
+},
+{
+"date": "2020-12-15",
+"ord": null,
+"tms": [
+"351-02-00-021"
+],
+"address": "Ashley River Road And Wallace Lane",
+"from": null,
+"to": "Diverse Residential (Dr-12)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152020-6096"
+},
+{
+"date": "2020-12-01",
+"ord": "2020-168",
+"tms": [
+"353-14-00-095"
+],
+"address": "1858 Christian Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012020-6064"
+},
+{
+"date": "2020-12-01",
+"ord": "2020-169",
+"tms": [
+"353-14-00-220"
+],
+"address": "1824 Sandcroft Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012020-6064"
+},
+{
+"date": "2020-12-01",
+"ord": "2020-170",
+"tms": [
+"350-14-00-086"
+],
+"address": "The Property On Wappoo Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012020-6064"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"460-11-04-078"
+],
+"address": "121 Cannon Street",
+"from": "Diverse Residential (Dr- 2F)",
+"to": "Limited Business (Lb)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"460-11-04-080"
+],
+"address": "217 Ashley Avenue",
+"from": "Diverse Residential (Dr- 2F)",
+"to": "Limited Business (Lb)",
+"reading": "Denied",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"460-11-04-076"
+],
+"address": "125 Cannon Street",
+"from": "Diverse Residential (Dr- 2F)",
+"to": "Limited Business (Lb)",
+"reading": "Denied",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"353-14-00-095"
+],
+"address": "1858 Christian Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"353-14-00-220"
+],
+"address": "1824 Sandcroft Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-24",
+"ord": null,
+"tms": [
+"350-14-00-086"
+],
+"address": "The Property On Wappoo Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242020-6040"
+},
+{
+"date": "2020-11-10",
+"ord": "2020-154",
+"tms": [
+"460-11-04-023"
+],
+"address": "102 President Street",
+"from": "4 Story Old City Height District",
+"to": "5 Story Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102020-5986"
+},
+{
+"date": "2020-11-10",
+"ord": "2020-157",
+"tms": [
+"353-15-00-033"
+],
+"address": "1569 North Pinebark Lane",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102020-5986"
+},
+{
+"date": "2020-10-27",
+"ord": null,
+"tms": [
+"460-11-04-023"
+],
+"address": "102 President Street",
+"from": "4 Story Old City Height District",
+"to": "5 Story Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10272020-5935"
+},
+{
+"date": "2020-10-27",
+"ord": null,
+"tms": [
+"353-15-00-033"
+],
+"address": "1569 North Pinebark Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10272020-5935"
+},
+{
+"date": "2020-10-13",
+"ord": "2020-136",
+"tms": [
+"464-02-00-052"
+],
+"address": "1814 Harmon Street",
+"from": "General Business (Gb)",
+"to": "Light Industrial (Li)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132020-5892"
+},
+{
+"date": "2020-10-13",
+"ord": "2020-137",
+"tms": [
+"355-16-00-069"
+],
+"address": "2444 Quail Hollow Court",
+"from": null,
+"to": "Diverse Residential (Dr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132020-5892"
+},
+{
+"date": "2020-10-13",
+"ord": "2020-138",
+"tms": [
+"353-12-00-017"
+],
+"address": "2229 Weepoolow Trail",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132020-5892"
+},
+{
+"date": "2020-10-13",
+"ord": "2020-139",
+"tms": [
+"353-15-00-037"
+],
+"address": "1551 North Pinebark Lane",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132020-5892"
+},
+{
+"date": "2020-09-22",
+"ord": "2020-125",
+"tms": [
+"460-04-04-074",
+"460-04-04-078",
+"460-04-04-080",
+"460-04-04-086"
+],
+"address": "Property Located On Sheppard Street",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud) Classification (Sheppard Street Pud), With The Planned Unit Development Guidelines Attached Hereto And Incorporated Herein By Reference To Serve As The Development Plan For Such Property, And Removing The Accommodations Overlay Zone (A)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": "2020-126",
+"tms": [
+"355-16-00-025"
+],
+"address": "2421 Ashley River Road",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": "2020-127",
+"tms": [
+"460-04-01-103"
+],
+"address": "2 Race Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": "2020-128",
+"tms": [
+"460-04-01-103"
+],
+"address": "2 Race Street",
+"from": "2.5 Story Old City Height District",
+"to": "3 Story Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": null,
+"tms": [
+"464-02-00-052"
+],
+"address": "1814 Harmon Street",
+"from": "General Business (Gb) City Of Charleston September 22, 2020 Page 25",
+"to": "Light Industrial (Li)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": null,
+"tms": [
+"355-16-00-069"
+],
+"address": "2444 Quail Hollow Court",
+"from": null,
+"to": "Diverse Residential (Dr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": null,
+"tms": [
+"353-12-00-017"
+],
+"address": "2229 Weepoolow Trail",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-22",
+"ord": null,
+"tms": [
+"353-15-00-037"
+],
+"address": "1551 North Pinebark Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222020-5822"
+},
+{
+"date": "2020-09-08",
+"ord": "2020-115",
+"tms": [
+"306-00-00-090"
+],
+"address": "Property Located On Lochaven Drive",
+"from": "General Office (Go)",
+"to": "Business Park (Bp)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082020-5776"
+},
+{
+"date": "2020-09-08",
+"ord": "2020-117",
+"tms": [
+"343-10-00-002"
+],
+"address": "416 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082020-5776"
+},
+{
+"date": "2020-09-08",
+"ord": "2020-118",
+"tms": [
+"343-10-00-019"
+],
+"address": "450 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082020-5776"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"306-00-00-090"
+],
+"address": "Property Located On Lochaven Drive",
+"from": "General Office (Go)",
+"to": "Business Park (Bp)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"460-04-04-074",
+"460-04-04-078",
+"460-04-04-080",
+"460-04-04-086"
+],
+"address": "Property Located On Sheppard Street",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud) Classification (Sheppard Street Pud) And Removed From The Accommodations Overlay Zone (A)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"343-10-00-002"
+],
+"address": "416 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"343-10-00-019"
+],
+"address": "450 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-098",
+"tms": [
+"464-02-00-107"
+],
+"address": "Previously Unzoned Former Summerville Avenue Right-Of-Way",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-104",
+"tms": [
+"457-02-02-001"
+],
+"address": "295 Calhoun Street",
+"from": "85/30 Old City Height District",
+"to": "7 Story Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-105",
+"tms": [
+"425-13-00-031"
+],
+"address": "1144 Folly Road",
+"from": "Single- Family Residential (Sr-1)",
+"to": "Residential Office (Ro) And Folly Road Overlay (Fro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-106",
+"tms": [
+"313-00-00-043"
+],
+"address": "Properties Located On Maybank Highway",
+"from": "Single-Family Residential (Sr-6) And General Business (Gb)",
+"to": "Planned Unit Development (South Station) (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-107",
+"tms": [
+"313-00-00-306"
+],
+"address": "Properties Located In Maybank Highway",
+"from": null,
+"to": "Planned Unit Development (South Station) (Pud)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-108",
+"tms": [
+"343-11-00-111"
+],
+"address": "340 And 342 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-109",
+"tms": [
+"310-07-00-090"
+],
+"address": "513 Arlington Drive",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-110",
+"tms": [
+"352-10-00-015"
+],
+"address": "1384 Joy Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-111",
+"tms": [
+"343-05-00-042"
+],
+"address": "230 Yates Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-112",
+"tms": [
+"334-03-00-023"
+],
+"address": "1837 Bentgrass Court",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-113",
+"tms": [
+"424-05-00-030"
+],
+"address": "334 Folly Road",
+"from": null,
+"to": "General Business (Gb) And Folly Road Overlay (Fro)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": "2020-114",
+"tms": [
+"307-05-00-015"
+],
+"address": "Property Located On Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"355-16-00-025"
+],
+"address": "2421 Ashley River Road",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"460-04-01-103"
+],
+"address": "2 Race Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-08-18",
+"ord": null,
+"tms": [
+"460-04-01-103"
+],
+"address": "2 Race Street",
+"from": "2.5 Story Old City Height District",
+"to": "3 Story Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182020-5711"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"457-02-02-001"
+],
+"address": "295 Calhoun Street",
+"from": "85/30 Old City Height District",
+"to": "7 Story Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"425-13-00-031"
+],
+"address": "1144 Folly Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Residential Office (Ro) And Folly Road Overlay (Fro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"313-00-00-043"
+],
+"address": "Properties Located On Maybank Highway",
+"from": "Single-Family Residential (Sr-6) And General Business (Gb)",
+"to": "Planned Unit Development (South Station) (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"313-00-00-306"
+],
+"address": "Properties Located In Maybank Highway",
+"from": null,
+"to": "Planned Unit Development (South Station) (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"460-04-04-003"
+],
+"address": "276 Coming Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"343-11-00-111"
+],
+"address": "340 And 342 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"310-07-00-090"
+],
+"address": "513 Arlington Drive",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"352-10-00-015"
+],
+"address": "1384 Joy Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"343-05-00-042"
+],
+"address": "230 Yates Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"334-03-00-023"
+],
+"address": "1837 Bentgrass Court",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-28",
+"ord": null,
+"tms": [
+"424-05-00-030"
+],
+"address": "334 Folly Road",
+"from": null,
+"to": "General Business (Gb) And Folly Road Overlay (Fro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07282020-5654"
+},
+{
+"date": "2020-07-14",
+"ord": null,
+"tms": [
+"464-02-00-107"
+],
+"address": "Previously Unzoned Former Summerville Avenue Right-Of-Way",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07142020-5624"
+},
+{
+"date": "2020-06-23",
+"ord": null,
+"tms": [
+"307-05-00-015"
+],
+"address": "Property Located On Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06232020-5576"
+},
+{
+"date": "2020-05-26",
+"ord": "2020-062",
+"tms": [
+"459-05-01-067"
+],
+"address": "220 Nassau Street",
+"from": "Diverse Residential (Dr- 2)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262020-5491"
+},
+{
+"date": "2020-05-26",
+"ord": null,
+"tms": [
+"354-12-00-004"
+],
+"address": "Ashley River Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Limited Business (Lb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262020-5491"
+},
+{
+"date": "2020-05-26",
+"ord": "2020-063",
+"tms": [
+"340-00-00-099"
+],
+"address": "1970 Delaney Drive",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single-Family Residential (Sr- 4)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262020-5491"
+},
+{
+"date": "2020-03-24",
+"ord": null,
+"tms": [
+"459-05-01-067"
+],
+"address": "220 Nassau Street",
+"from": "Diverse Residential (Dr-2)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03242020-5372"
+},
+{
+"date": "2020-03-24",
+"ord": null,
+"tms": [
+"354-12-00-004"
+],
+"address": "Ashley River Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03242020-5372"
+},
+{
+"date": "2020-03-24",
+"ord": null,
+"tms": [
+"340-00-00-099"
+],
+"address": "1970 Delaney Drive",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single-Family Residential (Sr-4)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03242020-5372"
+},
+{
+"date": "2020-03-10",
+"ord": "2020-033",
+"tms": [
+"418-13-00-092"
+],
+"address": "114 Tall Oak Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03102020-5329"
+},
+{
+"date": "2020-02-25",
+"ord": "2020-025",
+"tms": [
+"464-14-00-191"
+],
+"address": "1320 King Street Extension",
+"from": "8 And 2.5 Old City Height Districts",
+"to": "4-12 Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02252020-5282"
+},
+{
+"date": "2020-02-25",
+"ord": "2020-026",
+"tms": [
+"464-14-00-191"
+],
+"address": "Previously Unzoned Rail Right-Of-Way Located At 1320 King Street Extension",
+"from": null,
+"to": "Upper Peninsula District (Up)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02252020-5282"
+},
+{
+"date": "2020-02-25",
+"ord": null,
+"tms": [
+"418-13-00-092"
+],
+"address": "114 Tall Oak Avenue",
+"from": null,
+"to": "Single Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02252020-5282"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-015",
+"tms": [
+"459-05-03-025"
+],
+"address": "32 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Residential Office (Ro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-016",
+"tms": [
+"418-09-00-075"
+],
+"address": "101 Sycamore Avenue",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Residential Office (Ro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-017",
+"tms": [
+"353-11-00-003"
+],
+"address": "1565 Hutton Place",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-018",
+"tms": [
+"418-15-00-063"
+],
+"address": "758 Arcadian Way",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-019",
+"tms": [
+"352-09-00-081"
+],
+"address": "1440 Dorset Lane",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-020",
+"tms": [
+"351-12-00-111"
+],
+"address": "1249 Wisteria Road",
+"from": null,
+"to": "Single- Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-021",
+"tms": [
+"351-11-00-021"
+],
+"address": "1701 Woodcrest Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-02-11",
+"ord": "2020-022",
+"tms": [
+"351-11-00-027"
+],
+"address": "1623 Woodcrest Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112020-5254"
+},
+{
+"date": "2020-01-28",
+"ord": "2020-011",
+"tms": [
+"458-01-02-064",
+"458-01-02-067"
+],
+"address": "7 Calhoun Street",
+"from": "Mixed Use (Mu-2)",
+"to": "Planned Unit Development (Gadsdenboro Park Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": "2020-012",
+"tms": [
+"458-01-02-064",
+"458-01-02-067"
+],
+"address": "7 Calhoun Street",
+"from": "30/56V Old City Height District",
+"to": "6 Story Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"459-05-03-025"
+],
+"address": "32 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"418-09-00-075"
+],
+"address": "101 Sycamore Avenue",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"353-11-00-003"
+],
+"address": "1565 Hutton Place",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"418-15-00-063"
+],
+"address": "758 Arcadian Way",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"352-09-00-081"
+],
+"address": "1440 Dorset Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"351-12-00-111"
+],
+"address": "1249 Wisteria Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"351-11-00-021"
+],
+"address": "1701 Woodcrest Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": null,
+"tms": [
+"351-11-00-027"
+],
+"address": "1623 Woodcrest Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-28",
+"ord": "2020-013",
+"tms": [
+"343-07-00-067"
+],
+"address": "403 Fleming Road",
+"from": null,
+"to": "Light Industrial (Li)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01282020-5209"
+},
+{
+"date": "2020-01-14",
+"ord": "2020-001",
+"tms": [
+"460-07-04-106"
+],
+"address": "52 Kennedy Street",
+"from": "Height District 2.5 (2.5)",
+"to": "Height District 3 (3.0)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2020-01-14",
+"ord": "2020-002",
+"tms": [
+"459-13-04-045"
+],
+"address": "80 Alexander Street",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2020-01-14",
+"ord": "2020-005",
+"tms": [
+"343-11-00-117"
+],
+"address": "320 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2020-01-14",
+"ord": "2020-006",
+"tms": [
+"311-00-00-090"
+],
+"address": "Property Located On Brickyard Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2020-01-14",
+"ord": null,
+"tms": [
+"464-14-00-191"
+],
+"address": "Previously Unzoned Rail Right-Of-Way Located At 1320 King Street Extension",
+"from": null,
+"to": "Upper Peninsula District (Up)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2020-01-14",
+"ord": null,
+"tms": [
+"464-14-00-191"
+],
+"address": "1320 King Street Extension",
+"from": "8 And 2.5 Old City Height District",
+"to": "4-12 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142020-5170"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"460-07-04-106"
+],
+"address": "52 Kennedy Street",
+"from": "Height District 2.5 (2.5)",
+"to": "Height District 3 (3.0)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"459-13-04-045"
+],
+"address": "80 Alexander Street",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"343-11-00-117"
+],
+"address": "320 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"311-00-00-090"
+],
+"address": "Property Located On Brickyard Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"458-01-02-064",
+"458-01-02-067"
+],
+"address": "7 Calhoun Street",
+"from": "Mixed Use (Mu-2)",
+"to": "Planned Unit Development (Gadsdenboro Park Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-17",
+"ord": null,
+"tms": [
+"458-01-02-064",
+"458-01-02-067"
+],
+"address": "7 Calhoun Street",
+"from": "30/56V Old City Height District",
+"to": "6 Story Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172019-5125"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-131",
+"tms": [
+"310-04-00-009",
+"351-05-00-043",
+"351-09-00-015"
+],
+"address": "Properties On Sam Rittenberg Boulevard And Orleans Road",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud) (Epic Center)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-123",
+"tms": [
+"460-04-04-004"
+],
+"address": "At 98 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-124",
+"tms": [
+"350-07-00-045"
+],
+"address": "1522 Balsam Street",
+"from": "Single- And Two- Family Residential (Str)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-125",
+"tms": [
+"459-06-04-021"
+],
+"address": "645 East Bay Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Work Force Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-126",
+"tms": [
+"307-10-00-037"
+],
+"address": "2988 Bolton Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": "2019-127",
+"tms": [
+"350-10-00-144"
+],
+"address": "333 And 335 Wappoo Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-12-03",
+"ord": null,
+"tms": [
+"349-13-00-095"
+],
+"address": "1415 South Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032019-5090"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"460-04-04-004"
+],
+"address": "At 98 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"350-07-00-045"
+],
+"address": "1522 Balsam Street",
+"from": "Single- And Two-Family Residential (Str)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"459-06-04-021"
+],
+"address": "645 East Bay Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Work Force Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"310-04-00-009",
+"351-05-00-043",
+"351-09-00-015"
+],
+"address": "Properties On Sam Rittenberg Boulevard And Orleans Road",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud) (Epic Center)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"354-07-00-101"
+],
+"address": "1815 Beechwood Road",
+"from": "Single-Family Residential (Sr- 6)",
+"to": "Diverse Residential (Dr-6)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"307-10-00-037"
+],
+"address": "2988 Bolton Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"350-10-00-144"
+],
+"address": "333 And 335 Wappoo Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": "2019-116",
+"tms": [
+"418-05-00-287"
+],
+"address": "1220 Hobart Avenue",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": "2019-117",
+"tms": [
+"337-08-00-119"
+],
+"address": "1165 Folly Road",
+"from": "General Office (Go)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": "2019-118",
+"tms": [
+"463-12-02-026"
+],
+"address": "6 Riker Street",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": "2019-119",
+"tms": [
+"424-09-00-155"
+],
+"address": "1707 Mcleod Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": "2019-120",
+"tms": [
+"307-10-00-044"
+],
+"address": "2951 Bolton Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-26",
+"ord": null,
+"tms": [
+"343-07-00-067"
+],
+"address": "403 Fleming Road",
+"from": null,
+"to": "Light Industrial (Li)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262019-5069"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"418-05-00-287"
+],
+"address": "1220 Hobart Avenue",
+"from": "Single-Family Residential (Sr-2) City Council November 12, 2019 Page 7",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"337-08-00-119"
+],
+"address": "1165 Folly Road",
+"from": "General Office (Go)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"463-12-02-026"
+],
+"address": "6 Riker Street",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"424-09-00-155"
+],
+"address": "1707 Mcleod Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"307-10-00-044"
+],
+"address": "2951 Bolton Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": "2019-108",
+"tms": [
+"355-05-00-132"
+],
+"address": "2591 Morning Dove Lane",
+"from": null,
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": "2019-109",
+"tms": [
+"418-05-00-045"
+],
+"address": "Properties On Playground Road",
+"from": null,
+"to": "Single- Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": "2019-110",
+"tms": [
+"311-00-00-309"
+],
+"address": "Property On Rushland Landing Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-11-12",
+"ord": null,
+"tms": [
+"350-03-00-185",
+"350-03-00-186"
+],
+"address": "1555 Juniper Street & Adjacent Lot",
+"from": "Single And Two-Family Residential (Str)",
+"to": "Diverse Residential (Dr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122019-5023"
+},
+{
+"date": "2019-10-22",
+"ord": null,
+"tms": [
+"355-05-00-132"
+],
+"address": "2591 Morning Dove Lane",
+"from": null,
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10222019-4986"
+},
+{
+"date": "2019-10-22",
+"ord": null,
+"tms": [
+"418-05-00-045"
+],
+"address": "Properties On Playground Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10222019-4986"
+},
+{
+"date": "2019-10-22",
+"ord": null,
+"tms": [
+"311-00-00-309"
+],
+"address": "Property On Rushland Landing Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10222019-4986"
+},
+{
+"date": "2019-09-10",
+"ord": null,
+"tms": [
+"425-13-00-030"
+],
+"address": "1150 Folly Road",
+"from": "Residential Office (Ro)",
+"to": "City Council September 10, 2019 Page 48 Commercial Transitional (Ct)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09102019-4867"
+},
+{
+"date": "2019-09-10",
+"ord": "2019-075",
+"tms": [
+"457-04-03-071"
+],
+"address": "49 Archdale St",
+"from": "Limited Business (Lb)",
+"to": "Urban Commercial (Uc)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09102019-4867"
+},
+{
+"date": "2019-09-10",
+"ord": "2019-077",
+"tms": [
+"355-11-00-120"
+],
+"address": "1732 Elm Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09102019-4867"
+},
+{
+"date": "2019-09-10",
+"ord": "2019-078",
+"tms": [
+"351-12-00-081"
+],
+"address": "1617 Jessamine Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09102019-4867"
+},
+{
+"date": "2019-08-20",
+"ord": null,
+"tms": [
+"425-13-00-030"
+],
+"address": "1150 Folly Road",
+"from": "Residential Office (Ro)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": null,
+"tms": [
+"457-04-03-071"
+],
+"address": "49 Archdale St",
+"from": "Limited Business (Lb)",
+"to": "Urban Commercial (Uc)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": null,
+"tms": [
+"355-11-00-120"
+],
+"address": "1732 Elm Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": null,
+"tms": [
+"351-12-00-081"
+],
+"address": "1617 Jessamine Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": "2019-066",
+"tms": [
+"460-11-01-011"
+],
+"address": "200 Spring Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": "2019-067",
+"tms": [
+"460-11-01-016"
+],
+"address": "214 And 216 Spring Street And A Portion Of 31\u00bd Ashton Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing City Council August 20, 2019 Page 37 (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": "2019-068",
+"tms": [
+"343-11-00-104"
+],
+"address": "404 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": "2019-069",
+"tms": [
+"343-06-00-185"
+],
+"address": "2154 Wappoo Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": "2019-074",
+"tms": [
+"275-00-00-005"
+],
+"address": "Property On Clements Ferry Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-08-20",
+"ord": null,
+"tms": [
+"310-04-00-009",
+"351-05-00-043",
+"351-05-00-044",
+"351-09-00-015",
+"351-09-00-053"
+],
+"address": "Property Located At Sam Rittenberg Boulevard And Orleans Road",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08202019-4821"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"460-11-01-011"
+],
+"address": "200 Spring Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"460-11-01-011"
+],
+"address": "200 Spring Street",
+"from": "General Business (Gb)",
+"to": "City Council July 16, 2019 Page 18 Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"460-11-01-016"
+],
+"address": "214 And 216 Spring Street And A Portion Of 31\u00bd Ashton Street",
+"from": "General Business (Gb)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"343-11-00-104"
+],
+"address": "404 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"343-06-00-185"
+],
+"address": "2154 Wappoo Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-07-16",
+"ord": null,
+"tms": [
+"317-00-00-007",
+"317-00-00-011",
+"317-00-00-012",
+"317-00-00-075",
+"317-00-00-076",
+"317-00-00-089"
+],
+"address": "Property Located On River Road, Summerland Drive, And Oakville Plantation Road",
+"from": null,
+"to": null,
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162019-4733"
+},
+{
+"date": "2019-06-18",
+"ord": null,
+"tms": [
+"460-04-04-003"
+],
+"address": "276 Coming Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "General Business (Gb)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06182019-4655"
+},
+{
+"date": "2019-06-18",
+"ord": "2019-051",
+"tms": [
+"343-03-00-156"
+],
+"address": "2037 Lake Shore Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06182019-4655"
+},
+{
+"date": "2019-06-18",
+"ord": "2019-052",
+"tms": [
+"353-12-00-016"
+],
+"address": "2234 Portside Way",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06182019-4655"
+},
+{
+"date": "2019-06-18",
+"ord": null,
+"tms": [
+"350-05-00-095"
+],
+"address": "A Vacant Lot On Stinson Drive",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06182019-4655"
+},
+{
+"date": "2019-05-28",
+"ord": null,
+"tms": [
+"343-03-00-156"
+],
+"address": "2037 Lake Shore Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282019-4583"
+},
+{
+"date": "2019-05-28",
+"ord": "2019-037",
+"tms": [
+"275-00-00-006"
+],
+"address": "Clements Ferry Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282019-4583"
+},
+{
+"date": "2019-05-28",
+"ord": "2019-038",
+"tms": [
+"275-00-00-004"
+],
+"address": "Clements Ferry Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282019-4583"
+},
+{
+"date": "2019-05-28",
+"ord": null,
+"tms": [
+"353-12-00-016"
+],
+"address": "2234 Portside Way",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282019-4583"
+},
+{
+"date": "2019-05-28",
+"ord": "2019-034",
+"tms": [
+"345-00-00-090",
+"345-00-00-099"
+],
+"address": "Property Located At Maybank Highway And River Road",
+"from": "General Office (Go) And General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282019-4583"
+},
+{
+"date": "2019-05-14",
+"ord": null,
+"tms": [
+"345-00-00-090",
+"345-00-00-099"
+],
+"address": "Property Located At Maybank Highway And River Road",
+"from": "General Office (Go) And General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142019-4578"
+},
+{
+"date": "2019-05-14",
+"ord": "2019-029",
+"tms": [
+"460-11-01-011"
+],
+"address": "200 Spring Street",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142019-4578"
+},
+{
+"date": "2019-05-14",
+"ord": "2019-030",
+"tms": [
+"269-01-05-023"
+],
+"address": "214 Rice Mill Place",
+"from": null,
+"to": "Single-Family Residential (Sr-6)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142019-4578"
+},
+{
+"date": "2019-04-23",
+"ord": null,
+"tms": [
+"345-00-00-090",
+"345-00-00-099"
+],
+"address": "Property Located At Maybank Highway And River Road",
+"from": "General Office (Go) And General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232019-4573"
+},
+{
+"date": "2019-04-23",
+"ord": null,
+"tms": [
+"460-11-01-011"
+],
+"address": "200 Spring Street",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232019-4573"
+},
+{
+"date": "2019-04-23",
+"ord": null,
+"tms": [
+"269-01-05-023"
+],
+"address": "214 Rice Mill Place",
+"from": null,
+"to": "Single-Family Residential (Sr-6)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232019-4573"
+},
+{
+"date": "2019-04-23",
+"ord": null,
+"tms": [
+"275-00-00-004"
+],
+"address": "Clements Ferry Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232019-4573"
+},
+{
+"date": "2019-03-14",
+"ord": "2019-015",
+"tms": [
+"309-00-00-075"
+],
+"address": "1004 Physicians Drive",
+"from": "General Office (Go)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142019-4502"
+},
+{
+"date": "2019-03-14",
+"ord": "2019-016",
+"tms": [
+"459-05-03-113"
+],
+"address": "41 And 41\u00bd Line Street",
+"from": "Light Industrial (Li)",
+"to": "Mixed-Use/Work Force Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142019-4502"
+},
+{
+"date": "2019-03-14",
+"ord": "2019-017",
+"tms": [
+"418-13-00-057",
+"418-13-00-292",
+"418-13-00-293"
+],
+"address": "Property Located On Magnolia Road And Live Oak Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr- 4)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142019-4502"
+},
+{
+"date": "2019-02-26",
+"ord": null,
+"tms": [
+"309-00-00-075"
+],
+"address": "1004 Physicians Drive",
+"from": "General Office (Go)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262019-4455"
+},
+{
+"date": "2019-02-26",
+"ord": null,
+"tms": [
+"459-05-03-113"
+],
+"address": "41 And 41\u00bd Line Street",
+"from": "Light Industrial (Li)",
+"to": "Mixed-Use/Work Force Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262019-4455"
+},
+{
+"date": "2019-02-26",
+"ord": null,
+"tms": [
+"418-13-00-057",
+"418-13-00-292",
+"418-13-00-293"
+],
+"address": "Property Located On Magnolia Road And Live Oak Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-4)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262019-4455"
+},
+{
+"date": "2019-02-26",
+"ord": null,
+"tms": [
+"350-05-00-095"
+],
+"address": "A Vacant Lot On Stinson Drive",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262019-4455"
+},
+{
+"date": "2019-02-12",
+"ord": "2019-009",
+"tms": [
+"457-02-02-001"
+],
+"address": "295 Calhoun Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122019-4417"
+},
+{
+"date": "2019-02-12",
+"ord": "2019-010",
+"tms": [
+"343-02-00-090"
+],
+"address": "2115 Saint James Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122019-4417"
+},
+{
+"date": "2019-02-12",
+"ord": "2019-011",
+"tms": [
+"334-03-00-009"
+],
+"address": "Property Located On Bentgrass Court",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122019-4417"
+},
+{
+"date": "2019-02-12",
+"ord": "2019-013",
+"tms": [
+"351-07-00-070"
+],
+"address": "A Vacant Lot On Agatha Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122019-4417"
+},
+{
+"date": "2019-01-22",
+"ord": null,
+"tms": [
+"457-02-02-001"
+],
+"address": "295 Calhoun Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": null,
+"tms": [
+"343-02-00-090"
+],
+"address": "2115 Saint James Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": null,
+"tms": [
+"334-03-00-009"
+],
+"address": "Property Located On Bentgrass Court",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": null,
+"tms": [
+"351-07-00-070"
+],
+"address": "A Vacant Lot On Agatha Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": "2019-004",
+"tms": [
+"459-05-03-139"
+],
+"address": "52 Line Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": "2019-005",
+"tms": [
+"460-04-04-118"
+],
+"address": "Property Located On F Street",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": "2019-006",
+"tms": [
+"463-16-02-005"
+],
+"address": "89 Romney Street",
+"from": "Diverse Residential (Dr- 1F)",
+"to": "Residential Office (Ro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2019-01-22",
+"ord": "2019-007",
+"tms": [
+"271-00-01-035"
+],
+"address": "2026 Clements Ferry Road",
+"from": "Light Industrial (Li)",
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222019-4383"
+},
+{
+"date": "2018-12-18",
+"ord": null,
+"tms": [
+"459-05-03-139"
+],
+"address": "52 Line Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12182018-4312"
+},
+{
+"date": "2018-12-18",
+"ord": null,
+"tms": [
+"460-04-04-118"
+],
+"address": "Property Located On F Street",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12182018-4312"
+},
+{
+"date": "2018-12-18",
+"ord": null,
+"tms": [
+"463-16-02-005"
+],
+"address": "89 Romney Street",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12182018-4312"
+},
+{
+"date": "2018-12-18",
+"ord": null,
+"tms": [
+"271-00-01-035"
+],
+"address": "2026 Clements Ferry Road",
+"from": "Light Industrial (Li)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12182018-4312"
+},
+{
+"date": "2018-12-04",
+"ord": "2018-156",
+"tms": [
+"460-08-01-049"
+],
+"address": "95 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12042018-4265"
+},
+{
+"date": "2018-12-04",
+"ord": "2018-157",
+"tms": [
+"415-00-00-054"
+],
+"address": "Property Located On Old Towne Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "General Office (Go)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12042018-4265"
+},
+{
+"date": "2018-12-04",
+"ord": "2018-158",
+"tms": [
+"427-00-00-029"
+],
+"address": "1621 Donnie Lane",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12042018-4265"
+},
+{
+"date": "2018-12-04",
+"ord": "2018-159",
+"tms": [
+"349-14-00-009"
+],
+"address": "1310 North Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12042018-4265"
+},
+{
+"date": "2018-11-27",
+"ord": "2018-145",
+"tms": [
+"459-05-04-197",
+"459-05-04-208",
+"459-05-04-209"
+],
+"address": "Portions Of Three Parcels On Hanover, Lee, Nassau, And Aiken Streets",
+"from": "The Old City Height District 4",
+"to": "The Old City Height District 5",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"460-08-01-049"
+],
+"address": "95 Line Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"457-02-02-001"
+],
+"address": "295 Calhoun Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"415-00-00-054"
+],
+"address": "Property Located On Old Towne Road",
+"from": "Single- Family Residential (Sr-1)",
+"to": "General Office (Go)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"427-00-00-029"
+],
+"address": "1621 Donnie Lane",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"349-14-00-009"
+],
+"address": "1310 North Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-27",
+"ord": null,
+"tms": [
+"349-13-00-095"
+],
+"address": "1415 South Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272018-4248"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-136",
+"tms": [
+"464-14-00-121"
+],
+"address": "Property Located On Meeting Street Road And Cunnington Avenue",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up) Classification And The 4-12 Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-137",
+"tms": [
+"460-12-02-017"
+],
+"address": "510 King Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-138",
+"tms": [
+"460-12-02-002"
+],
+"address": "84, 86, 88, 90 And 92 Reid Street And 33, 35 And 37 Woolfe Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-139",
+"tms": [
+"460-12-02-057",
+"460-12-02-080"
+],
+"address": "535 King St And 166 Saint Philip St",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-140",
+"tms": [
+"310-04-00-017"
+],
+"address": "Property On Sam Rittenberg Boulevard",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-141",
+"tms": [
+"461-09-01-010"
+],
+"address": "810 Meeting St",
+"from": null,
+"to": null,
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-142",
+"tms": [
+"459-05-01-016"
+],
+"address": "547 Meeting St",
+"from": null,
+"to": null,
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-11-13",
+"ord": "2018-143",
+"tms": [
+"418-10-00-020"
+],
+"address": "6 Tovey Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132018-4205"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"464-14-00-121"
+],
+"address": "Property Located On Meeting Street Road And Cunnington Avenue",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up) Classification And The 4-12 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"460-12-02-017"
+],
+"address": "510 King Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"460-12-02-002"
+],
+"address": "84, 86, 88, 90 And 92 Reid Street And 33, 35 And 37 Woolfe Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"460-12-02-057",
+"460-12-02-080"
+],
+"address": "535 King St And 166 Saint Philip St",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"310-04-00-017"
+],
+"address": "Property On Sam Rittenberg Boulevard",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"461-09-01-010"
+],
+"address": "810 Meeting St",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"459-05-01-016"
+],
+"address": "547 Meeting St",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"418-10-00-020"
+],
+"address": "6 Tovey Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-23",
+"ord": null,
+"tms": [
+"275-00-00-005"
+],
+"address": "Property On Clements Ferry Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232018-4153"
+},
+{
+"date": "2018-10-09",
+"ord": "2018-128",
+"tms": [
+"459-05-03-109"
+],
+"address": "47\u00bd Line Street",
+"from": "Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10092018-4119"
+},
+{
+"date": "2018-10-09",
+"ord": "2018-132",
+"tms": [
+"458-05-03-005",
+"458-05-03-017",
+"349-01-00-005",
+"349-01-00-030"
+],
+"address": "182 Church Street And A Portion Of Hayne Street Right- Of-Way",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10092018-4119"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"459-05-03-109"
+],
+"address": "47\u00bd Line Street",
+"from": "Light Industrial (Li)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": "2018-123",
+"tms": [
+"355-10-00-004"
+],
+"address": "1904 Woodland Road",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": "2018-124",
+"tms": [
+"424-09-00-059"
+],
+"address": "1716 Houghton Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": "2018-125",
+"tms": [
+"343-11-00-116"
+],
+"address": "324 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"349-01-00-005",
+"349-01-00-030"
+],
+"address": "Former Pryor Court Right-Of-Way",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-25",
+"ord": null,
+"tms": [
+"459-05-04-197",
+"459-05-04-208",
+"459-05-04-209"
+],
+"address": "Portions Of Three Parcels On Hanover, Lee, Nassau, And Aiken Streets",
+"from": "The Old City Height District 4",
+"to": "The Old City Height District 5",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252018-4077"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "The 2.5 Old City Height District",
+"to": "The 4- 12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-107",
+"tms": [
+"400-00-00-001"
+],
+"address": "Property Located On Morrison Drive And Johnson Street",
+"from": "Heavy Industrial (Hi) And Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-108",
+"tms": [
+"459-07-00-010",
+"459-02-00-001",
+"400-00-00-001"
+],
+"address": "838 Morrison Drive And Ten Parcels On Morrison Drive And Johnson Street",
+"from": "4 And Wp Old City Height District",
+"to": "4-12 Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-109",
+"tms": [
+"459-05-01-011",
+"459-05-01-018",
+"459-05-01-095"
+],
+"address": "529 & 537 Meeting Street & Property On Walnut Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-110",
+"tms": [
+"460-04-04-031"
+],
+"address": "648-656 King Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-111",
+"tms": [
+"425-09-00-019"
+],
+"address": "1046 Folly Road",
+"from": "Residential Office (Ro)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": "2018-112",
+"tms": [
+"418-09-00-117"
+],
+"address": "842 And 844 Magnolia Road",
+"from": "Single-Family Residential (Sr-3)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"279-00-00-205"
+],
+"address": "3265 Maybank Highway",
+"from": "Commercial Transitional (Ct)",
+"to": "General Office (Go)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-09-18",
+"ord": null,
+"tms": [
+"301-00-00-027"
+],
+"address": "West Ashley Circle At Glenn Mcconnell Parkway",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09182018-4049"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"459-05-01-011",
+"459-05-01-018",
+"459-05-01-095"
+],
+"address": "529 & 537 Meeting Street & Property On Walnut Street",
+"from": "General Business (Gb)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"457-08-04-003"
+],
+"address": "141 Meeting Street And 174 King Street",
+"from": "General Business (Gb)",
+"to": "Urban Commercial (Uc)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"459-07-00-010",
+"459-02-00-001",
+"400-00-00-001"
+],
+"address": "838 Morrison Drive And Ten Parcels On Morrison Drive And Johnson Street",
+"from": "4 And Wp Old City Height District",
+"to": "4-12 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"460-04-04-031"
+],
+"address": "648-656 King Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"425-09-00-019"
+],
+"address": "1046 Folly Road",
+"from": "Residential Office (Ro)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"418-09-00-117"
+],
+"address": "842 And 844 Magnolia Road",
+"from": "Single-Family Residential (Sr-3)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"400-00-00-001"
+],
+"address": "Property Located On Morrison Drive And Johnson Street",
+"from": "Heavy Industrial (Hi) And Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": "2018-094",
+"tms": [
+"267-00-00-015",
+"267-00-00-016",
+"267-00-00-017"
+],
+"address": "Property Located On Habakkuk Lane",
+"from": null,
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": "2018-096",
+"tms": [
+"421-03-00-167"
+],
+"address": "534 Savannah Highway",
+"from": null,
+"to": "Single-Family Residential (Sr-1) Classification And Savannah Highway Overlay (Sh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": "2018-097",
+"tms": [
+"352-10-00-068"
+],
+"address": "1758 Jervey Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": "2018-098",
+"tms": [
+"350-13-00-047"
+],
+"address": "347 Swift Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": "2018-099",
+"tms": [
+"351-16-00-086"
+],
+"address": "1144 Crull Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"355-10-00-004"
+],
+"address": "1904 Woodland Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"424-09-00-059"
+],
+"address": "1716 Houghton Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"343-11-00-116"
+],
+"address": "324 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-08-21",
+"ord": null,
+"tms": [
+"317-00-00-089",
+"317-00-00-011"
+],
+"address": "Property Located On Oakville Plantation Road",
+"from": "Light Industrial (Li)",
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212018-3965"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"464-14-00-079"
+],
+"address": "1335 King Street Extension",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Upper Peninsula (Up)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"464-14-00-080"
+],
+"address": "Property Located On King Street Extension And Montford Avenue",
+"from": "The 2.5 Old City Height District",
+"to": "The 4-12 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"400-00-00-001"
+],
+"address": "Property Located On Morrison Drive And Johnson Street",
+"from": "Heavy Industrial (Hi) And Light Industrial (Li)",
+"to": "Upper Peninsula (Up)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"460-04-04-078",
+"460-04-04-080",
+"460-04-04-086"
+],
+"address": "Property Located On Sheppard Street And Saint Philip Street",
+"from": null,
+"to": null,
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"267-00-00-015",
+"267-00-00-016",
+"267-00-00-017"
+],
+"address": "Property Located On Habakkuk Lane",
+"from": null,
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"421-03-00-167"
+],
+"address": "534 Savannah Highway",
+"from": null,
+"to": "Single-Family Residential (Sr-1) Classification And Savannah Highway Overlay (Sh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"352-10-00-068"
+],
+"address": "1758 Jervey Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"350-13-00-047"
+],
+"address": "347 Swift Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": null,
+"tms": [
+"351-16-00-086"
+],
+"address": "1144 Crull Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": "2018-083",
+"tms": [
+"459-07-00-010",
+"459-02-00-001"
+],
+"address": "838 Morrison Drive And Parcels On Morrison Drive And Johnson Street",
+"from": "Light Industrial (Li) And General Business (Gb)",
+"to": "Upper Peninsula (Up)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": "2018-084",
+"tms": [
+"349-13-00-017"
+],
+"address": "1357 South Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": "2018-085",
+"tms": [
+"352-09-00-035"
+],
+"address": "1791 Wilshire Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": "2018-086",
+"tms": [
+"358-10-00-065"
+],
+"address": "2947 Foxhall Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-07-17",
+"ord": "2018-087",
+"tms": [
+"340-00-00-046"
+],
+"address": "Property Located On Central Park Road",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172018-3880"
+},
+{
+"date": "2018-05-24",
+"ord": null,
+"tms": [
+"460-08-03-119"
+],
+"address": "2 Rose Lane Unit C",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242018-3767"
+},
+{
+"date": "2018-05-24",
+"ord": null,
+"tms": [
+"460-11-04-151",
+"460-11-04-150"
+],
+"address": "144 & 146 Cannon Street",
+"from": "Limited Business And General Business (Lb And Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242018-3767"
+},
+{
+"date": "2018-05-24",
+"ord": null,
+"tms": [
+"460-11-04-151",
+"460-11-04-150"
+],
+"address": "144 & 146 Cannon Street",
+"from": "The 2.5-3.5 Old City Height District",
+"to": "The 4 Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242018-3767"
+},
+{
+"date": "2018-05-24",
+"ord": null,
+"tms": [
+"271-00-02-024",
+"271-00-02-025",
+"271-00-02-026",
+"271-00-02-069"
+],
+"address": "Property Located On Clements Ferry Road At I- 526",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242018-3767"
+},
+{
+"date": "2018-05-24",
+"ord": null,
+"tms": [
+"418-05-00-201"
+],
+"address": "5Th Avenue And Diana Street",
+"from": null,
+"to": "Single-Family Residential (Sr-4)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242018-3767"
+},
+{
+"date": "2018-05-08",
+"ord": "2018-056",
+"tms": [
+"463-16-02-061"
+],
+"address": "651 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05082018-3733"
+},
+{
+"date": "2018-05-08",
+"ord": "2018-057",
+"tms": [
+"459-05-03-105",
+"459-05-03-106",
+"459-05-03-138"
+],
+"address": "36 And 38 Line Street And Sheppard Street Right-Of-Way",
+"from": "Light Industrial And General Business (Li And Gb)",
+"to": "Mixed-Use And Mixed-Use/Workforce Housing (Mu-2 And Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05082018-3733"
+},
+{
+"date": "2018-05-08",
+"ord": "2018-058",
+"tms": [
+"313-00-00-335"
+],
+"address": "Property Located On Zelasko Road",
+"from": null,
+"to": "Business Park (Bp)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05082018-3733"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"463-16-02-061"
+],
+"address": "651 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"459-05-03-105",
+"459-05-03-106",
+"459-05-03-138"
+],
+"address": "36 And 38 Line Street And Sheppard Street Right- Of-Way",
+"from": "Light Industrial And General Business (Li And Gb)",
+"to": "Mixed-Use And Mixed- Use/Workforce Housing (Mu-2 And Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"460-11-04-151",
+"460-11-04-150"
+],
+"address": "144 & 146 Cannon Street",
+"from": "Limited Business And General Business (Lb And Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"460-11-04-151",
+"460-11-04-150"
+],
+"address": "144 & 146 Cannon Street",
+"from": "The 2.5-3.5 Old City Height District",
+"to": "The 4 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"313-00-00-335"
+],
+"address": "Property Located On Zelasko Road",
+"from": null,
+"to": "Business Park (Bp)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"286-00-00-040"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "Denied",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-24",
+"ord": null,
+"tms": [
+"418-05-00-201"
+],
+"address": "5Th Avenue And Diana Street",
+"from": null,
+"to": "Single-Family Residential (Sr-4)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242018-3700"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-033",
+"tms": [
+"458-01-04-002",
+"458-01-04-004",
+"458-01-04-021"
+],
+"address": "10 Society Street And Two Vacant Parcels On Society Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-034",
+"tms": [
+"458-01-04-003",
+"458-01-02-017"
+],
+"address": "32 Laurens Street And A Vacant Parcel On Laurens Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-037",
+"tms": [
+"350-07-00-090"
+],
+"address": "1551 Mulberry Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-038",
+"tms": [
+"350-07-00-040"
+],
+"address": "1506 Balsam Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-039",
+"tms": [
+"350-03-00-185",
+"350-03-00-186"
+],
+"address": "1555 Juniper Street & Adjacent Lot",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-040",
+"tms": [
+"353-00-00-009"
+],
+"address": "Property Located On Ashley River Road",
+"from": "General Office (Go)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-041",
+"tms": [
+"418-13-00-103"
+],
+"address": "209 Hickory Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-042",
+"tms": [
+"351-07-00-071"
+],
+"address": "1430 Agatha Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-037",
+"tms": [
+"350-07-00-090"
+],
+"address": "1551 Mulberry Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-038",
+"tms": [
+"350-07-00-040"
+],
+"address": "1506 Balsam Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-039",
+"tms": [
+"350-03-00-185",
+"350-03-00-186"
+],
+"address": "1555 Juniper Street & Adjacent Lot",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Third reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-040",
+"tms": [
+"353-00-00-009"
+],
+"address": "Property Located On Ashley River Road",
+"from": "General Office (Go)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-041",
+"tms": [
+"418-13-00-103"
+],
+"address": "209 Hickory Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-042",
+"tms": [
+"351-07-00-071"
+],
+"address": "1430 Agatha Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-044",
+"tms": [
+"361-00-00-006",
+"361-00-00-007",
+"364-00-00-001",
+"364-00-00-002"
+],
+"address": "4110 And 4136 Ashley River Road And Two Vacant Properties On Ashley River Road",
+"from": null,
+"to": "Agricultural (Ag-8)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-045",
+"tms": [
+"301-00-00-002",
+"301-00-00-003",
+"301-00-00-005",
+"301-00-00-023",
+"359-00-00-006"
+],
+"address": "3453 Ashley River Road And Four Properties Off Ashley River Road \u2013 Sc Highway 61",
+"from": null,
+"to": "Agricultural (Ag-8) Classification, Agricultural Special (Ag-S) Classification And Single-Family Residential (Sr-7)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-04-10",
+"ord": "2018-052",
+"tms": [
+"301-00-00-027"
+],
+"address": "Property Located At Bees Ferry Road And West Ashley Circle",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102018-3662"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"350-07-00-090"
+],
+"address": "1551 Mulberry Street",
+"from": "Single-Family Residential (Sr- 2)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"350-07-00-040"
+],
+"address": "1506 Balsam Street",
+"from": "Single-Family Residential (Sr- 2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"350-03-00-185",
+"350-03-00-186"
+],
+"address": "1555 Juniper Street & Adjacent Lot",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"353-00-00-009"
+],
+"address": "Property Located On Ashley River Road",
+"from": "General Office (Go)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"463-16-02-061"
+],
+"address": "651 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"418-13-00-103"
+],
+"address": "209 Hickory Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"351-07-00-071"
+],
+"address": "1430 Agatha Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"286-00-00-040"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-26",
+"ord": null,
+"tms": [
+"301-00-00-027"
+],
+"address": "Property Located At Bees Ferry Road And West Ashley Circle",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262018-3638"
+},
+{
+"date": "2018-03-13",
+"ord": "2018-023",
+"tms": [
+"457-04-02-027"
+],
+"address": "363, 367 And 369 King Street",
+"from": "Urban Commercial (Uc)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132018-3603"
+},
+{
+"date": "2018-03-13",
+"ord": "2018-024",
+"tms": [
+"351-12-00-078"
+],
+"address": "1625 Jessamine Road",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132018-3603"
+},
+{
+"date": "2018-03-13",
+"ord": "2018-025",
+"tms": [
+"343-03-00-270"
+],
+"address": "Property Located On South Gevert Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132018-3603"
+},
+{
+"date": "2018-03-13",
+"ord": null,
+"tms": [
+"361-00-00-006",
+"361-00-00-007",
+"364-00-00-001",
+"364-00-00-002"
+],
+"address": "4110 And 4136 Ashley River Road And Two Vacant Properties On Ashley River Road",
+"from": null,
+"to": "Agricultural (Ag-8)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132018-3603"
+},
+{
+"date": "2018-03-13",
+"ord": null,
+"tms": [
+"301-00-00-002",
+"301-00-00-003",
+"301-00-00-005",
+"301-00-00-023",
+"359-00-00-006"
+],
+"address": "3453 Ashley River Road And Four Properties Off Ashley River Road \u2013 Sc Highway 61",
+"from": null,
+"to": "Agricultural (Ag-8) Classification, Agricultural Special (Ag-S) Classification And Single-Family Residential (Sr-7)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132018-3603"
+},
+{
+"date": "2018-02-26",
+"ord": null,
+"tms": [
+"457-08-04-074"
+],
+"address": "116 Queen Street",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": null,
+"tms": [
+"457-04-02-027"
+],
+"address": "363, 367 And 369 King Street",
+"from": "Urban Commercial (Uc)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": null,
+"tms": [
+"351-12-00-078"
+],
+"address": "1625 Jessamine Road",
+"from": "Single-Family Residential (Sr- 2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": null,
+"tms": [
+"301-00-00-027"
+],
+"address": "Property Located At Bees Ferry Road And West Ashley Circle",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": null,
+"tms": [
+"343-03-00-270"
+],
+"address": "Property Located On South Gevert Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": "2018-017",
+"tms": [
+"459-05-04-116"
+],
+"address": "Properties Located On Lee Street, Cooper Street And Aiken Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": "2018-018",
+"tms": [
+"460-08-03-144"
+],
+"address": "41 Bogard Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-26",
+"ord": "2018-019",
+"tms": [
+"460-08-01-063"
+],
+"address": "18 Percy Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262018-3561"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"459-05-04-116"
+],
+"address": "Properties Located On Lee Street, Cooper Street And Aiken Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"460-08-03-144"
+],
+"address": "41 Bogard Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"460-08-01-063"
+],
+"address": "18 Percy Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"463-16-02-061"
+],
+"address": "651 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"286-00-00-040"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": null,
+"tms": [
+"418-14-00-080"
+],
+"address": "1 Riverdale Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": "2018-010",
+"tms": [
+"418-14-00-080"
+],
+"address": "1 Riverdale Drive",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-02-13",
+"ord": "2018-014",
+"tms": [
+"427-00-00-020"
+],
+"address": "Property On Folly Road And Grimball Road Extension",
+"from": null,
+"to": "Limited Business (Lb) Classification And Folly Road (Fr) Overlay Zone",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132018-3531"
+},
+{
+"date": "2018-01-09",
+"ord": null,
+"tms": [
+"458-01-04-002",
+"458-01-04-004",
+"458-01-04-021"
+],
+"address": "10 Society Street And Two Vacant Parcels On Society Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01092018-3447"
+},
+{
+"date": "2018-01-09",
+"ord": null,
+"tms": [
+"458-01-04-003",
+"458-01-02-017"
+],
+"address": "32 Laurens Street And A Vacant Parcel On Laurens Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01092018-3447"
+},
+{
+"date": "2018-01-09",
+"ord": "2018-001",
+"tms": [
+"350-10-00-124"
+],
+"address": "1849 Westfield Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01092018-3447"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"458-01-04-002",
+"458-01-04-004",
+"458-01-04-021"
+],
+"address": "10 Society Street And Two Vacant Parcels On Society Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"458-01-04-003",
+"458-01-02-017"
+],
+"address": "32 Laurens Street And A Vacant Parcel On Laurens Street",
+"from": "General Business (Gb) And Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"279-00-00-205"
+],
+"address": "3265 Maybank Highway",
+"from": "Commercial Transitional (Ct)",
+"to": "General Office (Go)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"301-00-00-027"
+],
+"address": "West Ashley Circle At Glenn Mcconnell Parkway",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"271-00-02-024",
+"271-00-02-025",
+"271-00-02-026",
+"271-00-02-069"
+],
+"address": "Property Located On Clements Ferry Road At I- 526",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"350-10-00-124"
+],
+"address": "1849 Westfield Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-19",
+"ord": null,
+"tms": [
+"418-14-00-080"
+],
+"address": "1 Riverdale Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192017-3416"
+},
+{
+"date": "2017-12-11",
+"ord": "2017-145",
+"tms": [
+"418-14-00-077"
+],
+"address": "7 Riverdale Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12112017-3396"
+},
+{
+"date": "2017-12-11",
+"ord": "2017-146",
+"tms": [
+"334-07-00-048"
+],
+"address": "Property On Grimball Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12112017-3396"
+},
+{
+"date": "2017-12-11",
+"ord": "2017-147",
+"tms": [
+"349-14-00-011"
+],
+"address": "1320 North Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12112017-3396"
+},
+{
+"date": "2017-12-11",
+"ord": null,
+"tms": [
+"427-00-00-020"
+],
+"address": "Property On Folly Road And Grimball Road Extension",
+"from": null,
+"to": "Limited Business (Lb) Classification And Folly Road (Fr) Overlay Zone",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12112017-3396"
+},
+{
+"date": "2017-11-28",
+"ord": null,
+"tms": [
+"271-00-02-024",
+"271-00-02-025",
+"271-00-02-026",
+"271-00-02-069"
+],
+"address": "Property Located On Clements Ferry Road At I- 526",
+"from": "Gathering Place (Gp)",
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282017-3368"
+},
+{
+"date": "2017-11-28",
+"ord": null,
+"tms": [
+"418-14-00-077"
+],
+"address": "7 Riverdale Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282017-3368"
+},
+{
+"date": "2017-11-28",
+"ord": null,
+"tms": [
+"349-14-00-011"
+],
+"address": "1320 North Edgewater Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282017-3368"
+},
+{
+"date": "2017-11-28",
+"ord": null,
+"tms": [
+"334-07-00-048"
+],
+"address": "Property On Grimball Road",
+"from": null,
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282017-3368"
+},
+{
+"date": "2017-11-13",
+"ord": "2017-136",
+"tms": [
+"459-09-01-045"
+],
+"address": "445 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132017-3331"
+},
+{
+"date": "2017-11-13",
+"ord": "2017-137",
+"tms": [
+"343-01-00-046"
+],
+"address": "2178 Coker Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132017-3331"
+},
+{
+"date": "2017-11-13",
+"ord": "2017-138",
+"tms": [
+"355-10-00-064"
+],
+"address": "1944 Woodland Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132017-3331"
+},
+{
+"date": "2017-11-13",
+"ord": "2017-139",
+"tms": [
+"418-10-00-080"
+],
+"address": "781 Saint Andrews Boulevard",
+"from": null,
+"to": "General Office (Go)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132017-3331"
+},
+{
+"date": "2017-11-13",
+"ord": null,
+"tms": [
+"286-00-00-040"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132017-3331"
+},
+{
+"date": "2017-10-24",
+"ord": null,
+"tms": [
+"459-09-01-045"
+],
+"address": "445 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242017-3283"
+},
+{
+"date": "2017-10-24",
+"ord": null,
+"tms": [
+"343-01-00-046"
+],
+"address": "2178 Coker Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242017-3283"
+},
+{
+"date": "2017-10-24",
+"ord": null,
+"tms": [
+"355-10-00-064"
+],
+"address": "1944 Woodland Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242017-3283"
+},
+{
+"date": "2017-10-24",
+"ord": null,
+"tms": [
+"418-10-00-080"
+],
+"address": "781 Saint Andrews Boulevard",
+"from": null,
+"to": "General Office (Go)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242017-3283"
+},
+{
+"date": "2017-10-10",
+"ord": "2017-125",
+"tms": [
+"464-14-00-107"
+],
+"address": "2106 Mount Pleasant Street",
+"from": "Diverse Residential (Dr-4)",
+"to": "Upper Peninsula (Up)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102017-3230"
+},
+{
+"date": "2017-10-10",
+"ord": "2017-126",
+"tms": [
+"353-14-00-216"
+],
+"address": "1848 Sandcroft Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102017-3230"
+},
+{
+"date": "2017-10-10",
+"ord": "2017-127",
+"tms": [
+"353-12-00-005"
+],
+"address": "2210 Weepoolow Trail",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102017-3230"
+},
+{
+"date": "2017-10-10",
+"ord": "2017-128",
+"tms": [
+"353-12-00-006"
+],
+"address": "2000 Indian Mound Trail",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102017-3230"
+},
+{
+"date": "2017-10-10",
+"ord": "2017-129",
+"tms": [
+"353-14-00-136"
+],
+"address": "1622 Boone Hall Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102017-3230"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"464-14-00-107"
+],
+"address": "2106 Mount Pleasant Street",
+"from": "Diverse Residential (Dr-4)",
+"to": "Upper Peninsula (Up)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"317-00-00-089",
+"317-00-00-011"
+],
+"address": "Property Located On Oakville Plantation Road",
+"from": "Light Industrial (Li)",
+"to": "Rural Residential (Rr-1)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"353-14-00-216"
+],
+"address": "1848 Sandcroft Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"353-12-00-005"
+],
+"address": "2210 Weepoolow Trail",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"353-12-00-006"
+],
+"address": "2000 Indian Mound Trail",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-26",
+"ord": null,
+"tms": [
+"353-14-00-136"
+],
+"address": "1622 Boone Hall Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262017-3199"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-103",
+"tms": [
+"463-12-02-054",
+"463-12-02-061"
+],
+"address": "Meeting Street And Romney Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed- Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-104",
+"tms": [
+"310-03-00-028"
+],
+"address": "Property Located On Burris Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "General Business (Gb)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-105",
+"tms": [
+"310-03-00-029"
+],
+"address": "Property Located On Burris Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "General Business (Gb)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-106",
+"tms": [
+"355-15-00-098"
+],
+"address": "2093 Green Park Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-107",
+"tms": [
+"354-03-00-052"
+],
+"address": "1796 Gun Club Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-108",
+"tms": [
+"418-07-00-018"
+],
+"address": "Bender Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": "2017-114",
+"tms": [
+"425-11-00-138",
+"425-11-00-264",
+"425-11-00-265",
+"425-11-00-266",
+"425-11-00-296"
+],
+"address": "Property On Brockman Drive",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": null,
+"tms": [
+"459-05-03-136"
+],
+"address": "Property Located On Line St",
+"from": "55/30 Old City Height District",
+"to": "100/30 Old City Height District",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": null,
+"tms": [
+"459-09-01-045"
+],
+"address": "445 Meeting Street",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": null,
+"tms": [
+"459-09-01-045"
+],
+"address": "445 Meeting Street",
+"from": "The 80/30 And 55/30 Old City Height District",
+"to": "The 100/30 Old City Height District",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-09-13",
+"ord": null,
+"tms": [
+"463-16-04-022",
+"463-16-04-035"
+],
+"address": "Portions Of 573 Meeting Street And 35 Walnut Street",
+"from": "55/30 Old City Height District",
+"to": "80/30 Old City Height District",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132017-3174"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"463-12-02-054",
+"463-12-02-061"
+],
+"address": "Meeting Street And Romney Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"310-03-00-028"
+],
+"address": "Property Located On Burris Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"310-03-00-029"
+],
+"address": "Property Located On Burris Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"355-15-00-098"
+],
+"address": "2093 Green Park Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"354-03-00-052"
+],
+"address": "1796 Gun Club Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"418-07-00-018"
+],
+"address": "Bender Street",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-086",
+"tms": [
+"459-05-04-207"
+],
+"address": "Lee Street And Nassau Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-087",
+"tms": [
+"306-00-00-011"
+],
+"address": "Property Located Off Sanders Road",
+"from": "Single- Family Residential And Diverse Residential (Sr-1 And Dr-6)",
+"to": "General Office (Go)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-088",
+"tms": [
+"460-08-03-176"
+],
+"address": "82 Spring St",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-089",
+"tms": [
+"354-07-00-005"
+],
+"address": "1809 Beechwood Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single-Family Residential (Sr-6)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-090",
+"tms": [
+"463-16-04-021"
+],
+"address": "575, 577 And 579 Meeting Street And Property Located On Walnut Street",
+"from": "General Business And Light Industrial (Gb And Li)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-091",
+"tms": [
+"459-05-03-136"
+],
+"address": "Line St",
+"from": "Light Industrial (Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": "2017-092",
+"tms": [
+"353-03-00-129"
+],
+"address": "1642 Pierpont Avenue",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-08-15",
+"ord": null,
+"tms": [
+"425-11-00-138",
+"425-11-00-264",
+"425-11-00-265",
+"425-11-00-266",
+"425-11-00-296"
+],
+"address": "Property On Brockman Drive",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152017-3086"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"459-05-04-207"
+],
+"address": "Lee Street And Nassau Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu-1/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"306-00-00-011"
+],
+"address": "Property Located Off Sanders Road",
+"from": "Single-Family Residential And Diverse Residential (Sr- 1 And Dr-6)",
+"to": "General Office (Go)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"460-08-03-176"
+],
+"address": "82 Spring St",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"354-07-00-005"
+],
+"address": "1809 Beechwood Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single-Family Residential (Sr-6)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"463-16-04-021"
+],
+"address": "575, 577 And 579 Meeting Street And Property Located On Walnut Street",
+"from": "General Business And Light Industrial (Gb And Li)",
+"to": "Mixed-Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"459-05-03-136"
+],
+"address": "Line St",
+"from": "Light Industrial (Li)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"459-05-03-136"
+],
+"address": "Property Located On Line St",
+"from": "55/30 Old City Height District",
+"to": "100/30 Old City Height District",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": null,
+"tms": [
+"353-03-00-129"
+],
+"address": "1642 Pierpont Avenue",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": "2017-072",
+"tms": [
+"358-15-00-023"
+],
+"address": "2240 Pinehurst Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": "2017-073",
+"tms": [
+"280-00-00-054"
+],
+"address": "Property On Brownswood Road",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": "2017-081",
+"tms": [
+"287-00-00-054",
+"287-00-00-347"
+],
+"address": "Bees Ferry Road And Hughes Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-07-11",
+"ord": "2017-082",
+"tms": [
+"418-13-00-191"
+],
+"address": "938 Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07112017-3004"
+},
+{
+"date": "2017-06-20",
+"ord": null,
+"tms": [
+"425-11-00-138",
+"425-11-00-264",
+"425-11-00-265",
+"425-11-00-266",
+"425-11-00-296"
+],
+"address": "Property On Brockman Drive",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-06-20",
+"ord": null,
+"tms": [
+"358-15-00-023"
+],
+"address": "2240 Pinehurst Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-06-20",
+"ord": null,
+"tms": [
+"280-00-00-054"
+],
+"address": "Property On Brownswood Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-06-20",
+"ord": "2017-065",
+"tms": [
+"424-05-00-028"
+],
+"address": "350 Folly Road",
+"from": "General Office (Go)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-06-20",
+"ord": "2017-066",
+"tms": [
+"460-03-01-018"
+],
+"address": "67 Moultrie Street",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Residential Office (Ro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-06-20",
+"ord": null,
+"tms": [
+"418-13-00-191"
+],
+"address": "938 Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202017-2964"
+},
+{
+"date": "2017-05-30",
+"ord": null,
+"tms": [
+"424-05-00-028"
+],
+"address": "350 Folly Road",
+"from": "General Office (Go)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05302017-2928"
+},
+{
+"date": "2017-05-30",
+"ord": null,
+"tms": [
+"460-03-01-018"
+],
+"address": "67 Moultrie Street",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05302017-2928"
+},
+{
+"date": "2017-05-30",
+"ord": "2017-059",
+"tms": [
+"313-00-00-091",
+"313-00-00-089"
+],
+"address": "2935 Maybank Highway And Adjacent Vacant Lot",
+"from": null,
+"to": "Residential Office (Ro)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05302017-2928"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-044",
+"tms": [
+"460-08-02-061"
+],
+"address": "252 Coming Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-045",
+"tms": [
+"421-07-00-031"
+],
+"address": "Saint Andrews Boulevard",
+"from": "Limited Business (Lb)",
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-046",
+"tms": [
+"427-00-00-085"
+],
+"address": "1524 Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-047",
+"tms": [
+"427-00-00-114"
+],
+"address": "A Vacant Lot Off Folly Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-048",
+"tms": [
+"427-00-00-008"
+],
+"address": "1522 Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-049",
+"tms": [
+"427-00-00-081",
+"427-00-00-113"
+],
+"address": "Property On Grimball Road Extension And Cooper Judge Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-050",
+"tms": [
+"343-05-00-125"
+],
+"address": "2205 Ramsay Street",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-051",
+"tms": [
+"343-01-00-006"
+],
+"address": "113 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-052",
+"tms": [
+"313-00-00-157"
+],
+"address": "1844 Produce Lane",
+"from": null,
+"to": "Diverse Residential (Dr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-053",
+"tms": [
+"309-14-00-039"
+],
+"address": "2413 Spring Garden Street",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-05-09",
+"ord": "2017-054",
+"tms": [
+"418-05-00-302"
+],
+"address": "822 Playground Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092017-2880"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"460-08-02-061"
+],
+"address": "252 Coming Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"421-07-00-031"
+],
+"address": "Saint Andrews Boulevard",
+"from": "Limited Business (Lb)",
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"313-00-00-091",
+"313-00-00-089"
+],
+"address": "2395 Maybank Highway And Adjacent Vacant Lot",
+"from": null,
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"427-00-00-085"
+],
+"address": "1524 Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"427-00-00-114"
+],
+"address": "A Vacant Lot Off Folly Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"427-00-00-008"
+],
+"address": "1522 Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"427-00-00-081",
+"427-00-00-113"
+],
+"address": "Property On Grimball Road Extension And Cooper Judge Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"343-05-00-125"
+],
+"address": "2205 Ramsay Street",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"343-01-00-006"
+],
+"address": "113 Riverland Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"313-00-00-157"
+],
+"address": "1844 Produce Lane",
+"from": null,
+"to": "Diverse Residential (Dr-2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"309-14-00-039"
+],
+"address": "2413 Spring Garden Street",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-25",
+"ord": null,
+"tms": [
+"418-05-00-302"
+],
+"address": "822 Playground Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252017-2842"
+},
+{
+"date": "2017-04-11",
+"ord": "2017-035",
+"tms": [
+"271-00-02-150"
+],
+"address": "Property On Forrest Drive",
+"from": "Gathering Place (Gp)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112017-2805"
+},
+{
+"date": "2017-04-11",
+"ord": "2017-036",
+"tms": [
+"463-16-03-047",
+"463-16-03-046"
+],
+"address": "26 F Street And Adjacent Vacant Lot",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112017-2805"
+},
+{
+"date": "2017-04-11",
+"ord": null,
+"tms": [
+"271-00-02-150"
+],
+"address": "Property On Forrest Drive",
+"from": "Gathering Place (Gp)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112017-2805"
+},
+{
+"date": "2017-03-28",
+"ord": null,
+"tms": [
+"271-00-02-150"
+],
+"address": "Property On Forrest Drive",
+"from": "Gathering Place (Gp)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03282017-2778"
+},
+{
+"date": "2017-03-28",
+"ord": null,
+"tms": [
+"463-16-03-047",
+"463-16-03-046"
+],
+"address": "26 F Street And Adjacent Vacant Lot",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03282017-2778"
+},
+{
+"date": "2017-03-28",
+"ord": null,
+"tms": [
+"309-15-00-070"
+],
+"address": "Property Located Off North Westchester Road",
+"from": "Light Industrial (Li)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03282017-2778"
+},
+{
+"date": "2017-03-14",
+"ord": "2017-020",
+"tms": [
+"463-16-04-022",
+"463-16-04-035"
+],
+"address": "573 Meeting Street And 35 Walnut Street",
+"from": "General Business (Gb)",
+"to": "Mixed- Use/Workforce Housing (Mu-2/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142017-2740"
+},
+{
+"date": "2017-03-14",
+"ord": "2017-021",
+"tms": [
+"355-15-00-101"
+],
+"address": "1991 Holliday St",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142017-2740"
+},
+{
+"date": "2017-02-28",
+"ord": null,
+"tms": [
+"463-16-04-022",
+"463-16-04-035"
+],
+"address": "573 Meeting Street And 35 Walnut Street",
+"from": "General Business (Gb)",
+"to": "Mixed-Use/Workforce Housing (Mu- 2/Wh)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02282017-2712"
+},
+{
+"date": "2017-02-28",
+"ord": null,
+"tms": [
+"355-15-00-101"
+],
+"address": "1991 Holliday St",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02282017-2712"
+},
+{
+"date": "2017-02-28",
+"ord": "2017-018",
+"tms": [
+"427-00-00-022",
+"427-00-00-021"
+],
+"address": "1648 Folly Road And 1614 Grimball Road Extension",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02282017-2712"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-010",
+"tms": [
+"460-16-01-099"
+],
+"address": "89 Warren Street",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-011",
+"tms": [
+"310-01-00-115"
+],
+"address": "771 Longbranch Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-012",
+"tms": [
+"418-13-00-066"
+],
+"address": "204 Tall Oak Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-013",
+"tms": [
+"351-12-00-116"
+],
+"address": "1501, 1503, 1505, 1507, 1509, 1510, 1512, 1513 And 1514 Morgan Campbell Court And A Vacant Parcel On Ashley Hall Road",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-014",
+"tms": [
+"310-06-00-114"
+],
+"address": "2319 Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": "2017-016",
+"tms": [
+"313-00-00-088"
+],
+"address": "2947 Maybank Highway",
+"from": null,
+"to": "Residential Office (Ro)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-02-14",
+"ord": null,
+"tms": [
+"460-12-01-008"
+],
+"address": "61 Cannon Street",
+"from": "Limited Business (Lb)",
+"to": "Mixed-Use Workforce Housing (Mu- 1/Wh)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142017-2662"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"460-16-01-099"
+],
+"address": "89 Warren Street",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": "2017-003",
+"tms": [
+"460-10-04-013",
+"460-10-04-011"
+],
+"address": "194 Cannon Street And 221 Spring Street",
+"from": "The 50/25 Old City Height District Overlay",
+"to": "The 85/125 Old City Height District Overlay",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"310-01-00-115"
+],
+"address": "771 Longbranch Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"418-13-00-066"
+],
+"address": "204 Tall Oak Avenue",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"351-12-00-116"
+],
+"address": "1501, 1503, 1505, 1507, 1509, 1510, 1512, 1513 And 1514 Morgan Campbell Court And A Vacant Parcel On Ashley Hall Road",
+"from": null,
+"to": "Diverse Residential (Dr-1F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"310-06-00-114"
+],
+"address": "2319 Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": null,
+"tms": [
+"313-00-00-088"
+],
+"address": "2947 Maybank Highway",
+"from": null,
+"to": "Residential Office (Ro)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-24",
+"ord": "2017-005",
+"tms": [
+"460-10-04-011",
+"460-10-04-013"
+],
+"address": "221 Spring Street & 194 Cannon Street",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242017-2615"
+},
+{
+"date": "2017-01-10",
+"ord": "2017-001",
+"tms": [
+"301-00-00-541"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": "General Office (Go) And Single-Family Residential (Sr-2)",
+"to": "Business Park (Bp)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102017-2587"
+},
+{
+"date": "2017-01-10",
+"ord": null,
+"tms": [
+"427-00-00-022",
+"427-00-00-021"
+],
+"address": "1648 Folly Road And 1614 Grimball Road Extension",
+"from": null,
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102017-2587"
+},
+{
+"date": "2016-12-20",
+"ord": null,
+"tms": [
+"301-00-00-541"
+],
+"address": "Property Located On Bees Ferry Road",
+"from": "General Office (Go) And Single-Family Residential (Sr-2)",
+"to": "Business Park (Bp)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202016-2554"
+},
+{
+"date": "2016-12-20",
+"ord": "2016-178",
+"tms": [
+"424-00-00-001"
+],
+"address": "Property Located On Maybank Highway At Promenade Vista Street",
+"from": "Gathering Place (Gp)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202016-2554"
+},
+{
+"date": "2016-12-20",
+"ord": "2016-179",
+"tms": [
+"349-08-00-001"
+],
+"address": "Property Located On Coburg Road",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202016-2554"
+},
+{
+"date": "2016-12-20",
+"ord": null,
+"tms": [
+"353-00-00-003",
+"353-00-00-004",
+"460-10-04-013",
+"460-10-04-011"
+],
+"address": "Property Located On Ashley Hall Plantation Road",
+"from": "The 50/25 Old City Height District Overlay",
+"to": "Single-Family Residential (Sr-1) Classification And Landmark Overlay Zone (Lmk) On A Portion Of The Property. The Property Is Owned By The Estate Of Rosina Kennerty Siegnious. Mayor Tecklenburg Said, \u201cNext Matter Up Is Item L-2, Which Is The Rezoning Of 194 Cannon Street.\u201d Councilmember Mitchell Said, \u201cMove For Approval.\u201d Councilmember Lewis Said, \u201cSecond.\u201d Mayor Tecklenburg Said, \u201cWe Have A Motion For Approval And A Second. Is There Any Conversation, Comments, Or Questions?\u201d On A Motion By Councilmember Mitchell, Seconded By Councilmember Lewis, City Council Voted Unanimously To Give First Reading To The Following Bill: An Ordinance To Amend The Zoning Ordinance Of The City Of Charleston By Changing The Zone Map, Which Is A Part Thereof, So That 194 Cannon Street And 221 Spring Street (Including The Adjacent Rights-Of-Way Of Spring Street, Vaughn Street And Cannon Street) (Peninsula) (Approximately 2.75 Acres) (Tms #460-10-04-013 And 460-10-04-011) (Council District 6), Be Rezoned From The 50/25 Old City Height District Overlay Classification To The 85/125 Old City Height District Overlay",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202016-2554"
+},
+{
+"date": "2016-12-06",
+"ord": "2016-153",
+"tms": [
+"418-06-00-028",
+"418-06-00-115"
+],
+"address": "1040 & 1042 5Th Avenue",
+"from": "Single- Family Residential (Sr-2) And Diverse Residential \u2013 Mobile Home Park (Dr-3)",
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062016-2526"
+},
+{
+"date": "2016-12-06",
+"ord": "2016-154",
+"tms": [
+"428-16-00-013",
+"428-16-00-046",
+"428-16-00-047",
+"428-16-00-048",
+"428-16-00-052"
+],
+"address": "Property On Nabors Drive And Affirmation Boulevard",
+"from": "General Business (Gb) And Single-Family Residential (Sr-1)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062016-2526"
+},
+{
+"date": "2016-12-06",
+"ord": "2016-155",
+"tms": [
+"358-07-00-007"
+],
+"address": "14 Shadowmoss Parkway",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062016-2526"
+},
+{
+"date": "2016-12-06",
+"ord": "2016-156",
+"tms": [
+"418-15-00-069"
+],
+"address": "7 Arcadian Park",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062016-2526"
+},
+{
+"date": "2016-12-06",
+"ord": "2016-157",
+"tms": [
+"418-10-00-005"
+],
+"address": "Property Located On Magnolia Road",
+"from": null,
+"to": "Single-Family Residential (Sr- 2)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062016-2526"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"349-08-00-001"
+],
+"address": "Property Located On Coburg Road",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"418-06-00-028",
+"418-06-00-115"
+],
+"address": "1040 & 1042 5Th Avenue",
+"from": "Single-Family Residential (Sr-2) And Diverse Residential \u2013 Mobile Home Park (Dr-3)",
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"428-16-00-013",
+"428-16-00-046",
+"428-16-00-047",
+"428-16-00-048",
+"428-16-00-052"
+],
+"address": "Property On Nabors Drive And Affirmation Boulevard",
+"from": "General Business (Gb) And Single-Family Residential (Sr-1)",
+"to": "Diverse Residential (Dr-9)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"460-10-04-011",
+"460-10-04-013"
+],
+"address": "221 Spring Street & 194 Cannon Street",
+"from": "General Business (Gb)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"358-07-00-007"
+],
+"address": "14 Shadowmoss Parkway",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"418-15-00-069"
+],
+"address": "7 Arcadian Park",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-22",
+"ord": null,
+"tms": [
+"418-10-00-005"
+],
+"address": "Property Located On Magnolia Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222016-2494"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-136",
+"tms": [
+"460-08-03-105"
+],
+"address": "53 Bogard Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-137",
+"tms": [
+"340-07-00-009"
+],
+"address": "718 Riley Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Conservation (C)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-138",
+"tms": [
+"463-12-02-013"
+],
+"address": "3 & 4 Maple Street And Adjacent Vacant Lot",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Limited Business (Lb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-139",
+"tms": [
+"358-07-00-034"
+],
+"address": "4 Forest Creek Court",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-140",
+"tms": [
+"350-09-00-100"
+],
+"address": "303 Stinson Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-141",
+"tms": [
+"355-15-00-060"
+],
+"address": "2027 Woodcliff Street",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-142",
+"tms": [
+"343-15-00-099"
+],
+"address": "614 Stoneboro Court",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-143",
+"tms": [
+"427-00-00-086"
+],
+"address": "Property Located On Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-11-10",
+"ord": "2016-144",
+"tms": [
+"427-00-00-006"
+],
+"address": "Property Located On Secessionville Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102016-2468"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"460-08-03-105"
+],
+"address": "53 Bogard Street",
+"from": "Diverse Residential (Dr-2F)",
+"to": "Commercial Transitional (Ct)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"340-07-00-009"
+],
+"address": "718 Riley Road",
+"from": "Single- Family Residential (Sr-1)",
+"to": "Conservation (C)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"463-12-02-013"
+],
+"address": "3 & 4 Maple Street And Adjacent Vacant Lot",
+"from": "Diverse Residential (Dr-1F)",
+"to": "Limited Business (Lb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"358-07-00-034"
+],
+"address": "4 Forest Creek Court",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"350-09-00-100"
+],
+"address": "303 Stinson Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"355-15-00-060"
+],
+"address": "2027 Woodcliff Street",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"343-15-00-099"
+],
+"address": "614 Stoneboro Court",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"427-00-00-086"
+],
+"address": "Property Located On Grimball Road Extension",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": null,
+"tms": [
+"427-00-00-006"
+],
+"address": "Property Located On Secessionville Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": "2016-132",
+"tms": [
+"343-16-00-040"
+],
+"address": "472 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": "2016-133",
+"tms": [
+"424-05-00-029"
+],
+"address": "336 Folly Road",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-25",
+"ord": "2016-135",
+"tms": [
+"343-04-00-007"
+],
+"address": "1830 Maybank Highway",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252016-2434"
+},
+{
+"date": "2016-10-11",
+"ord": "2016-123",
+"tms": [
+"350-10-00-010"
+],
+"address": "403 Wappoo Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112016-2397"
+},
+{
+"date": "2016-10-11",
+"ord": "2016-124",
+"tms": [
+"275-00-00-084"
+],
+"address": "Clements Ferry Road",
+"from": "Conservation (C)",
+"to": "Rural Residential (Rr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112016-2397"
+},
+{
+"date": "2016-10-11",
+"ord": "2016-125",
+"tms": [
+"425-06-00-089"
+],
+"address": "1484 Camp Road",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112016-2397"
+},
+{
+"date": "2016-10-11",
+"ord": "2016-126",
+"tms": [
+"286-00-00-033"
+],
+"address": "Property Located On Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112016-2397"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"424-00-00-001"
+],
+"address": "Property Located On Maybank Highway At Promenade Vista Street",
+"from": "Gathering Place (Gp)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"350-10-00-010"
+],
+"address": "403 Wappoo Road",
+"from": "Single-Family Residential (Sr- 1)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"275-00-00-084"
+],
+"address": "Clements Ferry Road",
+"from": "Conservation (C)",
+"to": "Rural Residential (Rr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"425-06-00-089"
+],
+"address": "1484 Camp Road",
+"from": null,
+"to": null,
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"286-00-00-033"
+],
+"address": "Property Located On Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": "2016-112",
+"tms": [
+"351-13-00-047"
+],
+"address": "813 Dupont Road",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr- 2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"343-04-00-007"
+],
+"address": "1830 Maybank Highway",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "Second reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"343-16-00-040"
+],
+"address": "472 Woodland Shores Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-27",
+"ord": null,
+"tms": [
+"424-05-00-029"
+],
+"address": "336 Folly Road",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272016-2371"
+},
+{
+"date": "2016-09-13",
+"ord": "2016-098",
+"tms": [
+"460-11-02-027"
+],
+"address": "124 Spring Street",
+"from": "Limited Business And Diverse Residential (Lb And Dr-2F)",
+"to": "Planned Unit Development (Pud)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-09-13",
+"ord": "2016-099",
+"tms": [
+"418-04-00-006",
+"418-04-00-005"
+],
+"address": "5 Fort Royal Court And Adjacent Vacant Lot",
+"from": "Conservation (C)",
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-09-13",
+"ord": null,
+"tms": [
+"354-12-00-004"
+],
+"address": "Property Located On Ashley River Road",
+"from": "Single Family Residential (Sr-1)",
+"to": "General Office (Go)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-09-13",
+"ord": "2016-100",
+"tms": [
+"418-10-00-012"
+],
+"address": "5 Tovey Road",
+"from": null,
+"to": "Single- Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-09-13",
+"ord": null,
+"tms": [
+"351-13-00-047"
+],
+"address": "813 Dupont Road",
+"from": "General Business (Gb)",
+"to": "Diverse Residential (Dr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-09-13",
+"ord": null,
+"tms": [
+"343-04-00-007"
+],
+"address": "1830 Maybank Highway",
+"from": null,
+"to": "Single- Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132016-2338"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"460-11-02-027"
+],
+"address": "124 Spring Street",
+"from": "Limited Business And Diverse Residential (Lb And Dr-2F)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"418-04-00-006",
+"418-04-00-005"
+],
+"address": "5 Fort Royal Court And Adjacent Vacant Lot",
+"from": "Conservation (C)",
+"to": "Single- Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"354-12-00-004"
+],
+"address": "Property Located On Ashley River Road",
+"from": "Single Family Residential (Sr-1)",
+"to": "General Office (Go)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"418-10-00-012"
+],
+"address": "5 Tovey Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": "2016-088",
+"tms": [
+"350-07-00-045"
+],
+"address": "1522 Balsam Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": "2016-089",
+"tms": [
+"351-12-00-050"
+],
+"address": "1211 Camellia Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": "2016-090",
+"tms": [
+"354-02-00-043"
+],
+"address": "1643 Sulgrave Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": "2016-096",
+"tms": [
+"459-00-00-009"
+],
+"address": "176 Concord Street",
+"from": "50/25 Old City Height District",
+"to": "56/30V Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"310-06-00-114"
+],
+"address": "2319 Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": null,
+"tms": [
+"350-05-00-039"
+],
+"address": "Savannah Highway",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Deferred",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-08-16",
+"ord": "2016-096",
+"tms": [
+"459-00-00-009"
+],
+"address": "176 Concord Street",
+"from": "50/25 Old City Height District",
+"to": "56/30V Old City Height District",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162016-2269"
+},
+{
+"date": "2016-07-19",
+"ord": null,
+"tms": [
+"421-03-00-180"
+],
+"address": "606 Savannah Highway",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Residential Office (Ro)",
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": null,
+"tms": [
+"350-07-00-045"
+],
+"address": "1522 Balsam Street",
+"from": "Single-Family Residential (Sr-2)",
+"to": "Single And Two-Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": null,
+"tms": [
+"459-00-00-009"
+],
+"address": "176 Concord Street",
+"from": "50/25 Old City Height District",
+"to": "56/30V Old City Height District",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": null,
+"tms": [
+"351-12-00-050"
+],
+"address": "1211 Camellia Road",
+"from": null,
+"to": "Single-Family Residential (Sr-2)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": null,
+"tms": [
+"354-02-00-043"
+],
+"address": "1643 Sulgrave Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": "2016-080",
+"tms": [
+"463-16-03-048"
+],
+"address": "28 F Street",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-07-19",
+"ord": "2016-081",
+"tms": [
+"313-00-00-248"
+],
+"address": "3201 Maybank Highway",
+"from": "Light Industrial (Li)",
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192016-2211"
+},
+{
+"date": "2016-06-21",
+"ord": null,
+"tms": [
+"463-16-03-048"
+],
+"address": "28 F Street",
+"from": "Diverse Residential (Dr-1)",
+"to": "Diverse Residential (Dr-2F)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": null,
+"tms": [
+"313-00-00-248"
+],
+"address": "3201 Maybank Highway",
+"from": "Light Industrial (Li)",
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": null,
+"tms": [
+"421-06-00-110"
+],
+"address": "7 Wesley Drive",
+"from": null,
+"to": null,
+"reading": "Read",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": "2016-073",
+"tms": [
+"355-14-00-022"
+],
+"address": "2066 Vestry Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": "2016-074",
+"tms": [
+"355-14-00-095"
+],
+"address": "2048 Vestry Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": "2016-075",
+"tms": [
+"431-06-00-099"
+],
+"address": "1436 Battle Ground Road",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": null,
+"tms": [
+"424-00-00-001"
+],
+"address": "Property Located On Maybank Highway At Promenade Vista Street",
+"from": "Gathering Place (Gp)",
+"to": "Planned Unit Development (Pud)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-06-21",
+"ord": null,
+"tms": [
+"312-00-00-026"
+],
+"address": "Property Located On Murraywood Road",
+"from": "Single-Family Residential (Sr-1)",
+"to": "Single And Two Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212016-2159"
+},
+{
+"date": "2016-05-24",
+"ord": null,
+"tms": [
+"355-14-00-022"
+],
+"address": "2066 Vestry Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242016-2102"
+},
+{
+"date": "2016-05-24",
+"ord": null,
+"tms": [
+"355-14-00-095"
+],
+"address": "2048 Vestry Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242016-2102"
+},
+{
+"date": "2016-05-24",
+"ord": null,
+"tms": [
+"431-06-00-099"
+],
+"address": "1436 Battle Ground Road",
+"from": null,
+"to": "Single-Family Residential (Sr- 1)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242016-2102"
+},
+{
+"date": "2016-05-24",
+"ord": "2016-071",
+"tms": [
+"351-14-00-078"
+],
+"address": "1897 Sam Rittenberg Boulevard",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242016-2102"
+},
+{
+"date": "2016-05-24",
+"ord": "2016-072",
+"tms": [
+"352-13-00-116"
+],
+"address": "1715 West Avalon Circle",
+"from": null,
+"to": "Single And Two Family Residential (Str)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242016-2102"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-055",
+"tms": [
+"355-07-00-012"
+],
+"address": "Property On Ashley River Road",
+"from": null,
+"to": null,
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-056",
+"tms": [
+"463-15-04-084"
+],
+"address": "975 King Street And 6 Cleveland Street",
+"from": "General Business (Gb)",
+"to": "Mixed Use/Workforce Housing (Mu-1/Wh)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-057",
+"tms": [
+"310-02-00-127"
+],
+"address": "2482 Flamingo Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-058",
+"tms": [
+"310-02-00-126"
+],
+"address": "2476 Flamingo Drive",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-059",
+"tms": [
+"269-01-05-159"
+],
+"address": "115 Carriage Hill Place",
+"from": null,
+"to": "Single-Family Residential (Sr-6)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": "2016-060",
+"tms": [
+"427-00-00-078"
+],
+"address": "Property Located On Cooper Judge Lane",
+"from": null,
+"to": "Single-Family Residential (Sr-1)",
+"reading": "Ratified",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": null,
+"tms": [
+"352-13-00-116"
+],
+"address": "1715 West Avalon Circle",
+"from": null,
+"to": "Single And Two Family Residential (Str)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
+},
+{
+"date": "2016-05-10",
+"ord": null,
+"tms": [
+"351-14-00-078"
+],
+"address": "1897 Sam Rittenberg Boulevard",
+"from": null,
+"to": "General Business (Gb)",
+"reading": "First reading",
+"source": "https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070"
 }
 ]
