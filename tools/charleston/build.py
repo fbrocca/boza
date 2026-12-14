@@ -25,7 +25,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 DATA = os.path.join(ROOT, "data", "charleston")
 SRC = os.path.join(ROOT, "sources", "charleston")
 BODY = {"bzaz": "BZA (Zoning)", "bzasd": "BZA (Site Design)", "pc": "Planning Commission", "council": "City Council"}
-PARTY = re.compile(r"^\s*(Owners?|Applicants?|Appellants?|Property Owners?)\b.*$", re.I | re.M)
+PARTY = re.compile(r"^\s*(Owners?|Applicants?|Appellants?|Property Owners?)(?:\b|(?=Applicant)).*$", re.I | re.M)
 
 
 def load(name, default):
@@ -41,6 +41,7 @@ def scrub_names(s):
     """Owner sentences ("This property is owned by ...") and named private individuals ("Mr. X") go."""
     s = re.sub(r"“[^”]*(?:”|$)", "", s or "")  # quoted speech, possibly over several lines
     s = re.sub(r"[^\n]*[A-Za-z.,!?]\s*[”\"][^\n]*", "", s)  # stray closing quotes (inch marks follow digits)
+    s = re.sub(r"\b(?:Owner|Applicant|Appellant|Agent)s?(?:\s*/?\s*Applicants?)?\s*[-–:][^\n]*", "", s)  # 2015 "Owner-X/Applicant-Y"
     return HONORIFIC.sub("[name]", OWNED.sub("", s)).strip()
 
 
@@ -291,6 +292,7 @@ def main():
                     texts[e["id"]] = t
         p["date"] = p["cases"][0]["date"]
         p["address"] = re.sub(r"\.(?=[A-Za-z])", ". ", p["address"] or "")
+        p["address"] = re.split(r"\s*\((?:TMS|approx|\d)|\s+Owners?\b|\s+Applicants?\b", p["address"], flags=re.I)[0].strip(" ,;:")
         if not p["address"]:
             p["address"] = f"TMS {p['tms']}"
         out.append(p)

@@ -3000,7 +3000,7 @@ date,board,kind,title,url,file
 2016-05-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172016-2110,bzaz/2016-05-17-agenda-2110.txt
 2016-05-10,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2070,council/2016-05-10-minutes-2070.txt
 2016-05-10,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2069,council/2016-05-10-minutes-2069.txt
-2016-05-10,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2068,
+2016-05-10,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102016-2068,council/2016-05-10-minutes-2068.txt
 2016-05-10,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102016-2070,
 2016-05-10,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102016-2069,
 2016-05-10,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102016-2068,
@@ -3008,9 +3008,9 @@ date,board,kind,title,url,file
 2016-05-05,council,agenda,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05052016-2062,
 2016-05-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05042016-2065,bzasd/2016-05-04-agenda-2065.txt
 2016-05-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032016-2084,bzaz/2016-05-03-agenda-2084.txt
-2016-04-26,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2035,
-2016-04-26,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2034,
-2016-04-26,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2033,
+2016-04-26,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2035,council/2016-04-26-minutes-2035.txt
+2016-04-26,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2034,council/2016-04-26-minutes-2034.txt
+2016-04-26,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262016-2033,council/2016-04-26-minutes-2033.txt
 2016-04-26,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262016-2035,
 2016-04-26,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262016-2034,
 2016-04-26,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262016-2033,
@@ -3018,19 +3018,19 @@ date,board,kind,title,url,file
 2016-04-20,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202016-2023,pc/2016-04-20-agenda-2023.txt
 2016-04-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202016-2014,pc/2016-04-20-agenda-2014.txt
 2016-04-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192016-2039,bzaz/2016-04-19-agenda-2039.txt
-2016-04-12,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2004,
-2016-04-12,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2003,
-2016-04-12,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2002,
+2016-04-12,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2004,council/2016-04-12-minutes-2004.txt
+2016-04-12,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2003,council/2016-04-12-minutes-2003.txt
+2016-04-12,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122016-2002,council/2016-04-12-minutes-2002.txt
 2016-04-12,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122016-2004,
 2016-04-12,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122016-2003,
 2016-04-12,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122016-2002,
 2016-04-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062016-2268,bzasd/2016-04-06-agenda-2268.txt
 2016-04-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04052016-2006,bzaz/2016-04-05-agenda-2006.txt
-2016-04-04,council,minutes,City Council Special Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04042016-1991,
+2016-04-04,council,minutes,City Council Special Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04042016-1991,council/2016-04-04-minutes-1991.txt
 2016-04-04,council,agenda,City Council Special Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042016-1991,
-2016-03-22,council,minutes,Amended Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1962,
-2016-03-22,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1961,
-2016-03-22,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1960,
+2016-03-22,council,minutes,Amended Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1962,council/2016-03-22-minutes-1962.txt
+2016-03-22,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1961,council/2016-03-22-minutes-1961.txt
+2016-03-22,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222016-1960,council/2016-03-22-minutes-1960.txt
 2016-03-22,council,agenda,Amended Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222016-1962,
 2016-03-22,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222016-1961,
 2016-03-22,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222016-1960,
@@ -3039,18 +3039,18 @@ date,board,kind,title,url,file
 2016-03-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162016-1948,pc/2016-03-16-agenda-1948.txt
 2016-03-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162016-1941,pc/2016-03-16-agenda-1941.txt
 2016-03-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152016-1964,bzaz/2016-03-15-agenda-1964.txt
-2016-03-08,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082016-1934,
-2016-03-08,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082016-1933,
+2016-03-08,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082016-1934,council/2016-03-08-minutes-1934.txt
+2016-03-08,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082016-1933,council/2016-03-08-minutes-1933.txt
 2016-03-08,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082016-1934,
 2016-03-08,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082016-1933,
-2016-03-07,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03072016-1931,
+2016-03-07,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03072016-1931,council/2016-03-07-minutes-1931.txt
 2016-03-07,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072016-1931,
 2016-03-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03022016-1913,bzasd/2016-03-02-agenda-1913.txt
 2016-03-01,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012016-1935,bzaz/2016-03-01-agenda-1935.txt
 2016-02-23,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232016-1916,
-2016-02-23,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1895,
-2016-02-23,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1894,
-2016-02-23,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1893,
+2016-02-23,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1895,council/2016-02-23-minutes-1895.txt
+2016-02-23,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1894,council/2016-02-23-minutes-1894.txt
+2016-02-23,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232016-1893,council/2016-02-23-minutes-1893.txt
 2016-02-23,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232016-1895,
 2016-02-23,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232016-1894,
 2016-02-23,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232016-1893,
@@ -3059,30 +3059,578 @@ date,board,kind,title,url,file
 2016-02-17,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172016-1884,pc/2016-02-17-agenda-1884.txt
 2016-02-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172016-1862,pc/2016-02-17-agenda-1862.txt
 2016-02-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162016-1903,bzaz/2016-02-16-agenda-1903.txt
-2016-02-09,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1852,
-2016-02-09,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1851,
-2016-02-09,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1850,
+2016-02-09,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1852,council/2016-02-09-minutes-1852.txt
+2016-02-09,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1851,council/2016-02-09-minutes-1851.txt
+2016-02-09,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092016-1850,council/2016-02-09-minutes-1850.txt
 2016-02-09,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092016-1852,
 2016-02-09,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092016-1851,
 2016-02-09,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092016-1850,
 2016-02-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02032016-1849,bzasd/2016-02-03-agenda-1849.txt
 2016-02-02,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02022016-1853,bzaz/2016-02-02-agenda-1853.txt
-2016-01-26,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262016-1902,
-2016-01-26,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262016-1812,
+2016-01-26,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262016-1902,council/2016-01-26-minutes-1902.txt
+2016-01-26,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262016-1812,council/2016-01-26-minutes-1812.txt
 2016-01-26,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262016-1902,
 2016-01-26,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262016-1812,
-2016-01-25,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01252016-1813,
+2016-01-25,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01252016-1813,council/2016-01-25-minutes-1813.txt
 2016-01-25,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01252016-1813,
 2016-01-20,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202016-1810,
 2016-01-20,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202016-1800,pc/2016-01-20-agenda-1800.txt
 2016-01-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202016-1793,pc/2016-01-20-agenda-1793.txt
 2016-01-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192016-1811,bzaz/2016-01-19-agenda-1811.txt
-2016-01-12,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1772,
-2016-01-12,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1771,
-2016-01-12,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1770,
+2016-01-12,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1772,council/2016-01-12-minutes-1772.txt
+2016-01-12,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1771,council/2016-01-12-minutes-1771.txt
+2016-01-12,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122016-1770,council/2016-01-12-minutes-1770.txt
 2016-01-12,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122016-1772,
 2016-01-12,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122016-1771,
 2016-01-12,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122016-1770,
 2016-01-11,council,agenda,Inauguration,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112016-1798,
 2016-01-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01062016-1754,bzasd/2016-01-06-agenda-1754.txt
 2016-01-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01052016-1777,bzaz/2016-01-05-agenda-1777.txt
+2015-12-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162015-1758,
+2015-12-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162015-1750,pc/2015-12-16-agenda-1750.txt
+2015-12-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162015-1737,pc/2015-12-16-agenda-1737.txt
+2015-12-15,council,minutes,Amended City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152015-1749,council/2015-12-15-minutes-1749.txt
+2015-12-15,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152015-1748,council/2015-12-15-minutes-1748.txt
+2015-12-15,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152015-1747,council/2015-12-15-minutes-1747.txt
+2015-12-15,council,agenda,Amended City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152015-1749,
+2015-12-15,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152015-1748,
+2015-12-15,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152015-1747,
+2015-12-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152015-1759,bzaz/2015-12-15-agenda-1759.txt
+2015-12-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12022015-1697,bzasd/2015-12-02-agenda-1697.txt
+2015-12-01,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012015-1729,council/2015-12-01-minutes-1729.txt
+2015-12-01,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012015-1728,council/2015-12-01-minutes-1728.txt
+2015-12-01,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12012015-1727,council/2015-12-01-minutes-1727.txt
+2015-12-01,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012015-1729,
+2015-12-01,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012015-1728,
+2015-12-01,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012015-1727,
+2015-12-01,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012015-1744,bzaz/2015-12-01-agenda-1744.txt
+2015-11-24,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242015-1713,council/2015-11-24-minutes-1713.txt
+2015-11-24,council,minutes,Amended City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11242015-1712,council/2015-11-24-minutes-1712.txt
+2015-11-24,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11242015-1713,
+2015-11-24,council,agenda,Amended City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11242015-1712,
+2015-11-23,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11232015-1714,council/2015-11-23-minutes-1714.txt
+2015-11-23,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11232015-1714,
+2015-11-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1736,
+2015-11-18,pc,agenda,Gadsdenboro Park PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1706,pc/2015-11-18-agenda-1706.txt
+2015-11-18,pc,agenda,Folly Road Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1705,pc/2015-11-18-agenda-1705.txt
+2015-11-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1704,pc/2015-11-18-agenda-1704.txt
+2015-11-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1696,pc/2015-11-18-agenda-1696.txt
+2015-11-18,pc,agenda,The Village at Fenwick Plantation PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182015-1660,pc/2015-11-18-agenda-1660.txt
+2015-11-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11172015-1743,bzaz/2015-11-17-agenda-1743.txt
+2015-11-10,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102015-1684,council/2015-11-10-minutes-1684.txt
+2015-11-10,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11102015-1682,council/2015-11-10-minutes-1682.txt
+2015-11-10,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11102015-1684,
+2015-11-10,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11102015-1682,
+2015-11-09,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11092015-1681,council/2015-11-09-minutes-1681.txt
+2015-11-09,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11092015-1681,
+2015-11-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11042015-1694,bzasd/2015-11-04-agenda-1694.txt
+2015-11-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11032015-1700,bzaz/2015-11-03-agenda-1700.txt
+2015-10-28,pc,staff,Special Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10282015-1679,
+2015-10-28,pc,agenda,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10282015-1654,pc/2015-10-28-agenda-1654.txt
+2015-10-27,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10272015-1669,council/2015-10-27-minutes-1669.txt
+2015-10-27,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10272015-1668,council/2015-10-27-minutes-1668.txt
+2015-10-27,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10272015-1669,
+2015-10-27,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10272015-1668,
+2015-10-26,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10262015-1667,council/2015-10-26-minutes-1667.txt
+2015-10-26,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10262015-1667,
+2015-10-21,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212015-1678,
+2015-10-21,pc,agenda,Magnolia Development Agreement Draft Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212015-1661,pc/2015-10-21-agenda-1661.txt
+2015-10-21,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212015-1659,pc/2015-10-21-agenda-1659.txt
+2015-10-21,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212015-1651,pc/2015-10-21-agenda-1651.txt
+2015-10-20,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10202015-1703,bzaz/2015-10-20-agenda-1703.txt
+2015-10-13,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132015-1645,council/2015-10-13-minutes-1645.txt
+2015-10-13,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10132015-1644,council/2015-10-13-minutes-1644.txt
+2015-10-13,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10132015-1645,
+2015-10-13,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10132015-1644,
+2015-10-12,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10122015-1643,council/2015-10-12-minutes-1643.txt
+2015-10-12,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10122015-1643,
+2015-10-07,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10072015-1699,bzasd/2015-10-07-agenda-1699.txt
+2015-10-06,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10062015-1646,bzaz/2015-10-06-agenda-1646.txt
+2015-09-24,pc,staff,Report - Revised BAR Process for New Construction and Large Projects,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09242015-1605,
+2015-09-24,pc,agenda,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09242015-1604,pc/2015-09-24-agenda-1604.txt
+2015-09-22,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222015-1614,council/2015-09-22-minutes-1614.txt
+2015-09-22,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222015-1613,council/2015-09-22-minutes-1613.txt
+2015-09-22,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09222015-1612,council/2015-09-22-minutes-1612.txt
+2015-09-22,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09222015-1614,
+2015-09-22,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09222015-1613,
+2015-09-22,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09222015-1612,
+2015-09-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09162015-1629,
+2015-09-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09162015-1606,pc/2015-09-16-agenda-1606.txt
+2015-09-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09162015-1595,pc/2015-09-16-agenda-1595.txt
+2015-09-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09152015-1608,bzaz/2015-09-15-agenda-1608.txt
+2015-09-08,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082015-1588,council/2015-09-08-minutes-1588.txt
+2015-09-08,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082015-1587,council/2015-09-08-minutes-1587.txt
+2015-09-08,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09082015-1586,council/2015-09-08-minutes-1586.txt
+2015-09-08,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09082015-1588,
+2015-09-08,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09082015-1587,
+2015-09-08,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09082015-1586,
+2015-09-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09022015-1551,bzasd/2015-09-02-agenda-1551.txt
+2015-09-01,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09012015-1599,bzaz/2015-09-01-agenda-1599.txt
+2015-08-19,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1596,
+2015-08-19,pc,agenda,Shade Tree PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1557,pc/2015-08-19-agenda-1557.txt
+2015-08-19,pc,agenda,Mutual Drive PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1556,pc/2015-08-19-agenda-1556.txt
+2015-08-19,pc,agenda,Hanover/Nassau PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1555,pc/2015-08-19-agenda-1555.txt
+2015-08-19,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1554,pc/2015-08-19-agenda-1554.txt
+2015-08-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192015-1541,pc/2015-08-19-agenda-1541.txt
+2015-08-18,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182015-1544,council/2015-08-18-minutes-1544.txt
+2015-08-18,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182015-1543,council/2015-08-18-minutes-1543.txt
+2015-08-18,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182015-1544,
+2015-08-18,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182015-1543,
+2015-08-18,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182015-1566,bzaz/2015-08-18-agenda-1566.txt
+2015-08-17,pc,staff,Special Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172015-1624,
+2015-08-17,pc,agenda,Special Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172015-1548,pc/2015-08-17-agenda-1548.txt
+2015-08-17,pc,agenda,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172015-1542,pc/2015-08-17-agenda-1542.txt
+2015-08-17,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08172015-1545,council/2015-08-17-minutes-1545.txt
+2015-08-17,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172015-1545,
+2015-08-05,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08052015-1564,bzasd/2015-08-05-agenda-1564.txt
+2015-08-04,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08042015-1533,bzaz/2015-08-04-agenda-1533.txt
+2015-07-28,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07282015-1526,bzaz/2015-07-28-agenda-1526.txt
+2015-07-21,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07212015-1499,council/2015-07-21-minutes-1499.txt
+2015-07-21,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07212015-1498,council/2015-07-21-minutes-1498.txt
+2015-07-21,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07212015-1499,
+2015-07-21,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07212015-1498,
+2015-07-20,council,minutes,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07202015-1497,council/2015-07-20-minutes-1497.txt
+2015-07-20,council,agenda,Committee on Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202015-1497,
+2015-07-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152015-1512,
+2015-07-15,pc,agenda,Hanover-Nassau PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152015-1485,pc/2015-07-15-agenda-1485.txt
+2015-07-15,pc,agenda,133/134 Cannon PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152015-1484,pc/2015-07-15-agenda-1484.txt
+2015-07-15,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152015-1483,pc/2015-07-15-agenda-1483.txt
+2015-07-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152015-1480,pc/2015-07-15-agenda-1480.txt
+2015-07-06,pc,agenda,Planning Commission - Special Meeting Postponed,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07062015-1477,pc/2015-07-06-agenda-1477.txt
+2015-07-01,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07012015-1488,bzasd/2015-07-01-agenda-1488.txt
+2015-06-17,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172015-1482,
+2015-06-17,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172015-1456,pc/2015-06-17-agenda-1456.txt
+2015-06-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172015-1443,pc/2015-06-17-agenda-1443.txt
+2015-06-16,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06162015-1451,council/2015-06-16-minutes-1451.txt
+2015-06-16,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06162015-1450,council/2015-06-16-minutes-1450.txt
+2015-06-16,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162015-1451,
+2015-06-16,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162015-1450,
+2015-06-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162015-1459,bzaz/2015-06-16-agenda-1459.txt
+2015-06-15,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06152015-1449,council/2015-06-15-minutes-1449.txt
+2015-06-15,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152015-1449,
+2015-06-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06032015-1447,bzasd/2015-06-03-agenda-1447.txt
+2015-06-02,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06022015-1432,bzaz/2015-06-02-agenda-1432.txt
+2015-05-26,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262015-1410,council/2015-05-26-minutes-1410.txt
+2015-05-26,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262015-1409,council/2015-05-26-minutes-1409.txt
+2015-05-26,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262015-1408,council/2015-05-26-minutes-1408.txt
+2015-05-26,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05262015-1410,
+2015-05-26,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05262015-1409,
+2015-05-26,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05262015-1408,
+2015-05-20,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05202015-1440,
+2015-05-20,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05202015-1399,pc/2015-05-20-agenda-1399.txt
+2015-05-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05202015-1392,pc/2015-05-20-agenda-1392.txt
+2015-05-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05192015-1413,bzaz/2015-05-19-agenda-1413.txt
+2015-05-18,pc,agenda,Planning Commission Agenda Package - Special Meeting,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182015-1396,pc/2015-05-18-agenda-1396.txt
+2015-05-18,pc,agenda,Planning Commission Agenda - Special Meeting,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182015-1376,pc/2015-05-18-agenda-1376.txt
+2015-05-12,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05122015-1384,council/2015-05-12-minutes-1384.txt
+2015-05-12,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05122015-1383,council/2015-05-12-minutes-1383.txt
+2015-05-12,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05122015-1384,
+2015-05-12,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05122015-1383,
+2015-05-11,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05112015-1382,council/2015-05-11-minutes-1382.txt
+2015-05-11,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05112015-1382,
+2015-05-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05062015-1389,bzasd/2015-05-06-agenda-1389.txt
+2015-05-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05052015-1385,bzaz/2015-05-05-agenda-1385.txt
+2015-04-28,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04282015-1365,council/2015-04-28-minutes-1365.txt
+2015-04-28,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04282015-1364,council/2015-04-28-minutes-1364.txt
+2015-04-28,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04282015-1365,
+2015-04-28,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04282015-1364,
+2015-04-27,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04272015-1363,council/2015-04-27-minutes-1363.txt
+2015-04-27,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04272015-1363,
+2015-04-21,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04212015-1362,bzaz/2015-04-21-agenda-1362.txt
+2015-04-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04152015-1436,
+2015-04-15,pc,agenda,Stonoview PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04152015-1348,pc/2015-04-15-agenda-1348.txt
+2015-04-15,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04152015-1347,pc/2015-04-15-agenda-1347.txt
+2015-04-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04152015-1337,pc/2015-04-15-agenda-1337.txt
+2015-04-13,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04132015-1342,council/2015-04-13-minutes-1342.txt
+2015-04-13,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04132015-1341,council/2015-04-13-minutes-1341.txt
+2015-04-13,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04132015-1340,council/2015-04-13-minutes-1340.txt
+2015-04-13,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04132015-1342,
+2015-04-13,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04132015-1341,
+2015-04-13,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04132015-1340,
+2015-04-07,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04072015-1338,bzaz/2015-04-07-agenda-1338.txt
+2015-04-06,pc,staff,Special Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062015-1369,
+2015-04-06,pc,agenda,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062015-1351,pc/2015-04-06-agenda-1351.txt
+2015-04-06,pc,agenda,Tourism Management Plan - 2015 Plan Update (Document),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062015-1326,pc/2015-04-06-agenda-1326.txt
+2015-04-01,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04012015-1299,bzasd/2015-04-01-agenda-1299.txt
+2015-03-24,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03242015-1307,council/2015-03-24-minutes-1307.txt
+2015-03-24,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03242015-1306,council/2015-03-24-minutes-1306.txt
+2015-03-24,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03242015-1307,
+2015-03-24,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03242015-1306,
+2015-03-23,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03232015-1308,council/2015-03-23-minutes-1308.txt
+2015-03-23,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232015-1308,
+2015-03-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1438,
+2015-03-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1336,pc/2015-03-18-agenda-1336.txt
+2015-03-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1334,pc/2015-03-18-agenda-1334.txt
+2015-03-18,pc,agenda,Catfiddle PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1241,pc/2015-03-18-agenda-1241.txt
+2015-03-18,pc,agenda,Long Savannah HPH (Village Green) Development Agreement -Revised-,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1198,pc/2015-03-18-agenda-1198.txt
+2015-03-18,pc,agenda,Long Savannah Development Agreement -Revised-,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1197,pc/2015-03-18-agenda-1197.txt
+2015-03-18,pc,agenda,Village Green HPH PUD Document -revised-,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1098,pc/2015-03-18-agenda-1098.txt
+2015-03-18,pc,agenda,Long Savannah PUD Document -Revised-,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182015-1097,pc/2015-03-18-agenda-1097.txt
+2015-03-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03172015-1304,bzaz/2015-03-17-agenda-1304.txt
+2015-03-16,pc,agenda,CANCELLED - Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162015-1296,pc/2015-03-16-agenda-1296.txt
+2015-03-10,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03102015-1288,council/2015-03-10-minutes-1288.txt
+2015-03-10,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03102015-1287,council/2015-03-10-minutes-1287.txt
+2015-03-10,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03102015-1286,council/2015-03-10-minutes-1286.txt
+2015-03-10,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03102015-1288,
+2015-03-10,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03102015-1287,
+2015-03-10,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03102015-1286,
+2015-03-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03042015-1284,bzasd/2015-03-04-agenda-1284.txt
+2015-03-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03032015-1282,bzaz/2015-03-03-agenda-1282.txt
+2015-02-24,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02242015-1258,council/2015-02-24-minutes-1258.txt
+2015-02-24,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02242015-1253,council/2015-02-24-minutes-1253.txt
+2015-02-24,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02242015-1258,
+2015-02-24,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02242015-1253,
+2015-02-23,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232015-1252,council/2015-02-23-minutes-1252.txt
+2015-02-23,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232015-1252,
+2015-02-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182015-1437,
+2015-02-18,pc,agenda,Jasper PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182015-1242,pc/2015-02-18-agenda-1242.txt
+2015-02-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182015-1240,pc/2015-02-18-agenda-1240.txt
+2015-02-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182015-1221,pc/2015-02-18-agenda-1221.txt
+2015-02-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172015-1248,bzaz/2015-02-17-agenda-1248.txt
+2015-02-10,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02102015-1228,council/2015-02-10-minutes-1228.txt
+2015-02-10,council,minutes,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02102015-1225,council/2015-02-10-minutes-1225.txt
+2015-02-10,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02102015-1228,
+2015-02-10,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02102015-1225,
+2015-02-09,council,minutes,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092015-1224,council/2015-02-09-minutes-1224.txt
+2015-02-09,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092015-1224,
+2015-02-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02042015-1277,bzasd/2015-02-04-agenda-1277.txt
+2015-02-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02032015-1229,bzaz/2015-02-03-agenda-1229.txt
+2015-01-27,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01272015-1195,council/2015-01-27-minutes-1195.txt
+2015-01-27,council,minutes,Committee on Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01272015-1194,council/2015-01-27-minutes-1194.txt
+2015-01-27,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01272015-1195,
+2015-01-27,council,agenda,Committee on Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01272015-1194,
+2015-01-26,council,minutes,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262015-1193,council/2015-01-26-minutes-1193.txt
+2015-01-26,council,agenda,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262015-1193,
+2015-01-21,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01212015-1210,
+2015-01-21,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01212015-1186,pc/2015-01-21-agenda-1186.txt
+2015-01-21,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01212015-1174,pc/2015-01-21-agenda-1174.txt
+2015-01-20,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202015-1191,bzaz/2015-01-20-agenda-1191.txt
+2015-01-13,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01132015-1171,council/2015-01-13-minutes-1171.txt
+2015-01-13,council,minutes,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01132015-1170,council/2015-01-13-minutes-1170.txt
+2015-01-13,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01132015-1171,
+2015-01-13,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01132015-1170,
+2015-01-12,council,minutes,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122015-1169,council/2015-01-12-minutes-1169.txt
+2015-01-12,council,agenda,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122015-1169,
+2015-01-07,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01072015-1155,bzasd/2015-01-07-agenda-1155.txt
+2015-01-06,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01062015-1168,bzaz/2015-01-06-agenda-1168.txt
+2014-12-17,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172014-1180,
+2014-12-17,pc,agenda,Marshes on the Cooper River - PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172014-1147,pc/2014-12-17-agenda-1147.txt
+2014-12-17,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172014-1146,pc/2014-12-17-agenda-1146.txt
+2014-12-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172014-1129,pc/2014-12-17-agenda-1129.txt
+2014-12-16,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12162014-1144,council/2014-12-16-minutes-1144.txt
+2014-12-16,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162014-1145,
+2014-12-16,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162014-1144,
+2014-12-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162014-1152,bzaz/2014-12-16-agenda-1152.txt
+2014-12-15,council,agenda,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152014-1143,
+2014-12-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032014-1099,bzasd/2014-12-03-agenda-1099.txt
+2014-12-02,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12022014-1123,council/2014-12-02-minutes-1123.txt
+2014-12-02,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12022014-1123,
+2014-12-02,council,agenda,Ways and Means Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12022014-1122,
+2014-12-02,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12022014-1141,bzaz/2014-12-02-agenda-1141.txt
+2014-12-01,council,agenda,Real Estate Committee Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012014-1121,
+2014-11-25,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11252014-1108,council/2014-11-25-minutes-1108.txt
+2014-11-25,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11252014-1108,
+2014-11-25,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11252014-1107,
+2014-11-24,council,agenda,Committee on Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11242014-1106,
+2014-11-19,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1140,
+2014-11-19,pc,agenda,Wando Village PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1093,pc/2014-11-19-agenda-1093.txt
+2014-11-19,pc,agenda,Harmony PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1091,pc/2014-11-19-agenda-1091.txt
+2014-11-19,pc,agenda,Magnolia PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1089,pc/2014-11-19-agenda-1089.txt
+2014-11-19,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1088,pc/2014-11-19-agenda-1088.txt
+2014-11-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192014-1080,pc/2014-11-19-agenda-1080.txt
+2014-11-18,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11182014-1110,bzaz/2014-11-18-agenda-1110.txt
+2014-11-12,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11122014-1073,council/2014-11-12-minutes-1073.txt
+2014-11-12,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11122014-1073,
+2014-11-12,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11122014-1072,
+2014-11-10,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11102014-1071,
+2014-11-05,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11052014-1279,bzasd/2014-11-05-agenda-1279.txt
+2014-11-04,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11042014-1074,bzaz/2014-11-04-agenda-1074.txt
+2014-10-28,council,minutes,City Council Agenda & Documentation with corrected Wando Village PUD,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10282014-1051,council/2014-10-28-minutes-1051.txt
+2014-10-28,council,agenda,City Council Agenda & Documentation with corrected Wando Village PUD,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10282014-1051,
+2014-10-28,council,agenda,Ways and Means Agenda & Doucmentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10282014-1049,
+2014-10-27,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10272014-1050,
+2014-10-21,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212014-1047,bzaz/2014-10-21-agenda-1047.txt
+2014-10-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10152014-1090,
+2014-10-15,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10152014-1046,pc/2014-10-15-agenda-1046.txt
+2014-10-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10152014-1045,pc/2014-10-15-agenda-1045.txt
+2014-10-15,pc,agenda,Governors Cay PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10152014-1026,pc/2014-10-15-agenda-1026.txt
+2014-10-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10142014-1016,council/2014-10-14-minutes-1016.txt
+2014-10-14,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10142014-1016,
+2014-10-14,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10142014-1015,
+2014-10-13,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10132014-1014,
+2014-10-07,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10072014-1024,bzaz/2014-10-07-agenda-1024.txt
+2014-10-01,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10012014-1275,bzasd/2014-10-01-agenda-1275.txt
+2014-09-23,council,minutes,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09232014-981,council/2014-09-23-minutes-981.txt
+2014-09-23,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09232014-982,
+2014-09-23,council,agenda,City Council Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09232014-981,
+2014-09-22,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09222014-983,
+2014-09-17,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09172014-1020,
+2014-09-17,pc,agenda,The Gardens at Riverview Farms PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09172014-972,pc/2014-09-17-agenda-972.txt
+2014-09-17,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09172014-971,pc/2014-09-17-agenda-971.txt
+2014-09-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09172014-954,pc/2014-09-17-agenda-954.txt
+2014-09-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09162014-989,bzaz/2014-09-16-agenda-989.txt
+2014-09-09,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09092014-941,council/2014-09-09-minutes-941.txt
+2014-09-09,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09092014-942,
+2014-09-09,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09092014-941,
+2014-09-08,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09082014-940,
+2014-09-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09032014-937,bzasd/2014-09-03-agenda-937.txt
+2014-09-02,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09022014-938,bzaz/2014-09-02-agenda-938.txt
+2014-08-20,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08202014-961,
+2014-08-20,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08202014-912,pc/2014-08-20-agenda-912.txt
+2014-08-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08202014-902,pc/2014-08-20-agenda-902.txt
+2014-08-19,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08192014-904,council/2014-08-19-minutes-904.txt
+2014-08-19,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192014-906,
+2014-08-19,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192014-904,
+2014-08-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08192014-924,bzaz/2014-08-19-agenda-924.txt
+2014-08-18,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182014-905,
+2014-08-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08062014-883,bzasd/2014-08-06-agenda-883.txt
+2014-08-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08052014-910,bzaz/2014-08-05-agenda-910.txt
+2014-07-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162014-901,
+2014-07-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162014-850,pc/2014-07-16-agenda-850.txt
+2014-07-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162014-835,pc/2014-07-16-agenda-835.txt
+2014-07-15,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07152014-841,council/2014-07-15-minutes-841.txt
+2014-07-15,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152014-842,
+2014-07-15,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152014-841,
+2014-07-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152014-868,bzaz/2014-07-15-agenda-868.txt
+2014-07-14,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07142014-843,
+2014-07-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07022014-1057,bzasd/2014-07-02-agenda-1057.txt
+2014-06-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182014-819,
+2014-06-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182014-804,pc/2014-06-18-agenda-804.txt
+2014-06-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182014-790,pc/2014-06-18-agenda-790.txt
+2014-06-17,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06172014-798,council/2014-06-17-minutes-798.txt
+2014-06-17,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172014-799,
+2014-06-17,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172014-798,
+2014-06-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172014-811,bzaz/2014-06-17-agenda-811.txt
+2014-06-16,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162014-800,
+2014-06-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06042014-785,bzasd/2014-06-04-agenda-785.txt
+2014-06-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06032014-894,bzaz/2014-06-03-agenda-894.txt
+2014-05-27,council,minutes,Amended City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05272014-762,council/2014-05-27-minutes-762.txt
+2014-05-27,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05272014-773,
+2014-05-27,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05272014-764,
+2014-05-27,council,agenda,Amended City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05272014-762,
+2014-05-21,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212014-778,
+2014-05-21,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212014-755,pc/2014-05-21-agenda-755.txt
+2014-05-21,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212014-742,pc/2014-05-21-agenda-742.txt
+2014-05-20,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05202014-771,bzaz/2014-05-20-agenda-771.txt
+2014-05-13,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05132014-737,council/2014-05-13-minutes-737.txt
+2014-05-13,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05132014-738,
+2014-05-13,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05132014-737,
+2014-05-12,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05122014-739,
+2014-05-07,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05072014-1274,bzasd/2014-05-07-agenda-1274.txt
+2014-05-06,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05062014-770,bzaz/2014-05-06-agenda-770.txt
+2014-04-22,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04222014-710,council/2014-04-22-minutes-710.txt
+2014-04-22,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04222014-711,
+2014-04-22,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04222014-710,
+2014-04-21,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04212014-712,
+2014-04-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04162014-724,
+2014-04-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04162014-700,pc/2014-04-16-agenda-700.txt
+2014-04-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04162014-691,pc/2014-04-16-agenda-691.txt
+2014-04-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04152014-721,bzaz/2014-04-15-agenda-721.txt
+2014-04-08,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04082014-688,council/2014-04-08-minutes-688.txt
+2014-04-08,council,agenda,Committee on Real Estate -- Special Meeting,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04082014-698,
+2014-04-08,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04082014-688,
+2014-04-08,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04082014-686,
+2014-04-07,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04072014-687,
+2014-04-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04022014-683,bzasd/2014-04-02-agenda-683.txt
+2014-04-01,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04012014-720,bzaz/2014-04-01-agenda-720.txt
+2014-03-25,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03252014-669,council/2014-03-25-minutes-669.txt
+2014-03-25,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03252014-670,
+2014-03-25,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03252014-669,
+2014-03-24,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03242014-671,
+2014-03-19,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192014-703,
+2014-03-19,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192014-665,pc/2014-03-19-agenda-665.txt
+2014-03-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192014-651,pc/2014-03-19-agenda-651.txt
+2014-03-18,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03182014-657,council/2014-03-18-minutes-657.txt
+2014-03-18,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182014-658,
+2014-03-18,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182014-657,
+2014-03-18,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03182014-672,bzaz/2014-03-18-agenda-672.txt
+2014-03-17,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03172014-659,
+2014-03-05,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03052014-646,bzasd/2014-03-05-agenda-646.txt
+2014-03-04,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03042014-656,bzaz/2014-03-04-agenda-656.txt
+2014-02-25,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02252014-631,council/2014-02-25-minutes-631.txt
+2014-02-25,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02252014-631,
+2014-02-25,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02252014-630,
+2014-02-24,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02242014-629,
+2014-02-19,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02192014-654,
+2014-02-19,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02192014-619,pc/2014-02-19-agenda-619.txt
+2014-02-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02192014-612,pc/2014-02-19-agenda-612.txt
+2014-02-18,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182014-611,bzaz/2014-02-18-agenda-611.txt
+2014-02-11,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02112014-608,council/2014-02-11-minutes-608.txt
+2014-02-11,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02112014-608,
+2014-02-11,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02112014-607,
+2014-02-10,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02102014-606,
+2014-02-10,council,agenda,Special City Council Meeting,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02102014-605,
+2014-02-06,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062014-599,pc/2014-02-06-agenda-599.txt
+2014-02-06,pc,agenda,Planning Commission Agenda Package Attachments,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062014-598,pc/2014-02-06-agenda-598.txt
+2014-02-06,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062014-596,pc/2014-02-06-agenda-596.txt
+2014-02-05,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02052014-621,bzasd/2014-02-05-agenda-621.txt
+2014-02-04,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02042014-601,bzaz/2014-02-04-agenda-601.txt
+2014-01-30,council,minutes,Revised City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01302014-591,council/2014-01-30-minutes-591.txt
+2014-01-30,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01302014-602,
+2014-01-30,council,agenda,Revised City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01302014-591,
+2014-01-27,council,agenda,Real Estate Committee Meeting,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01272014-589,
+2014-01-21,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01212014-593,bzaz/2014-01-21-agenda-593.txt
+2014-01-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01152014-618,
+2014-01-15,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01152014-569,pc/2014-01-15-agenda-569.txt
+2014-01-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01152014-558,pc/2014-01-15-agenda-558.txt
+2014-01-14,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01142014-567,council/2014-01-14-minutes-567.txt
+2014-01-14,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01142014-567,
+2014-01-14,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01142014-566,
+2014-01-13,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01132014-632,
+2014-01-07,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01072014-592,bzaz/2014-01-07-agenda-592.txt
+2014-01-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01062014-617,bzasd/2014-01-06-agenda-617.txt
+2013-12-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12182013-557,
+2013-12-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12182013-534,pc/2013-12-18-agenda-534.txt
+2013-12-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12182013-521,pc/2013-12-18-agenda-521.txt
+2013-12-17,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12172013-529,council/2013-12-17-minutes-529.txt
+2013-12-17,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172013-531,
+2013-12-17,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172013-529,
+2013-12-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12172013-561,bzaz/2013-12-17-agenda-561.txt
+2013-12-16,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12162013-528,
+2013-12-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12042013-525,bzasd/2013-12-04-agenda-525.txt
+2013-12-03,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12032013-505,council/2013-12-03-minutes-505.txt
+2013-12-03,council,agenda,Special Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032013-508,
+2013-12-03,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032013-505,
+2013-12-03,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032013-504,
+2013-12-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12032013-560,bzaz/2013-12-03-agenda-560.txt
+2013-12-02,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12022013-503,
+2013-11-26,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11262013-492,council/2013-11-26-minutes-492.txt
+2013-11-26,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11262013-492,
+2013-11-26,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11262013-491,
+2013-11-25,council,agenda,Real Estate Agenda and Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11252013-490,
+2013-11-20,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11202013-524,
+2013-11-20,pc,agenda,Brownswood PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11202013-481,pc/2013-11-20-agenda-481.txt
+2013-11-20,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11202013-480,pc/2013-11-20-agenda-480.txt
+2013-11-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11202013-470,pc/2013-11-20-agenda-470.txt
+2013-11-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11192013-511,bzaz/2013-11-19-agenda-511.txt
+2013-11-06,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11062013-456,council/2013-11-06-minutes-456.txt
+2013-11-06,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11062013-458,
+2013-11-06,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11062013-456,
+2013-11-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11062013-488,bzasd/2013-11-06-agenda-488.txt
+2013-11-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11052013-510,bzaz/2013-11-05-agenda-510.txt
+2013-11-04,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11042013-457,
+2013-10-22,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10222013-440,council/2013-10-22-minutes-440.txt
+2013-10-22,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10222013-441,
+2013-10-22,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10222013-440,
+2013-10-21,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212013-439,
+2013-10-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10162013-460,
+2013-10-16,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10162013-434,pc/2013-10-16-agenda-434.txt
+2013-10-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10162013-423,pc/2013-10-16-agenda-423.txt
+2013-10-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10152013-447,bzaz/2013-10-15-agenda-447.txt
+2013-10-08,council,minutes,Revised City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10082013-433,council/2013-10-08-minutes-433.txt
+2013-10-08,council,agenda,Revised City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10082013-433,
+2013-10-08,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10082013-432,
+2013-10-08,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10082013-418,
+2013-10-07,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10072013-417,
+2013-10-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10022013-385,bzasd/2013-10-02-agenda-385.txt
+2013-10-01,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10012013-428,bzaz/2013-10-01-agenda-428.txt
+2013-09-24,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09242013-394,council/2013-09-24-minutes-394.txt
+2013-09-24,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09242013-396,
+2013-09-24,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09242013-395,
+2013-09-24,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09242013-394,
+2013-09-18,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09182013-409,
+2013-09-18,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09182013-387,pc/2013-09-18-agenda-387.txt
+2013-09-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09182013-380,pc/2013-09-18-agenda-380.txt
+2013-09-17,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09172013-400,bzaz/2013-09-17-agenda-400.txt
+2013-09-10,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09102013-375,council/2013-09-10-minutes-375.txt
+2013-09-10,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09102013-375,
+2013-09-10,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09102013-374,
+2013-09-09,council,agenda,Real Estate Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09092013-413,
+2013-09-04,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09042013-392,bzasd/2013-09-04-agenda-392.txt
+2013-09-03,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09032013-371,bzaz/2013-09-03-agenda-371.txt
+2013-08-21,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08212013-369,
+2013-08-21,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08212013-354,pc/2013-08-21-agenda-354.txt
+2013-08-21,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08212013-343,pc/2013-08-21-agenda-343.txt
+2013-08-21,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08212013-350,council/2013-08-21-minutes-350.txt
+2013-08-21,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08212013-350,
+2013-08-21,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08212013-349,
+2013-08-20,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08202013-348,
+2013-08-20,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08202013-363,bzaz/2013-08-20-agenda-363.txt
+2013-08-07,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08072013-313,bzasd/2013-08-07-agenda-313.txt
+2013-08-06,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08062013-338,bzaz/2013-08-06-agenda-338.txt
+2013-07-17,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07172013-325,
+2013-07-17,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07172013-301,pc/2013-07-17-agenda-301.txt
+2013-07-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07172013-289,pc/2013-07-17-agenda-289.txt
+2013-07-16,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07162013-292,council/2013-07-16-minutes-292.txt
+2013-07-16,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162013-294,
+2013-07-16,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162013-292,
+2013-07-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07162013-311,bzaz/2013-07-16-agenda-311.txt
+2013-07-15,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07152013-293,
+2013-07-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07032013-269,bzasd/2013-07-03-agenda-269.txt
+2013-06-19,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06192013-282,
+2013-06-19,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06192013-267,pc/2013-06-19-agenda-267.txt
+2013-06-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06192013-248,pc/2013-06-19-agenda-248.txt
+2013-06-18,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06182013-260,council/2013-06-18-minutes-260.txt
+2013-06-18,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182013-261,
+2013-06-18,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182013-260,
+2013-06-18,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06182013-278,bzaz/2013-06-18-agenda-278.txt
+2013-06-17,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06172013-263,
+2013-06-05,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06052013-226,bzasd/2013-06-05-agenda-226.txt
+2013-06-04,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06042013-274,bzaz/2013-06-04-agenda-274.txt
+2013-05-28,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282013-236,council/2013-05-28-minutes-236.txt
+2013-05-28,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05282013-236,
+2013-05-28,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05282013-235,
+2013-05-28,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05282013-234,
+2013-05-21,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212013-239,bzaz/2013-05-21-agenda-239.txt
+2013-05-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152013-232,
+2013-05-15,pc,agenda,Planning Commission Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152013-221,pc/2013-05-15-agenda-221.txt
+2013-05-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152013-178,pc/2013-05-15-agenda-178.txt
+2013-05-14,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142013-188,council/2013-05-14-minutes-188.txt
+2013-05-14,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05142013-194,
+2013-05-14,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05142013-188,
+2013-05-13,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05132013-185,
+2013-05-07,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05072013-182,bzaz/2013-05-07-agenda-182.txt
+2013-05-01,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05012013-220,bzasd/2013-05-01-agenda-220.txt
+2013-04-29,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04292013-147,bzaz/2013-04-29-agenda-147.txt
+2013-04-23,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232013-193,council/2013-04-23-minutes-193.txt
+2013-04-23,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04232013-193,
+2013-04-23,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04232013-191,
+2013-04-22,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04222013-192,
+2013-04-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04172013-144,pc/2013-04-17-agenda-144.txt
+2013-04-16,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04162013-167,bzaz/2013-04-16-agenda-167.txt
+2013-04-09,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04092013-195,council/2013-04-09-minutes-195.txt
+2013-04-09,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04092013-196,
+2013-04-09,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04092013-195,
+2013-04-03,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04032013-145,bzasd/2013-04-03-agenda-145.txt
+2013-04-02,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04022013-133,bzaz/2013-04-02-agenda-133.txt
+2013-03-26,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262013-197,council/2013-03-26-minutes-197.txt
+2013-03-26,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03262013-199,
+2013-03-26,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03262013-197,
+2013-03-25,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03252013-198,
+2013-03-20,pc,staff,March 2013 Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03202013-86,
+2013-03-20,pc,agenda,March 2013 Meeting Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03202013-85,pc/2013-03-20-agenda-85.txt
+2013-03-20,pc,agenda,March 2013 Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03202013-82,pc/2013-03-20-agenda-82.txt
+2013-03-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192013-125,bzaz/2013-03-19-agenda-125.txt
+2013-03-12,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03122013-200,council/2013-03-12-minutes-200.txt
+2013-03-12,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03122013-214,
+2013-03-12,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03122013-200,
+2013-03-11,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03112013-216,
+2013-03-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03062013-109,bzasd/2013-03-06-agenda-109.txt
+2013-03-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03052013-104,bzaz/2013-03-05-agenda-104.txt
+2013-02-26,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262013-201,council/2013-02-26-minutes-201.txt
+2013-02-26,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02262013-212,
+2013-02-26,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02262013-201,
+2013-02-25,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02252013-208,
+2013-02-20,pc,staff,February 2013 Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202013-81,
+2013-02-20,pc,agenda,February 2013 Meeting Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202013-80,pc/2013-02-20-agenda-80.txt
+2013-02-20,pc,agenda,February 2013 Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202013-79,pc/2013-02-20-agenda-79.txt
+2013-02-19,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02192013-103,bzaz/2013-02-19-agenda-103.txt
+2013-02-12,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122013-211,council/2013-02-12-minutes-211.txt
+2013-02-12,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02122013-215,
+2013-02-12,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02122013-211,
+2013-02-11,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02112013-210,
+2013-02-06,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062013-108,bzasd/2013-02-06-agenda-108.txt
+2013-02-05,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02052013-102,bzaz/2013-02-05-agenda-102.txt
+2013-01-22,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222013-202,council/2013-01-22-minutes-202.txt
+2013-01-22,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01222013-205,
+2013-01-22,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01222013-204,
+2013-01-22,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01222013-202,
+2013-01-16,pc,staff,January 2013 Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162013-78,
+2013-01-16,pc,agenda,January 2013 Meeting Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162013-77,pc/2013-01-16-agenda-77.txt
+2013-01-16,pc,agenda,January 2013 Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162013-76,pc/2013-01-16-agenda-76.txt
+2013-01-15,bzaz,agenda,BZAZ Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01152013-101,bzaz/2013-01-15-agenda-101.txt
+2013-01-08,council,minutes,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01082013-203,council/2013-01-08-minutes-203.txt
+2013-01-08,council,agenda,Ways and Means Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01082013-207,
+2013-01-08,council,agenda,City Council Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01082013-203,
+2013-01-07,council,agenda,Real Estate Committee Agenda & Documentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01072013-206,
+2013-01-02,bzasd,agenda,BZASD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01022013-107,bzasd/2013-01-02-agenda-107.txt

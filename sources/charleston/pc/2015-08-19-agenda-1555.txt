@@ -1,0 +1,2236 @@
+SITE DEVELOPMENT REGULATIONS
+
+
+FOUNDRY ALLEY
+     THE CITY OF CHARLESTON
+             SOUTH CAROLINA
+
+
+  A PLANNED UNIT DEVELOPMENT
+
+    City Project ID # 150506-Hanover St-1
+
+
+
+
+           OWNER & DEVELOPER
+       EAST VILLAGE GARDENS LLC
+
+
+               CONSULTANT
+          BYERS DESIGN GROUP
+
+
+              AUGUST 14, 2015
+“We’re getting together as neighbors, talking, trying to do things for the
+ neighborhood.”
+                                                    Philip Simmons
+                              TABLE OF CONTENTS
+
+I.     INTRODUCTION
+          A. Relationship to the City of Charleston Zoning Ordinance    1
+          B. Executive Summary                                          2
+          C. Comprehensive Plan Alignment                               3
+
+II.    SITE & CONTEXT
+          A. Cultural Resources Assessment                               4
+          B. Aerial Exhibit                                            10
+          C. Existing Survey                                            11
+          D. Alley Access                                              12
+
+III.   LAND USE STRATEGY
+          A. Development Plan                                          13
+          B. The Woonerf                                               14
+          C. Case Studies                                              15
+
+IV.    SITE DESIGN
+          A. Land Use Plan                                             20
+          B. Concept Plan                                              21
+          C. Open Space Plan                                           22
+          D. Drainage Analysis                                         23
+          E. Traffic Study                                             24
+
+V.     GENERAL GUIDELINES
+          A. Parking                                                   26
+          B. Residential Units                                         26
+          C. Commercial Units                                          26
+          D. Building Heights & Massing                                26
+          E. Flood Zone                                                26
+          F. Property Owners Association                               26
+          G. Utilities                                                 27
+          H. Signage                                                   27
+          I. Landscape                                                 27
+          J. Lighting                                                  27
+          K. Streets, Sidewalks & the Woonerf System                   27
+          L. Trees                                                     28
+          M. Affordable Housing                                        28
+          N. Public Benefit                                            28
+
+VI.    APPENDIX
+ RELATIONSHIP TO THE CITY OF CHARLESTON ZONING ORDINANCE
+
+        The Development Guidelines and Land Use Plan for the Foundry Alley Planned Unit Development
+(PUD), attached hereto and made part hereof, are part of the PUD conditional use Master Plan application
+submitted in accordance with the Zoning Ordinance of the City of Charleston, Article 2, Part 7 Sections 54-
+250, et seq. The Zoning Ordinance of the City of Charleston is incorporated herein by reference, except as
+amended herein.
+
+         No person shall erect or alter any building, structures or sign on any tract of land or use any tract of
+land within the Foundry Alley PUD except in conformance with these guidelines and regulations. Unless
+modified herein, definitions of terms used in the Foundry Alley PUD Development Guidelines shall follow
+definitions listed in the Zoning Ordinance of the City of Charleston, as amended from time to time.
+Administration and enforcement of the adopted Foundry Alley PUD Master Plan shall follow Article 9 of the
+Zoning Ordinance of the City of Charleston.
+
+       The Foundry Alley PUD Master Plan was approved by the Charleston City Council on _________,
+Ordinance Number ____________________.
+
+
+
+
+                                                        1
+                                     EXECUTIVE SUMMARY
+
+         Foundry Alley is a Planned Unit Development located off of Hanover & Nassau Streets between Line
+& Columbus Streets on the City of Charleston’s Peninsula. It is located within the Eastside Community. The
+project is an aggregated redevelopment parcel totaling 0.915 acres. The street addressing for the parcel is 57
+Hanover, 78/80, 82, 84, 90 & 92 Nassau Streets. The Charleston County TMS #s are 459-05-04-156,
+172, 174-177.
+
+          The current zoning of the parcel is DR-2F (Diverse Residential) at a density of 26.4 units per acre. It
+is located within a Zoning Overlay of maximum 50’ height and 3½ stories. Historically, the site was the Miller
+and Kelley Foundry and Machine Shop in the late 1800s. The foundry burned and the site was redeveloped
+with residential structures, now deemed historic. Due to the nature of the City’s delineated streets and parcel
+lines, the subject parcels are on lots deeper than typical for the area.
+
+         Currently, the site is comprised of residential structures occupied as rental properties, mostly in need
+of renovation and repair, including the vast rear yards which are a scattered arrangement of parking and
+debris. There are no wetlands on site. There is one grand tree of significance, a 31” oak which will be
+preserved, protected and incorporated into a community park with a neighborhood mail kiosk and gathering
+space. A cultural resources assessment of the site was performed and is included with this document.
+Additionally, there are no required Zoning buffers.
+
+         The development concept of the neighborhood is the incorporation of residential office (RO) &
+residential units offering a restored residential urban presence along Hanover & Nassau Streets. The only
+allowed building uses will be Residential Office and Single-Family Residential units that will have the ability to
+be sold as fee-simple and/or offered as long-term rental properties.
+
+         Per the City of Charleston Zoning Code:
+
+        “The RO District is intended to allow limited office uses within converted residential structures along major
+roadways. This district shall provide for the daily convenience and personal service needs of the surrounding
+community and shall be designed to mix compatibly and aid in the preservation and stabilization of the local
+neighborhood. The RO zoning district is not intended to permit the loss of viable housing stock.”
+
+          An internal Woonerf, a living street, will serve as the linking element of community Open Space as
+well as a new Right-of-Way for the City of Charleston. The genesis of the entire development gravitates
+around human-centered design principles leading towards a safe & sociable environment.
+
+          The Developer of the Foundry Alley will work in accord with Star Gospel Mission to improve the
+historic structures along Nassau Street in an effort to revitalize the streetscape, restore historic character and
+stabilize this area for the benefit of the Eastside Community.
+                       COMPREHENSIVE PLAN ALIGNMENT
+
+         The Foundry Alley Planned Unit Development is aligned with the City of Charleston’s vision for
+future land use utilizing redevelopment and infill opportunities. As stated in the City of Charleston’s PUD
+Zoning Ordinance, the intent is as follows…
+
+        “A planned unit development (PUD) is intended to provide flexibility in the design of developments; to
+        encourage comprehensive planning of developments; to permit innovation in neighborhood design that
+        includes incorporation of open space, preservation of natural features and other amenities; to provide
+        opportunity for a mixture of uses within a development and to insure compatibility of developments with
+        surrounding areas”
+
+
+
+        Per the Century V Plan Update...
+
+        “Redevelopment and Infill Opportunities…These underused or abandoned sites are one of Charleston’s
+        greatest physical assets because their development or redevelopment can help repair or complete existing
+        neighborhoods. These sites can reduce the need to travel further to shop or work, preserve lands further
+        out, and save taxpayers infrastructure costs.”
+
+
+
+        Through contextually sensitive design, innovative shared open space planning and an urban
+architectural vernacular, the goal of the Foundry Alley Planned Unit Development is to most appropriately
+comply with the City of Charleston’s Comprehensive Plan Goals as follows…
+
+        “Ensure a high quality of life throughout the City by maintaining existing and building new quality
+        neighborhoods, encouraging infill and redevelopment and providing new gathering places throughout
+        the City.”
+
+
+
+        “Ensure all citizens of Charleston have a choice of transportation options moving within
+        neighborhoods, between neighborhoods and across the City and region.”
+
+
+
+        “Accommodate future population growth through land-use policies that encourage vibrant, safe, and
+        diverse neighborhoods in areas that allow efficient use of space and transportation.”
+
+
+
+        “Ensure the Charleston population has access to housing opportunities that provide diversity in
+        building types, availability for all income levels, proximity to transit and accessibility to job centers.”
+
+
+
+                                                         3
+                          Cultural Resources Literature Review for
+               57 and 59 Hanover Street and 78, 82, 84, 90, and 92 Nassau Street
+                                Charleston, South Carolina
+
+                                          Ralph Bailey, RPA
+                                    Brockington and Associates, Inc.
+                                           February 6, 2015
+
+Brockington and Associated conducted a cultural resources assessment of the proposed redevelopment
+project at 57 and 59 Hanover Street and 78, 82, 84, 90, and 92 Nassau Street in Charleston for the Byers
+Group. The purpose of the assessment was to determine if the proposed project will impact significant
+archaeological sites, cemeteries, or historic buildings or neighborhoods.
+
+The state’s online database of historic resources known as ArchSite was searched on February 5, 2015
+(see Figure 1 attached). 63 Hanover Street is a house that has been determined eligible for the National
+Register of Historic Places (NRHP) as a contributing element of the Eastside Historic Area. This house,
+marked by a red triangle on the map, is just north of the project area and should not be impacted by the
+proposed project.
+
+Historically, there have been two events that characterize this property, defensive fortifications that were
+constructed along Line Street up to the end of the War of 1812, and a foundry that occupied a large
+portion of the block that includes the project area.
+
+Charleston did not see any direct action during the War of 1812. Most of the war news came from
+privateer schooners that traveled back and forth from Charleston and the sea. Nevertheless, Charleston
+was tense and they invested greatly to defend the peninsula by constructing an earthen and brick
+fortification and moat near what is now Line Street (see Figure 2). The war ended before the fortifications
+were completed and, as I mentioned previously, Charleston did not see any action during that war, so the
+fortifications were never part of any engagement.
+
+During the late 1800s, the Miller and Kelley Foundry and Machine Shop occupied a large part of the
+project area. The foundry can be seen on Bird’s Eye View of Charleston map from 1872 (Figure 3) as
+well as the 1884 and 1888 Sanborn Fire Insurance Company maps (Figures 4 and 5). The foundry
+supposedly burned, and the area has since been redeveloped with residences.
+
+To summarize, there are no recorded archaeological sites or historic structures on the project tract. The
+property is within the Eastside Historic Area and a contributing element of that historic area, 63 Hanover
+Street, is near the tract. The proposed project will not impact the historic area or 63 Hanover Street if the
+project is designed within the style and scale of the area. The potential for significant, undocumented
+archaeological sites to be present on the tract is low. Nineteenth and twentieth century development is
+likely to have obliterated any trace of the War of 1812 fortifications that may have been on the tract and
+the remnants of the foundry are not likely to provide researchers with significant, new information about
+the Miller and Kelley Foundry or industry in general in late nineteenth century Charleston. Additional
+work with respect to historic resources is not recommended for this project.
+                                                              NA
+                                                           SS
+                                                                   LI
+
+
+
+
+                                                  AU
+                                                TR   S
+                                           EE
+                                                                   NE S
+
+
+
+
+                                          T
+                                                                        TR
+                                                                       EET
+
+
+
+
+                                   COL
+                                      U
+                                     MB
+
+
+
+
+                                                                    HA
+                                                                NO
+                                                                  VE
+                                     US S
+
+
+
+
+                                                            RS
+                                                         TR
+                                          TR
+
+
+
+
+                                                      EE
+                                                     T
+                                          EET
+
+
+
+
+AERIAL
+
+
+
+
+     FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                 50'
+
+
+  SCALE : 1:50
+                 25'
+                 0'
+                 50'
+
+
+
+
+SURVEY
+
+
+
+
+                 FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                                   DEVELOPMENT PLAN
+
+Property Address:       57 Hanover, 78/80, 82, 84, 90 & 92 Nassau Streets, Charleston, South Carolina
+                        TMS# 459-05-04-156, 172, 174-177
+
+Site Area:              0.915 AC +/-
+
+Existing Zoning:        DR-2F – Diverse Residential; 26.4 DU/AC
+
+Existing Conditions:    Existing historic residential homes and a derelict refuse yard.
+
+Proposed Use:           An urban planned unit development combining residential office spaces, attached &
+                        detached fee-simple single family residential units and an interconnected Woonerf
+                        living street system.
+
+Proposed Density:       26.4 DU/AC
+
+Site Development:       Maximum Residential Office Space: 1,000 GSF
+
+                        Maximum Residential Units: 24
+
+                        Property Setbacks
+                        Front: 0 feet
+                        Front Corner: 0 feet
+                        Side: 3 feet
+                        Rear: 3 feet
+                        Minimum Lot Size: 600 SF
+
+                        Maximum Lot Occupancy: Total Project - 50%
+
+Max. Structure Height: Structure heights are permitted to a maximum fifty feet (50’) measured from the
+                       average building base elevation to the top of roof and three and one half (3 ½)
+                       stories. Newly constructed homes will range from two and one half (2 ½) to three
+                       and one half (3 ½) stories. Heights will be distributed appropriately according to
+                       adjacent land uses and contextually appropriate massing.
+
+Open Space:             A minimum 20% (0.18 AC) of the property is provided as Open Space. Per the
+                        current Concept Plan, 23.37% (0.21 AC +/-) of the property is scheduled to be
+                        preserved as Open Space via a Woonerf system of living streets and yards.
+
+Parking:                One and one half (1 ½) parking spaces per residential unit, one half (½) parking
+                        spaces per affordable/workforce housing unit, and one (1) parking space per 1,000
+                        GSF of residential office space will be located throughout the development surface
+                        lot and garage spaces; compliant with current City Standards (Sec. 54-318).
+                                     THE WOONERF SYSTEM
+
+        Term: Woonerf (Dutch Pronunciation: [ˈʋoːn.ɛrf])
+
+        Question: What is a Woonerf?
+
+         Answer…The concept of the woonerf was developed in the late 1960s in the city of Delft,
+Netherlands. Residents of a neighborhood were upset with cut-through traffic speeding through their
+neighborhood, making it unsafe. The residents took out their brick streets and replaced them with winding
+serpentine paths. This action initiated the woonerf—or “residential yard” in Dutch—a residential street in
+which the living environment predominates rather than vehicular infrastructure. Through the physical
+alteration of the street, the woonerf provides space for cars while fully accommodating the needs of residents.
+The main goal of a woonerf is to change the way streets are used and to improve the quality of life in
+residential streets by designing them for people, not just for traffic.
+
+         In a woonerf, the street is shared among pedestrians, bicyclists, and motor vehicles; however,
+pedestrians have priority over cars. The street is designed without a clear division between pedestrian and auto
+space (i.e., no continuous curb), so motorists are forced to slow down and travel with caution. Limiting
+vehicular speed not only improves residents’ feelings of safety, but also promotes greater use of the public
+space. This action allows more room for new features in the street such as street furniture (e.g., planters,
+street trees, benches) and areas for social interaction, bringing more people out on the streets to walk, bike,
+play, and interact with each other. In other words, a woonerf transforms the street into a livable and attractive
+environment for a variety of activities. The woonerf concept in urban planning has proven to be successful in
+the Netherlands. As a result, it has become increasingly popular in many other countries in Europe as well as
+around the world. The term itself, “woonerf,” varies from one country to another. For example, a woonerf is
+also known as a home zone. The home zone concept was developed from the woonerf concept in Britain in the
+late 1990s. According to Appleyard and Cox, there is a subtle difference between the two: a woonerf in the
+Netherlands emphasizes creating a sense of place, while a home zone in Britain focuses more on easing traffic
+and reducing accidents. However, both concepts incorporate formal and informal space for children’s play and
+social activities. Another concept is the shared street, which is commonly used in the United States; however,
+this concept can be applied to residential streets as well as commercial ones. Since all these terms, as well as
+others, originated from the woonerf concept, they share similar principles and design characteristics, and thus
+they are often used interchangeably.
+
+        The Developer of Foundry Alley will be implementing a Woonerf System within the central Open
+Space of the neighborhood. This will allow the safe passage and interaction among pedestrians, cyclists and
+automobiles. This will provide residents a public space in front of their homes as a place to play, socialize and
+engage in the community.
+
+
+
+        Source: Collarte, Natalia “The Woonerf Concept ‘Rethinking a Residential Street in Somerville’ “
+        December 7, 2012
+
+                                                            13
+        1’        15’      4’
+                 ~20’
+
+
+
+ELLIOTT STREET ELEVATION
+
+
+
+
+                                                                    CHARLESTON, SC 08.14.15
+                                                                 FOUNDRY ALLEY
+                                ELLIOTT STREET IMAGERY
+
+
+ELLIOTT STREET PLAN VIEW
+                                                         CASE STUDY
+       5’        15’       4’
+                 ~24’
+
+
+
+
+                                                                    CHARLESTON, SC 08.14.15
+ELLIOTT STREET ELEVATION
+
+
+
+
+                                                                 FOUNDRY ALLEY
+                                ELLIOTT STREET IMAGERY
+
+
+
+
+ELLIOTT STREET PLAN VIEW                                 CASE STUDY
+CASE STUDY
+         CADY’S ALLEY WASHINGTON, D.C.
+CASE STUDY
+         MUNICIPAL COURTYARD LODZ, POLAND
+CASE STUDY
+         OFF PIOTRKOWSKA LODZ, POLAND
+                               LEGEND
+0.855 AC +/-         SINGLE FAMILY RESIDENTIAL
+
+0.06 AC +/-          R.O. - RESIDENTIAL OFFICE
+
+                                                                                          DEVELOPMENT SUMMARY
+                                                                                   TMS#         459-05-04-156, 172, 174-177
+
+                                                                                   PUD          PROPOSED ZONING
+
+                                                                                   0.915 AC +/- TOTAL SITE AREA
+
+                                                                                   23           RESIDENTIAL UNITS
+                                                                                   9            EXISTING
+                                                                                   14           PROPOSED
+
+
+                                                                                   600 SF       MINIMUM LOT SIZE
+
+                                                                                                BUILDING SETBACKS
+                                                                                   NR           FRONT SETBACK
+                                                                                   NR           FRONT CORNER SETBACK
+                                                                                   3'           REAR SETBACK
+                                                                                   3'           SIDE SETBACK
+
+                                                                                   1,000 SF     RESIDENTIAL OFFICE
+
+                                                                                   26.4         ALLOWABLE DENSITY
+
+                                                                                   25.13 / AC   PROPOSED DENSITY
+
+
+                                                                                   50'          MAX. BLDG. HEIGHT
+
+                                                                                   33.5         REQUIRED PARKING
+
+
+                                                                                   40           PROPOSED RESIDENT PARKING
+
+
+
+
+                                                                                                                              FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                                                                                   9            PROPOSED GUEST PARKING
+
+
+
+
+                                                       SINGLE FAMILY RESIDENTIAL
+
+
+
+
+                                                              R.O.
+
+
+
+
+                                                                                              LAND USE PLAN
+               40'         20'     0'            40'
+
+
+
+NORTH           SCALE : 1:40
+             STREET CHARACTER
+
+
+
+
+1’   15’     4’                                       DEVELOPMENT SUMMARY
+                                               TMS#             459-05-04-156, 172, 174-177
+
+
+
+
+                                                                                                                                                                                       DRAWN BY: TODD R.
+
+                                                                                                                                                                                                           DATE: MAY 4, 2015
+                                               PUD              PROPOSED ZONING
+
+
+
+
+                                                                                                                                                                       SHEET NUMBER:
+                                                                                                                                                        SHEET NAME:
+                                               0.915 AC +/- TOTAL SITE AREA
+
+                                               23               RESIDENTIAL UNITS
+                                               9                EXISTING
+                                               14               PROPOSED
+
+
+                                               600 SF           MINIMUM LOT SIZE
+
+
+
+
+                                                                                                                                                                                                                                            FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                                                                YARD SETBACKS
+                                               NR               FRONT SETBACK
+                              15'              3'               REAR SETBACK
+
+      ELLIOT STREET CASE STUDY                 3'               SIDE SETBACK
+
+                                               3,000 SF         RESIDENTIAL OFFICE
+
+
+
+
+                                                                                                                                                                      CHARLESTON, SC
+                                                                                                                                                                       SIMMONS ALLEY
+                                               26.4             ALLOWABLE DENSITY
+
+                                               25.13 / AC       PROPOSED DENSITY
+
+                         SAVE EXISTING
+                                               50'              MAX. BLDG. HEIGHT
+                         GRAND TREE
+                                               35.5             REQUIRED PARKING
+
+
+                                               38               PROPOSED PARKING
+
+
+                             MAIL
+                                     20'
+
+
+
+
+                            PLAZA
+                  LAWN
+
+
+
+
+                                                                                                                                                         BYERS DESIGN GROUP, LLC
+
+                                                                                                                                                          CHARLESTON, SC 29403
+                                                                                                                                                            125 21 SPRING STREET
+
+
+
+
+                                                                                                                                                                                                            www.byersdesign.com
+                                                                                                                                                                                       843.577.5703
+DECORATIVE
+  PAVERS
+                                                      40'         20'        0'               40'
+
+
+
+                                           NORTH       SCALE : 1:40
+
+
+
+
+                                                                                                                                                                                                                                  CONCEPT PLAN
+                                           NTS
+           PARK ENLARGEMENT PLAN                                                                        DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                            AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                            NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                PERMITTED. VIOLATIONS SUBJECT TO FULL
+                                                                                                       PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+                                                                                                           OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+                                                                                                    WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.
+                                                                           B/D/G
+                           LEGEND
+                                              LEGEND               B/D/G
+                     TOTAL OPEN SPACE : 0.388 ACRES +/- OR 42.4%
+        TOTAL OPEN SPACE : 0.388 ACRES +/- OR 42.4%
+                      0.19 AC     GENERAL OPEN SPACE (TBD)
+         0.19 AC    GENERAL OPEN SPACE (TBD)
+                            0.198 AC    ACTIVE OPEN SPACE                                              DEVELOPMENT SUMMARY
+        0.198 AC           ACTIVE OPEN SPACE                                              DEVELOPMENT SUMMARY
+                                                                                                            TMS#            459-05-04-156, 172, 174-177                                                                                                                                                            7 2 1
+                                                                                   TMS#         459-05-04-156, 172, 174-177                                                                                          7 2 1             K   I N   G
+                                                                                                                                                                                                                                       S T R E E T                                                                 CHARLEST
+                                                                                                                                                                                                                     CHARLESTON, SC 29403
+                                                                                                          PUD              PROPOSED ZONING                                                                                                                                                                                  843
+                                                                                   PUD          PROPOSED ZONING                                                                                                               843.577.5703                                                                            www.bye
+                                                                                                                                                                                                                       www.byersdesign.com
+                                                                                                            0.915 AC +/- TOTAL SITE AREA
+                                                                                   0.915 AC +/- TOTAL SITE AREA
+
+                                                                                                            23             RESIDENTIAL UNITS
+                                                                                   23           RESIDENTIAL UNITS
+                                                                                                           9               EXISTING
+                                                                                   9            EXISTING
+                                                                                                            14             PROPOSED
+                                                                                   14           PROPOSED
+
+
+                                                                                   600 SF                 600
+                                                                                                MINIMUM LOT    SF
+                                                                                                            SIZE           MINIMUM LOT SIZE
+
+
+                                                                                                BUILDING SETBACKS     BUILDING SETBACKS
+
+
+
+
+                                                                                                                                                                                                                           N A M E
+                                                                                   NR                      NR
+                                                                                                FRONT SETBACK         FRONT SETBACK
+                                                                                   NR                      NR SETBACK FRONT CORNER SETBACK
+                                                                                                FRONT CORNER
+                                                                                   3'                      3'
+                                                                                                REAR SETBACK          REAR SETBACK
+                                                                                   3'                      3'
+                                                                                                SIDE SETBACK               SIDE SETBACK
+
+
+
+
+                                                                                                                                                                                                                                             C H A R L E S T O N
+                                                                                                                                                                                                                                             S O U T H C A R O L I N A
+                                                                                   1,000 SF     RESIDENTIAL1,000 SF
+                                                                                                            OFFICE         RESIDENTIAL OFFICE
+
+                                                                                   26.4                   26.4
+                                                                                                ALLOWABLE DENSITY          ALLOWABLE DENSITY
+
+                                                                                   25.13 / AC   PROPOSED DENSITY
+                                                                                                          25.13 / AC       PROPOSED DENSITY
+
+                                                                                   50'          MAX. BLDG. HEIGHT
+                                                                                                           50'             MAX. BLDG. HEIGHT
+
+
+
+
+                                                                                                                                                                                                                                            123 STREET NAME
+                                                                                   33.5         REQUIRED PARKING
+
+
+
+
+                                                                                                                                                                                                                           P R O J E C T
+                                                                                                          33.5             REQUIRED PARKING
+
+                                                                                   40           PROPOSED RESIDENT PARKING
+                                                                                                          40         PROPOSED RESIDENT PARKING
+                                                                                   9            PROPOSED GUEST PARKING
+
+
+
+
+                                                                                                                                                                                                                                                                             FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                                                                                                          9          PROPOSED GUEST PARKING
+
+
+
+
+                                                                                                                                                                                                                   S H E E T                T I T L E
+
+
+
+
+                                                                                                                                                                                  NO T FO R C O N ST R U C TIO N
+                                                                                                                                                                                                                                                                                                                  S H E E
+
+
+
+
+                                                                                                                                                                                                                                                                                 NO T FO R C O N ST R U C TIO N
+                                                                                                                                                                                                                   S      H      E      E        T                       #
+
+                                                                                                                                                                                                                                                                                                                  S     H    E
+
+
+
+
+           40'         20'          0'                 40'                                                                            DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY                                   JOB #:                   00000.00
+
+
+
+
+                                                                                                           OPEN SPACE PLAN
+                                                                                                                                           AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                                                          NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                               PERMITTED. VIOLATIONS SUBJECT TO FULL                               DATE:                    00.00.2015
+                              40'         20'     0'         40'                                                                    PROSECUTION UNDER LAW. USAGE FOR ANY REASON                                   DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY                                                     JOB #:
+NORTH
+                                                                                                                                          OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE                                   AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+            SCALE : 1:40                                                                                                           WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC                     .           RE:                      PERMIT SET
+                                                                                                                                                                                                                      NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                                                                                                           PERMITTED. VIOLATIONS SUBJECT TO FULL                                                  DATE:
+                                                                                                                                                                                                                PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+
+             NORTH
+                                                                                                                                                                                                                      OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+                               SCALE : 1:40                                                                                                                                                                    WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC                                        .           RE:
+                                    DRAINAGE ANALYSIS
+
+         The parcel totals 0.915 acres. As necessary, the project Civil Engineer (along with the Developer)
+will provide stormwater management meeting the SC Stormwater Management and Sediment Reduction Act
+and the SC Coastal Zone Management Program requirements. The City of Charleston Stormwater Program
+requirements will be met as well.
+
+        The property currently drains into both the Hanover and Nassau Streets R.O.W. storm drainage
+systems via overland sheetflow to the existing roadway drainage network; managed and maintained by the
+SCDOT. It is the intent of the Developer to provide impervious surfaces that are equal to or less than current
+drainage conditions; utilizing a similar drainage scenario.
+
+
+
+
+                                                     22
+To:         Todd Richardson, RLA, Byers Design Group, LLC
+
+From:       Jennifer T. Bihl, PE, PTOE
+
+Date:       August 9, 2015
+
+Re:         Foundry Alley Project Transportation Review – Updated Land Use Plan
+
+The following memo provides a review of the transportation related aspects of the updated plan for the
+Foundry Alley project. The proposed development includes the new construction of 14 residential
+townhomes and two single family homes along with a 1,000 square foot office. The project also includes
+the renovation of nine existing residential units.
+
+The project site is bounded by Hanover Street to the east and Nassau Street to the west. Nassau Street is a
+one-way, one-lane southbound roadway with on-street parking. Hanover Street is a one-way, one-lane
+northbound roadway with on-street parking on the west side of the street for the entire block. Parking is
+prohibited on the east side of Hanover Street from the proposed entrance to Line Street. A project
+roadway will travel through the property from Nassau Street to Hanover Street. When the project is
+constructed, the project driveways on Hanover Street and Nassau Street will need to meet SCDOT
+driveway standards.
+
+Projected Traffic Generation
+Trip generation was developed for the proposed project using trip generation information published in
+Institute of Transportation Engineers (ITE) Trip Generation Manual, Ninth Edition. Table 1 shows the
+projected future new trip generation for the project.
+
+
+                                       Table 1: Trip Generation
+
+                                     ITE Land                     AM Peak Hour         PM Peak Hour
+              Land Use                        Weekday
+                                     Use Code                In       Out   Total    In     Out    Total
+           1,000 square feet
+                                         710        11        2        0      2       0       1      1
+            of Office Space
+
+   12 Residential Condo/Townhomes        230        81        2        9     11       8       4      12
+
+                    New Trips                       92        4        9     13       8       5      13
+
+
+The new trip generation for the project was determined by generating the total trips for the proposed
+development. The proposed development is expected to generate a total of 92 daily trips, 13 of which
+occur during the AM peak hour (4 entering and 9 exiting) and 13 of which occur during the PM peak hour
+(8 entering and 5 exiting).
+
+Parking
+Parking is planned to be accommodated on-site.
+
+304 Meeting St., Suite D, Charleston, SC 29401 Mail: PO Box 31318 (29417)                 P: 843‐637‐9187
+                                                    1
+City of Charleston off-street parking requirements include two parking spaces per single family detached
+residential unit and one parking space per 500 net square feet of office space (for buildings located on the
+peninsula below Mount Pleasant Street). It is understood that city planning staff suggested the use of a
+rate of 1.5 parking spaces per residential unit for this project.
+
+Using this guidance, the parking requirement for the current development plan of 14 new residential units
+and 9 existing residential units and 1,000 gross square feet of office space (750 net square feet assumed)
+results in 36 spaces (34.5 parking spaces for the residential units, 1.5 parking spaces for the office use).
+The proposed parking plan accommodates 49 spaces so all project parking will be satisfied within the
+development.
+
+Fire Access
+The lane width of the driveways at Nassau Street and Hanover Street appears to be narrower than 20 feet.
+It should be noted the fire department typically requires 20 feet of clear distance for driveways. We
+assume this is being addressed by other team members.
+
+Conclusion
+Based on the projected new trip generation, the impacts to the neighborhood are expected to be minimal.
+There is also expected to be limited impact to the on-street parking in the vicinity of the site as parking
+will be satisfied within the development.
+
+
+
+
+304 Meeting St., Suite D, Charleston, SC 29401 Mail: PO Box 31318 (29417)                  P: 843‐637‐9187
+                                                    2
+                                GENERAL GUIDELINES
+
+A. Parking
+   Due to Foundry Alley’s unique project composition, parking is being proposed as:
+   One and one half (1 ½) parking spaces per residential unit, one half (½) parking spaces per
+   affordable/workforce housing unit, and one (1) parking space per 1,000 GSF of residential office
+   space will be located throughout the development surface lot and garage spaces; compliant with
+   current City Standards (Sec. 54-318).
+            Standard parking space: 9’ x 18’6” or 9’ x 17’ with provided vehicle overhang
+            Aisle widths will be a minimum 13’6” for 45° parking with one-way flow
+            Garage space: 8’6” x 18’6”; 7’6” wide for compact spaces (40% max. total parking)
+
+B. Residential Units
+   Single-family attached & detached fee-simple residential dwelling units will exist throughout the
+   development; comprising the majority of building space use. Residential units will have frontage
+   along Hanover & Nassau Streets and well as along the interior Foundry Alley Woonerf. Upper
+   residential units within the Live/Work building will be accessed via stairwell. Addressing for all units
+   will be clearly visible along Hanover & Nassau Streets and the Foundry Alley Woonerf. Residential
+   units will have the ability to be sold as fee-simple and/or offered as long-term rental properties.
+
+C. Residential Office Unit
+   One residential office unit will exist within the project, occupying the first floor of 84 Nassau Street.
+   Uses allowed in the RO – Residential Office land designation will be allowed in this unit.
+
+D. Building Heights & Massing
+   Structure heights are permitted to a maximum fifty feet (50’) measured from the average adjacent
+   R.O.W./Front Property Line back-of-curb elevation to the top of roof and three and one half (3 ½)
+   stories. Newly constructed homes will range from two and one half (2 ½) to three and one half (3 ½)
+   stories. Heights will be distributed appropriately according to adjacent land uses and contextually
+   appropriate massing. The Foundry Alley project will be subject to the City’s B.A.R. process.
+
+E. Flood Zone
+   The site is located within a Flood Zone (AE-13); FIRM Map # 45019C0512J, panel 512 of 855.
+
+F. Property Owners Association
+   The Developer will establish a Property Owners Association (POA) for the development. The POA
+   will be managed by the Developer (or their appointed representative) until all units are sold and duties
+   will be transferred to the POA.
+
+    The POA will be responsible for funding and maintaining interior street repairs & replacement, the
+    Woonerf, entry signage and landscaping & lighting, and any other Developer/POA installed amenities
+    on private property and/or Open Spaces outside of the Foundry Alley Right-of-Way. These areas
+
+
+                                                   25
+     and associated drainage systems will be privately maintained by the Developer until the ongoing
+     maintenance is assumed by the Property Owners Association.
+
+G. Utilities
+   Charleston Water Service will provide water and sewer via existing adjacent infrastructure. Power
+   and natural gas will be provided by South Carolina Electric & Gas. Garbage collection will be provided
+   by City of Charleston Garbage & Recycling services.
+
+H. Signage
+   Entry signage identifying the project will be placed in a future location, to be determined. Signage
+   will comply with Section 54-410 of the City Zoning Code.
+
+I.   Landscape
+     Decorative and supplemental landscaping may be provided throughout the development and adjacent
+     to the Hanover & Nassau Streets and the Foundry Alley Rights-of-Way. Supporting irrigation may
+     be provided as well.
+
+J. Lighting
+   The Developer will prepare a lighting plan for street lights (in conjunction with SCE&G) and may also
+   provide decorative building, landscape, site & tree lighting throughout the development and adjacent
+   to the Hanover & Nassau Streets and the Foundry Alley Rights-of-Way. Buildings and entry signage
+   may be illuminated for the purposes of safety and wayfinding.
+
+K. Streets, Sidewalks & the Woonerf System
+   The Developer will construct the one-way Foundry Alley Private Right-of-Way from Nassau Street
+   at a variable fifteen to twenty feet (15-20’) wide. The minimum pavement width will be 15’: 14’ of
+   street pavers bound by 6” curbing on each side. The intention is for the Foundry Alley R.O.W. to
+   operate and function as would a Public R.O.W. via the presence and use of pedestrians, bicyclists,
+   motorists, and all of the City of Charleston’s emergency service and public service providers (such as
+   Police, Fire, EMS, Garbage, Street Sweeping, and Parking Services).
+
+     This street will be built to Private standards, meeting the weight bearing capacity and clearance
+     requirements of City Engineering & Fire Standards. The entirety of the R.O.W. will be paved. The
+     intended material is a road worthy paver system utilizing pervious joints for good sustainable practice.
+     Road sections and materials will be certified by Civil and Materials Engineers, as necessary. This
+     information will be provided during the TRC and permitting processes. A fire truck staging area (20’
+     wide) will be provided at the center of the internal vehicular/pedestrian circulation court (a.k.a. the
+     “Woonerf”).
+
+     No on-street parking will be allowed along Foundry Alley R.O.W., per posted signage and City
+     monitoring. “No parking”, “Stop” and other street signage will be provided in the R.O.W. (which may
+     be expanded to include).
+
+
+
+                                                   26
+    The Developer will be implementing a permeable Woonerf System within the central Open Space of
+    the neighborhood. This will allow the safe passage and interaction among pedestrians, cyclists and
+    automobiles. This will provide residents a public space in front of their homes as a place to play,
+    socialize and engage in the community. The Woonerf System within the Foundry Alley Right-of-
+    Way will be constructed by the Developer (East Village Gardens LLC and/or assigns) and maintained
+    privately until the ongoing maintenance is assumed by the Property Owners Association.
+
+    The Woonerf System outside the Foundry Alley Right-of-Way will be constructed by the Developer
+    and maintained privately until the ongoing maintenance is assumed by the Property Owners
+    Association.
+
+    Coordination for the Foundry Alley intersection with Hanover & Nassau Streets will be coordinated
+    with the (SCDOT). Sight distance visibility at all exits and/or intersections will be maintained in
+    accordance with SCDOT’s Access and Roadside Management Standards Manual.
+
+    All public Rights-of-Way and all public Amenities will be ADA & Fair Housing compliant.
+
+L. Trees
+   Tree protection, removal, replacement & mitigation for the development will be governed by the
+   City’s Tree Protection Requirements. Currently, two grand trees exist: a 24” Hackberry and a 31”
+   Oak. The 24” Hackberry has had major leader loss and significant structural damage in the crown and
+   trunk. Being in fair to poor health, it is scheduled to be removed. The 31” Oak is in very good health.
+   It is scheduled to be protected and incorporated into the Neighborhood Park.
+
+M. Affordable Housing
+   The project will have one rental units dedicated to affordable housing, and one for sale unit dedicated
+   to Workforce Housing. Qualifying financial parameters will be according to the guidelines of the City
+   of Charleston for income levels ranging from 80-120% AMI. The units will be interspersed amongst
+   the development: Rental Unit at 84 Nassau Street; For Sale at unit #9 located on Foundry Alley.
+   They will be renovated, constructed and occupied the same time as market rate units.
+
+N. Public Benefit
+   7 historic buildings will be brought from various stages of blight, disrepair and dilapidation to fully
+   renovated, beautiful homes and offices. This will greatly contribute to the transformation of the
+   Nassau and Hanover streetscapes. The efforts of the Developer of Foundry Alley and Star Gospel
+   Mission will radically transform Nassau Street…yielding a beautiful, safe & sociable environment.
+
+    The Citizenry and the City of Charleston will receive a charming alley street: Foundry Alley (via
+    R.O.W. dedication). Foundry Alley will provide an interconnecting Woonerf living street system that
+    will serve as a link between the one-way streets of Hanover & Nassau.
+
+    Foundry Alley will set the example as a signature infill redevelopment; transforming neglected and
+    underutilized resources into a beautiful neighborhood, creating new living opportunities for
+    Charleston’s working class citizens.
+                                                   27
+“I was here a long time…I can see the increase and decrease. I know the
+  value of the Eastside. I know what can be done on the Eastside.”
+
+                                                   Philip Simmons
+                                                             http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504156
+         PARCEL ID:                   4590504156
+         STREET NUMBER:               57
+         STREET NAME:                 HANOVER ST
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29403
+         SITE NAME:
+         GENERAL USE:                 DUP
+         MOBILE HOMES:                0
+         SUBDIVISION:
+         LEGAL DESCRIPTION:           57 W HANOVER
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   NONE
+         OWNER ON 1ST:                DETZLER LEON TRUST
+         OWNER2 ON 1ST:               DETZLER LEON TRUSTEE
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                               5/4/2015 5:31 PM
+                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:            7/8/2010
+         DEED BOOK:
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   21
+         MAIL STREET NAME:     ETON RD
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29407-3308
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           5
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          268000
+         BUILD COUNT:          1
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1840
+         BEDROOMS:             4
+         FULL BATHS:           2
+         THREE QTR BATHS:      0
+         HALF BATHS:           2
+         TOTAL FINISH AREA:    2296
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      268000
+
+
+
+
+2 of 2                                                                                              5/4/2015 5:31 PM
+                                                                      http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504172
+         PARCEL ID:                   4590504172
+         STREET NUMBER:               78
+         STREET NAME:                 NASSAU ST
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29403
+         SITE NAME:
+         GENERAL USE:                 SFR
+         MOBILE HOMES:                0
+         SUBDIVISION:                 78 NASSAU ST AND 80 NASSAU ST
+         LEGAL DESCRIPTION:           LOT F-1
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   CG-54
+         OWNER ON 1ST:                DETZLER LEON C
+         OWNER2 ON 1ST:               AZPURUA ISABEL C
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                                        5/4/2015 5:33 PM
+                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:            1/20/2006
+         DEED BOOK:            L570-213
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   21
+         MAIL STREET NAME:     ETON RD
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29407
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           330000
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          233000
+         BUILD COUNT:          2
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1885
+         BEDROOMS:             2
+         FULL BATHS:           1
+         THREE QTR BATHS:      0
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    1068
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      233000
+
+
+
+
+2 of 2                                                                                              5/4/2015 5:33 PM
+                                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504174
+         PARCEL ID:                   4590504174
+         STREET NUMBER:               82
+         STREET NAME:                 NASSAU ST
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29403
+         SITE NAME:
+         GENERAL USE:                 DUP
+         MOBILE HOMES:                0
+         SUBDIVISION:                 86 E NASSAU
+         LEGAL DESCRIPTION:           LT H
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   NONE
+         OWNER ON 1ST:                RILEY WILLIE
+         OWNER2 ON 1ST:
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                              5/4/2015 5:35 PM
+                                                  http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:
+         DEED BOOK:            B116-072
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   2627
+         MAIL STREET NAME:     MADDEN DR
+         MAIL UNIT:
+         MAIL CITY:            NORTH CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29405-5530
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           0
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          210500
+         BUILD COUNT:          1
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1870
+         BEDROOMS:             4
+         FULL BATHS:           2
+         THREE QTR BATHS:      0
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    2418
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      210500
+
+
+
+
+2 of 2                                                                                                    5/4/2015 5:35 PM
+                                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504175
+         PARCEL ID:                   4590504175
+         STREET NUMBER:               84
+         STREET NAME:                 NASSAU ST
+         PROP UNIT:
+         PROP CITY:                   CHARLESTON
+         PROP ZIP:                    29403
+         SITE NAME:                   84
+         GENERAL USE:                 DUP
+         MOBILE HOMES:                0
+         SUBDIVISION:                 E NASSAU 88
+         LEGAL DESCRIPTION:           LT 1
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   O-30
+         OWNER ON 1ST:                RILEY WILLIE J
+         OWNER2 ON 1ST:
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                              5/4/2015 5:35 PM
+                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:
+         DEED BOOK:            F095-153
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   2627
+         MAIL STREET NAME:     MADDEN DR
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29405-5530
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           0
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          213500
+         BUILD COUNT:          1
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1890
+         BEDROOMS:             4
+         FULL BATHS:           2
+         THREE QTR BATHS:      0
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    2336
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      213500
+
+
+
+
+2 of 2                                                                                              5/4/2015 5:35 PM
+                                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504176
+         PARCEL ID:                   4590504176
+         STREET NUMBER:               90
+         STREET NAME:                 NASSAU ST
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29403
+         SITE NAME:
+         GENERAL USE:                 SFR
+         MOBILE HOMES:                0
+         SUBDIVISION:                 90 E NASSAU
+         LEGAL DESCRIPTION:           LT J
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   O-30
+         OWNER ON 1ST:                DETZLER LEON
+         OWNER2 ON 1ST:
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                              5/4/2015 5:36 PM
+                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:            11/4/1998
+         DEED BOOK:            E314-292
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   90
+         MAIL STREET NAME:     NASSAU ST
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29403-4821
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           15000
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          185200
+         BUILD COUNT:          1
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1890
+         BEDROOMS:             3
+         FULL BATHS:           1
+         THREE QTR BATHS:      1
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    1793
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      185200
+
+
+
+
+2 of 2                                                                                              5/4/2015 5:36 PM
+                                                            http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 4590504177
+         PARCEL ID:                   4590504177
+         STREET NUMBER:               92
+         STREET NAME:                 NASSAU ST
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29403
+         SITE NAME:
+         GENERAL USE:                 DUP
+         MOBILE HOMES:                0
+         SUBDIVISION:
+         LEGAL DESCRIPTION:           92 E NASSAU
+         LGL HI ACRES:                0
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             0
+         TAX DISTRICT:                71
+         JURISDICTION:                CTA
+         PLAT BOOK:                   NONE
+         OWNER ON 1ST:                WILSON DECATUR W II
+         OWNER2 ON 1ST:
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                              5/4/2015 5:36 PM
+                                                   http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:            5/10/2006
+         DEED BOOK:            U582-449
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   1538
+         MAIL STREET NAME:     MEETING STREET RD
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29405-9334
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           70000
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          128800
+         BUILD COUNT:          2
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           1890
+         BEDROOMS:             4
+         FULL BATHS:           2
+         THREE QTR BATHS:      0
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    2091
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      128800
+
+
+
+
+2 of 2                                                                                                     5/4/2015 5:36 PM
+                                                                                                                                                                                                                                                                                                                     4
+                                                                                                                                                                                                                                                                                                                     !
+                                                                                                                                                                                                                                                          4
+                                                                                                                                                                                                                                                          !
+                                                                                                                                                                                                                                                                                                                     4
+                                                                                                                                                                                                                                                                                                                     !
+
+
+
+
+                                                                                                                                                                                                                                               4
+                                                                                                                                                                                                                                               !
+
+
+
+
+                                                                                                                                                                       
+                                                                                                                                                                       
+                                                                                                                                                                 "
+
+
+
+
+                                                                                                                                                                                                                             h
+                                                                                                                                                                                                                          8 inc
+                                                       
+
+
+
+
+                                                                                                                                                                 
+                                   4                         
+                                                                
+                                   !                               
+
+
+
+
+                                                                                                                                                               
+                                                                                 4
+                                                                                 !
+                                                                                                                                                                                                                           4
+                                                                                                                                                                                                                           !
+
+
+
+
+                                                                            
+                                                                           
+                                                                           
+                 
+                     
+                       
+
+
+
+
+                                                                         
+                         4
+                         !
+
+                                                                     4
+                                                                     !                                                                                                                                                                                                                          4
+                                                                                                                                                                                                                                                                                                !
+
+                                                                                                                                                                                                                                                         4
+                                                                                                                                                                                                                                                         !
+
+
+
+
+                                                                                                                                                                                                                                               !
+                                                                                                                                                                                                                                       
+                20 inc
+                         h
+
+
+
+
+                                                                                                                                                                                                                                     
+                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                 
+                                                        10 inc
+                                                        4        h
+
+
+
+
+                                                                                                                                                                                                                               h
+                                                        !
+
+
+
+
+                                                                                                                                                                                                                            8 inc
+                                                                                                                                                                                                                                   4
+                                                                                                                                                                                                                                   !
+                                                                                                  6 inch
+
+
+     
+           
+              
+                                                                                                                                                   *'
+                                                                                                                                                   03
+                                                                                                                                                       &#5# 906
+                                                                                                                                                      )6#3#/ 5''
+                                                                                                                                                                  3'26'45'&
+                                                                                                                                                                 5*' #%%63#%
+                                                                                                                                                                              #/ &
+                                                                                                                                                                               9
+                                                                                                                                                                                    4*08 / 
+                                                                                                                                                                                 #/ & 03
+                                                                                                                                                                                            *'3'+
+                                                                                                                                                                                          5*' %
+                                                                                                                                                                                                   /+
+                                                                                                                                                                                                 0. 1-
+                                                                                                                                                                                                      4 5#, '/ 
+                                                                                                                                                                                                       '5'/ '44
+                                                                                                                                                                                                                (30. 
+                                                                                                                                                                                                                  0(
+                                                                                                                                                                                                                   
+                                                                                                                                                                                                                      5*+
+                                                                                                                                                                                                                    5*'
+                                                                                                                                                                                                                        3&
+                                                                                                                                                                                                                        +
+                                                                                                                                                                                                                        /(
+                                                                                                                                                                                                                           1#359
+                                                                                                                                                                                                                          03. #5+
+                                                                                                                                                                                                                                  &3#8 +
+                                                                                                                                                                                                                                  0/ 
+                                                                                                                                                                                                                                     
+                                                                                                                                                                                                                                      <
+                                                                                                                                                                                                                                       / )4
+                                                                                                                                                                                                                                       *#3-
+                                                                                                                                                                                                                                            #/ &3'4063% '4
+                                                                                                                                                                                                                                             '450/  #5'3
+                                                                                                                                                                                                                                                            #/ &
+                                                                                                                                                                                                                                                           9
+                                                                                                                                                                                                                                                                5*'
+                                                                                                                                                                                                                                                             45'. 
+                                                                                                                                                                                                                                                                    *#3-
+                                                                                                                                                                                                                                                                   #%26+
+                                                                                                                                                                                                                                                                         '450/  #5'3
+                                                                                                                                                                                                                                                                        3'4
+                                                                                                                                                                                                                                                                            &'7'- 014
+                                                                                                                                                                                                                                                                                      9
+                                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                         45'. 
+                                                                                                                                                                                                                                                                                       . #+
+                                                                                                                                                                                                                                                                                               &0'4
+                                                                                                                                                                                                                                                                                           / 5#+
+                                                                                                                                                                                                                                                                                               / 4
+                                                                                                                                                                                                                                                                                                     / 05
+                                                                                                                                                                                                                                                                                                  #/ &
+                                                                                                                                                                                                                                                                                                         8 #33#/ 5
+                                                                                                                                                                                                                                                                                                        64'4 
+                                                                                                                                                   &#5#4'54+/4611035 0(+
+                                                                                                                                                                           54+/ 5'3/ #-$64+ / '44 (6/ %5+0/ 4#/ &16$-+%4'37+ %'4
+                                                                                                                                                                                                                                       - -
+                                                                                                                                                                                                                                             &#5#4'54#3'1307+&'&
+                                                                                                                                                                                                                                                                      :#4+4;
+                                                                                                                                                                                                                                                                            8+5*
+                                                                                                                                                                                                                                                                                 / 08 #33#/ 59
+                                                                                                                                                     -
+                                                                                                                                                     -
+                                                                                                                                                      3'%03& &3#8 +/ )+
+                                                                                                                                                                        /(03. #5+ 0/ #/ &   +/(03. #5+ 0/ 4*06- &$'7'3+ (
+                                                                                                                                                                                                                                 +'&+/5*'(+
+                                                                                                                                                                                                                                             '- &
+                                                                                                                                                                                                                                                   5
+                                                                                                                                                                                                                                                     +490633'410/ 4+
+                                                                                                                                                                                                                                                                     $+-
+                                                                                                                                                                                                                                                                       +59
+                                                                                                                                                                                                                                                                          507'3+(
+                                                                                                                                                                                                                                                                                 9 
+                                                                                                                                                                                                                                                                                   #--+
+                                                                                                                                                                                                                                                                                       /(03. #5+0/ 
+                                                                                                                                                                                                                                                                                                   &'3+ 7'&(30.
+                                                                                                                                                   5*'&#5# $'( 03'. #, +
+                                                                                                                                                                              / ) &'% +4+0/ 4 035#, +
+                                                                                                                                                                                                       / )#%  5+
+                                                                                                                                                                                                                0/ 
+                                                                                                                                                                                                                   $#4'& 0/ #/ 93'%03&&3#8 +/ )4#/ &
+                                                                                                                                                                                                                                                         03 
+                                                                                                                                                                                                                                                                &#5#
+                        4
+                                                                                                                                     ®
+                        !
+                                                   4
+                                                   !
+
+                                                                                         
+                                                                                            
+                                                                                             
+                                                                                   
+
+
+
+
+                                                                                 4
+                                                                                                                                                 Legend
+                                                                                 !
+                                                                                  !
+
+
+
+
+                                                                                                                          4
+                                                                                                                          !
+                                   
+                                            ''5                                                     4
+                                                                                                     !
+                                                                                  
+
+
+
+
+                                                                                                           4 '#&/ &#/ *0-'           4!
+                                                                                                                                        !4 '%'+7+/)8301#  / *0-
+                                                                                                                                                                   '     4 5#/ &#3&#/ *0-'                                                                                   3#7+
+                                                                                                                                                                                                                                                                                   59#+
+                                                                                                                                                                                                                                                                                       /
+                                                                                                                                                        inch
+                                                                                                           !                                                             !
+                                                                                                           4
+                                                                                                           !   301#/ *0-
+                                                                                                                         '               4
+                                                                                                                                         ! '%'+7+/ )5#/ &#3& #/ *0-
+                                                                                                                                                                       ' 4! / , / 08 /                                                                                        6/ / '-
+                                                                                                           4 '%'+7+/)'#&/ &#/ *0-' )
+                                                                                                           !                             4 1-+5#/ *0-'                                                               03%'#+
+                                                                                                                                                                                                                              /                                                / , / 08 /
+            4
+            !                          4                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                     
+                                       !
+                                                                                                                                                                                                                                                                        4
+                                                                                                                                                                                                                                                                        !
+                                                                                                                 G
+                                                                                                                 !
+                                                                                                                 .
+
+
+
+
+                                                                                                                                                           
+                                                                                                                                                           
+                                                                                                                                                     #
+                                     
+                                      ,0&+           
+
+
+
+
+                                                                                                                                                    
+                                                           
+                                                             
+                                                                 
+
+
+
+
+                                                                                                                                              !
+                                                                                 
+                                                                                 ,0&
+                                                                             G
+                                                                             !
+                                                                             .      +
+
+
+
+
+                                                                        
+                                                                        
+                                                                      
+                         
+                              ,0&+
+
+
+
+
+                                                                  
+                 
+                   
+
+
+
+
+                                                                  
+                                                                                                                                                                                                                                                                                                G
+                                                                                                                                                                                                                                                                                                !
+                                                                                                                                                                                                                                                                                                .
+
+
+
+
+                                                                                                                                                                                                                  ,0& "
+                                                                                                                                                                                                                      !
+                                                                                                                                                                                                                    
+
+                                                                                                                                                                                                                     +
+                                                                                                                                                                                                                 
+                                                                                                                                                                                                                 
+                                                                                                                                                                                                               
+                                                                                                                                                                                                             
+                                                   ,0&+
+                                                   
+
+
+
+
+    !
+             
+                 ,0&+
+           
+           
+                                                                                                                                   +(
+                                                                                                                                   14
+                                                                                                                                       '$6$ :17
+                                                                                                                                      *7$4$06((
+                                                                                                                                                  4(37(56('
+                                                                                                                                                 6+($& &74$&
+                                                                                                                                                              $0'
+                                                                                                                                                               : 
+                                                                                                                                                                    5+190
+                                                                                                                                                                 $0' 14
+                                                                                                                                                                            +(4(,0
+                                                                                                                                                                          6+(&
+                                                                                                                                                                                   ,56$-(0
+                                                                                                                                                                               1/ 2.(6(0(55
+                                                                                                                                                                                             )41/ 
+                                                                                                                                                                                               1)
+                                                                                                                                                                                                
+                                                                                                                                                                                                   6+,4'
+                                                                                                                                                                                                 6+( ,0)
+                                                                                                                                                                                                         2$46:'4$9,0*5
+                                                                                                                                                                                                        14/ $6,10
+                                                                                                                                                                                                                   =
+                                                                                                                                                                                                                         $0' 4(5174&
+                                                                                                                                                                                                                    +$4.(5610
+                                                                                                                                                                                                                                     (5
+                                                                                                                                                                                                                                 !$6(4
+                                                                                                                                                                                                                                         $0'
+                                                                                                                                                                                                                                        :
+                                                                                                                                                                                                                                             6+(
+                                                                                                                                                                                                                                          56(/ 
+                                                                                                                                                                                                                                                 +$4.(5610
+                                                                                                                                                                                                                                                $&37,4(5 
+                                                                                                                                                                                                                                                             !$6(4
+                                                                                                                                                                                                                                                          '(8(.125
+                                                                                                                                                                                                                                                                    :
+                                                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                       56(/ '1(5
+                                                                                                                                                                                                                                                                     / $,06$,05
+                                                                                                                                                                                                                                                                                  016
+                                                                                                                                                                                                                                                                                $0'
+                                                                                                                                                                                                                                                                                      9$44$06
+                                                                                                                                                                                                                                                                                    75(5
+                                                                                                                                   '$6$5(65,05722146 1),65,06(40$. %75,0(55 )70&6,105 $0' 27%.,&5(48,& (5
+                                                                                                                                                                                                                    ..
+                                                                                                                                                                                                                          '$6$5(65$4(2418,'(';$5,5<
+                                                                                                                                                                                                                                                          9,6+
+                                                                                                                                                                                                                                                               01 9$44$06: 
+                                                                                                                                   ..
+                                                                                                                                      4(&14' '4$9,0* ,0)14/ $6,10  $0'  ,0)14/ $6,10 5+17.'  %(8(4,)
+                                                                                                                                                                                                              ,(',06+(),(.'
+                                                                                                                                                                                                                               6
+                                                                                                                                                                                                                                  ,5:1744(52105,%,.,6:
+                                                                                                                                                                                                                                                       618(4,)
+                                                                                                                                                                                                                                                               :$..
+                                                                                                                                                                                                                                                                    ,0)14/ $6,10'(4,8('
+                                                                                                                                                                                                                                                                                        )41/
+                                                                                                                                   6+('$6$ %()14( / $- ,0* '(& ,5,105146$-,0*$& 6,10%$5('  10$0: 4(&14''4$9,0*5  $0'14'$6$
+
+
+
+
+                                               G
+                                               !
+                                               .
+                                                               
+                                                                   
+                                                                                                                        ®
+                                                                                         ,0&+
+
+
+
+
+                                                                                                                          Legend
+                                                                                        
+
+
+
+
+                                                                                                
+                                                                                                ,0&+
+                                                                                        
+                                                                                     !"
+
+
+
+
+                               
+                                        ((6                                               G
+                                                                                           !
+                                                                                           .
+                                                                                 
+
+
+
+
+                                                                                                G
+                                                                                                !
+                                                                                                .      :'4$06              :'4$06($'                                                    0-0190
+                                                                                                       ,564,%76,10$,0     4$05/ ,55,10$,0                                                                                             
+                                                                                                                                                                                                                                          ,0&+
+                                                                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                                                                   ,0&+
+                                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                                
+
+
+                                                                                                                                                                                                                                                                        G
+                                                                                                                                                                                                                                                                        !
+                                                                                                                                                                                                                                                                        .
+7/28/2015
+
+Mr. Todd Richardson
+Byers Design Group
+125 1/2 Spring St.
+Charleston, SC 29403
+
+Re: Sewer Availability to TMS #310-06-00-106 to serve 34 multi family residential units & 4 office units
+
+Dear Mr. Richardson,
+
+This letter is to certify our willingness and ability to provide wastewater collection service to the above
+referenced site in Charleston County, South Carolina. Wastewater collection service to this site may be made
+available via the existing eight inch gravity main in the right of way of Mutual Dr. Any subdividing of the
+property subsequent to this correspondence will require a review process of the civil engineering plans to
+ensure compliance with the Charleston Water System minimum standards. Any extensions and/or
+modifications to the infrastructure to serve this site will be a developer expense. Please be advised that
+wastewater impact fees, wastewater tap fees, change-in-use fees, and/or cost to extend fees will be due prior
+to connection of any Charleston Water System’s sewer system. This letter does not reserve capacity in the
+Charleston Water System infrastructure and it is incumbent upon the developer or his agent to confirm the
+availability herein granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing sewer main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+
+
+
+
+                             This is an "uncontrolled" copy of a controlled document.
+7/28/2015
+
+Mr. Todd Richardson
+Byers Design Group
+125 1/2 Spring St.
+Charleston, SC 29403
+
+Re: Water Availability to TMS #310-06-00-106 to serve 34 multi family residential units & 4 office units
+
+Dear Mr. Richardson,
+
+This letter is to certify our willingness and ability to provide water to the above referenced site in Charleston
+County, South Carolina. We currently have an eight inch water main in the right-of-way of Mutual Dr. that
+your property may be served from. This review does not supplant any other review as required by governing
+authorities and municipalities. It will of course be a developer responsibility to ensure there are adequate
+pressures and quantities on this line to serve this site with domestic water/fire flow and not negatively impact
+the existing developments. Please be advised any extensions or modification to the infrastructure as well as
+any additional fire protection will be a developer expense. All fees and costs associated with providing water
+service to this site will be a developer expense. This letter does not reserve capacity in the Charleston Water
+System infrastructure and it is incumbent upon the developer or his agent to confirm the availability herein
+granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+
+
+
+
+                             This is an "uncontrolled" copy of a controlled document.
+D101
+                           LEGEND
+                                                               B/D/G
+                                                                                                                                                   FIRE PROTECTION SUMMARY
+        TOTAL OPEN SPACE : 0.388 ACRES +/- OR 42.4%
+                                                                                                                                          IBC CONSTRUCTION TYPE                                   V-A
+        0.19 AC            GENERAL OPEN SPACE (TBD)
+                                                                                                                                          BUILDING A
+        0.198 AC           ACTIVE OPEN SPACE                                                                           DEVELOPMENTTOTAL
+                                                                                                                                    SUMMARY
+                                                                                                                                        SQUARE FOOTAGE                                            +/- 3100
+                                                                                                                                          STORIES ABOVE GRADE                                     3 12
+                                                                                                                TMS#         459-05-04-156, 172, 174-177                                                                                             7 2 1         K   I N   G
+                                                                                                                                                                                                                                                                   S T R E E T
+
+                                      D                                                                                                   BUILDING B                                                                                                 CHARLESTON, SC 29403
+                                                                                                                                          TOTAL SQUARE FOOTAGE                                    +/- 3000
+                                                       E                                                        PUD          PROPOSED ZONING
+                                                                                                                                          STORIES ABOVE GRADE                                     3 12
+                                                                                                                                                                                                                                                              843.577.5703
+                                                                                                                                                                                                                                                        www.byersdesign.com
+           C
+                                                                                                                0.915 AC +/- TOTAL SITE AREA
+                                                                                                                                         BUILDING C
+                                                                                                                                          TOTAL SQUARE FOOTAGE                                    +/- 2800
+                                                                                                                23           RESIDENTIAL STORIES
+                                                                                                                                         UNITS ABOVE GRADE                                        3 12
+                                                                                                                9            EXISTING
+                                                                                                                14           PROPOSED BUILDING D
+                                                                                                                                          TOTAL SQUARE FOOTAGE                                    +/- 1200
+                                                                                                                600 SF                 STORIES
+                                                                                                                             MINIMUM LOT SIZE ABOVE GRADE                                         3 12
+                  B                       A
+                                                                                                                                          BUILDING E
+                                                                                                                             BUILDING SETBACKS
+                                                                                                                                         TOTAL SQUARE FOOTAGE                                     +/-1200
+
+
+
+
+                                                                                                                                                                                                                                                          N A M E
+                                                                                                                NR           FRONT SETBACK
+                                                                                                                                         STORIES ABOVE GRADE                                      3 12
+                                                                                                                NR           FRONT CORNER SETBACK
+                                                                                                                3'           REAR SETBACK
+                                                                                                                                        BUILDING F
+                                                                                                                3'           SIDE SETBACKTOTAL SQUARE FOOTAGE                                     +/- 1200
+
+
+
+
+                                                                                                                                                                                                                                                                           C H A R L E S T O N
+                                                                                                                                                                                                                                                                           S O U T H C A R O L I N A
+                                                                                                                                          STORIES ABOVE GRADE                                     3 12
+                                                                                                                1,000 SF     RESIDENTIAL OFFICE
+                                                                                                                                          BUILDING G
+
+  EXISTING FIRE HYDRANT PLAN: N.T.S.                                                                            26.4                      TOTAL SQUARE FOOTAGE
+                                                                                                                             ALLOWABLE DENSITY
+                                                                                                                                          STORIES ABOVE GRADE
+                                                                                                                                                                                                  +/- 2900
+                                                                                                                                                                                                  3 12
+
+                                                                       A             B                  C       25.13 / AC   PROPOSED DENSITY
+                                                                                                                                          BUILDING H
+                                                                                                                                          TOTAL SQUARE FOOTAGE                                    +/- 1300
+                                                                                                                50'          MAX. BLDG. HEIGHT
+                                                                                                                                        STORIES ABOVE GRADE                                       3 12
+
+
+
+
+                                                                                                                                                                                                                                                                          123 STREET NAME
+                                                                                                                33.5         REQUIRED PARKING
+                                                                                                                                       BUILDING I
+
+
+
+
+                                                                                                                                                                                                                                                          P R O J E C T
+                                                                                                                                          TOTAL SQUARE FOOTAGE                                    +/- 2400
+                                                                           100'-0"
+                                                                                                                40                     STORIES ABOVE
+                                                                                                                             PROPOSED RESIDENT       GRADE
+                                                                                                                                                PARKING                                           3 12
+
+
+
+
+                                                                                           20'-0"
+                                                                                                                9            PROPOSED GUEST PARKING
+                                                                                                                                          SPRINKLER SYSTEM                                     YES
+
+
+
+
+                                                                                                                                                                                                                                                                                                       FOUNDRY ALLEY CHARLESTON, SC 08.14.15
+                                                                                                                                          TYPE                                                    13-D
+
+                                                           I                                                D                             FIRE WALLS / SEPARATORS                              FIRE WALLS ¹
+
+                                                                 H            G                                                           EXISTING HYDRANTS                                    3 TOTAL²
+                                                                                                                                          FIGURE GROUND ID             A                      B                                                 C
+                                                                                                                                          DISTANCE TO
+                                                                                                                                                                   +/- 50'               +/- 245'                    +/- 245'
+                                                                                                                                          SITE ENTRANCE (FT.)
+                                                                                                                                          FIGURE GROUND ID             D                      E
+
+                                                                                         20'-0"
+                                                                                                    F       E                             DISTANCE TO
+                                                                                                                                                                   +/- 70'               +/- 240'
+                                                                                                                                          SITE ENTRANCE (FT.)
+                                                                                                                                           1. FIRE WALLS LOCATED BETWEEN EACH UNIT FROM
+                                                                                                                                              TOP OF SLAB TO ATTIC
+                                                                                                                                           2.    HYDRANTS LOCATED WITHIN 500' OF PROJECT;
+                                                                                                                                                 DISTANCE MEASURED ALONG ROADWAY.
+
+
+
+
+                                                                                                                                                                                                                                                    S H E E T           T I T L E
+
+
+
+
+                                                                                                                                                                                                               NO T FO R C O N ST R U C TIO N
+                                                                                                                                                                                                                                                    S     H    E    E          T                        #
+
+
+
+
+           40'         20'       0'              40'                                                                                                               DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY                                      JOB #:                 00000.00
+                                                                                                                                                                        AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                                                                                       NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                                                            PERMITTED. VIOLATIONS SUBJECT TO FULL                                   DATE:                 00.00.2015
+
+
+
+                                                                                                                                        FIRE PROTECTION
+                                                                                                                                                                 PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+
+NORTH
+                                                                                                                                                                       OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+            SCALE : 1:40                                                                                                                                        WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC                     .               RE:                 PERMIT SET
+Eco-Priora        ™
+
+
+Concrete Paver Environmental Systems
+                                                                                           Eco-Priora                                                       ™
+
+
+Pavestone Eco-Priora™ is the sustainable solution for permeable pavements.
+                                                                                                                                       PRODUCT INFORMATION
+Eco-Priora™ is produced in a 120mm x 240mm rectangular module that is 80mm in
+thickness with a patented interlocking joint and a micro-chamfered top edge                                                            Eco-Priora is available in one size. Height = 80mm
+                                                                                                                                                            ™
+
+
+
+
+profile. This ingenuity is singular to the Pavestone Eco-Priora™ product and insures
+optimum pavement performance unequaled in the permeable paver industry. The
+                                                                                                                                                                                  Eco-Priora           ™
+
+
+
+                                                                                                                                                                                  Dimensions: 4 3/4" W x 9 7/16" L x 3 1/8" H
+unique Eco-Priora™ joint profile allows surface water to infiltrate into the pavement and
+                                                                                                                                                                                  Wt./Stone:          11.5 lbs.
+its sub-layers. With initial permeability average flow rates of over 100 inches per
+hour, the Eco-Priora™ product, even with a clogging factor, will still meet the                                                                                                   Stones/Pallet:      280
+majority of current storm water management plans (SWMP). The structural                                                                                                           Approx. Wt./Pallet: 3,255 lbs.
+interlocking capability is achieved by the paving unit having interlocking joints with a                                                               ECO-PRIORA™                Sq. Ft./Pallet:     88
+                                                                                                                                                     (120mm x 240mm)
+minimum of two vertically aligned horizontal interlocking spacer bars on each of its                                                                                              Product Number: 699
+sides. These spacer bars interlock throughout the depth of the block and nest
+adjacently with neighboring paving units. This interlocking function resists lateral
+and vertical displacement when the unit is exposed to load. The dynamics of                                                                                                                  InstallatIon
+pavement stress are better distributed providing a structurally superior permeable                                                                                                             pattern
+paving system.
+
+The micro-chamfered top edge profile produces a horizontal edge to edge dimension
+that is nominally 7mm including installation gapping. This small joint complies
+dimensionally with current ADA requirements for walking surfaces with spaces no
+greater than 1/2 inch. This narrow jointed surface diminishes vibration for
+wheelchairs and shopping carts when compared to all other permeable paving
+products. Eco-Priora™ can assist in meeting current EPA storm water regulations
+and LEED certification. The Eco-Priora™ product best achieves the balance of
+aesthetic segmental paving and the function of permeable pavement.
+APPLICATIONS
+Parking Lots • Driveways • Patios • Entrance Areas • Sidewalks
+Terraces Garden Pathways • Pool Decks • Pedestrian Malls • Roof Gardens • Streets
+                                                                                                                                                                 PERMEABLE PAVERS TREATMENT
+COmPOSITION ANd mANufACTurE                                                                                                                                                         Concrete Pavers Min. 3 1/8" (80mm) Thick
+Eco-Priora™ is available in one size. Height = 80mm. Eco-Priora™ is made from a “no                                                                                                 Typ. ASTM No. 8 or No. 9 Aggregate In Openings
+                                                                                                                                                                                    Curb/Edge Restraint With Cut-Outs For
+slump” concrete mix made under extreme pressure and high frequency vibrations.                                                                                                      Overflow Drainage (Curb Shown)
+Eco-Priora™ has a compressive strength greater than 8000 psi, a water absorption
+                                                                                                                                                                                    Bedding Course 1 1/2" to 2" (40 to 50mm) Thick
+maximum of 5% and will meet or exceed ASTM C-936. Note: Requires modifying the ASTM                                                                                                 (Typ. ASTM No. 8 or No. 9 Aggregate)
+C 140 - Paver Annex A4 - “The test specimen shall be 60 ± 3 mm thick and, if necessary, cut to a specimen size
+                                                                                                                                                                                    Min. 4" (100mm) Thick ASTM No. 57 Stone
+having a Height/Thickness (width) [H/T] aspect ratio of 0.6 ± 0.1                                                                                                                   Open - Graded Base
+
+INSTALLATION                                                                                                                                                                        ASTM No. 57 Stone Open Graded
+1. Excavate unsuitable, unstable or unconsolidated subgrade material.
+                                                                                                                                                                                    Perforated Pipes Sloped To Drain
+   Compact the area, which has been cleared as per the engineer’s of record (EOR)
+   requirements. Backfill and level with open graded aggregates as per the EOR’s                                                                                                    Soil Subgrade Sloped To Drain
+   structural and hydraulic design.
+2. Place bedding course of hard and angular material conforming to the grading
+   requirements of ASTM No. 8 or No. 9 to a uniform minimum depth of 1 1/2" -2".                                                                         PERMEABLE PAVERS TREATMENT AND DETENTION
+                                                                                                                                                                                    Concrete Pavers Min. 3 1/8" (80mm) Thick
+   (38mm) screeded to the grade and profile required.                                                                                                                               Typ. ASTM No. 8 or No. 9 Aggregate In Openings
+3. Install Eco-Priora™ with joints approximately 1/4". (7mm).                                                                                                                       Curb/Edge Restraint With Cut-Outs For
+                                                                                                                                                                                    Overflow Drainage (Curb Shown)
+4. Where required, cut pave stones with an approved cutting device to fit
+   accurately, neatly and without damaged edges.                                                                                                                                    Bedding Course 1 1/2" to 2" (40 to 50mm) Thick
+                                                                                                                                                                                    (Typ. ASTM No. 8 or No. 9 Aggregate)
+5. Tamp pave stones with a plate compactor, uniformly level, true to grade and free
+   of movement.                                                                                                                                                                     Min. 4" (100mm) Thick ASTM No. 57 Stone
+                                                                                                                                                                                    Open - Graded Base
+6. Spread a thin layer of hard angular material conforming to the grading
+   requirements of ASTM No. 8 or No. 9 aggregate over entire paving area.
+7. Make one more pass with plate compactor to nest the aggregate and fill joints to                                                                                                 Min. 6" (150mm) Thick ASTM No. 2 Stone Subbase
+   the top.
+8. Sweep and remove surplus joint material.                                                                                                                                         ASTM No. 57 Stone Open Graded
+   Complete installation & specification details are available by contacting your                                                                                                   Perforated Pipes Sloped To Drain
+   Pavestone Sales Representative.
+                                                                                                                                                                                    Soil Subgrade Sloped To Drain
+  Note: ✔ Permeable pavements require both civil and hydraulic engineering. All final pavements design shall be approved by a
+  licensed engineer familiar with local site conditions, building codes and storm water management plans.
+
+
+                                                                                                                                     • Atlanta, GA:              (770) 306-9691   • Houston, TX:                    (281) 391-7283
+                                                                                                                                     • Austin/San Antonio, TX:   (512) 558-7283   • Kansas City, mO:                (816) 524-9900
+                                                                                                                                     • Boston, mA:               (508) 947-6001   • Las Vegas, NV:                  (702) 221-2700
+                                                                                                                                     • Cartersville, GA          (770( 607-3345   • New Orleans, LA:                (985) 882-9111
+                                                                                                                                     • Charlotte, NC:            (704) 588-4747   • Phoenix, AZ:                    (602) 257-4588
+                                                                                                                                     • Cincinnati, OH:           (513) 474-3783   • St. Louis/
+                                                                                                                                     • Colorado Springs, CO:     (719) 322-0101     Cape Girardeau, mO:             (573) 332-8312
+                                                                                                                                                                                                                                     SKU# CDC 266V4 5/10
+
+
+
+
+                                                                     ww w.paveston e.com                                             • dallas/ft. Worth, TX:     (817) 481-5802   • Sacramento/
+                                                                                                                                     • denver, CO:               (303) 287-3700     Winters, CA:                    (530) 795-4400
+   © 2010 by Pavestone Company. All Rights Reserved.               , Improving Your Landscape™ are trademarks of the                 • Hagerstown, md:           (240) 420-3780
+   Pavestone Company. Eco-Priora™ - Is a trademark of F. von Langsdorff Protected by one or more of the following patents:
+   U.S. Patent 5,902,069 U.S. Patent 6,857,244.
+                                                                                                                             member of ASLA and NCmA               ICPI Charter member     World Wide                       Pavers
+
