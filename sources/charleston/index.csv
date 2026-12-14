@@ -783,22 +783,22 @@ date,board,kind,title,url,file
 2024-06-04,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06042024-9235,
 2024-06-04,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06042024-9250,
 2024-06-04,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06042024-9234,
-2024-05-28,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282024-9226,
-2024-05-28,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282024-9224,
+2024-05-28,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282024-9226,council/2024-05-28-minutes-9226.txt
+2024-05-28,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05282024-9224,council/2024-05-28-minutes-9224.txt
 2024-05-28,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05282024-9226,
 2024-05-28,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05282024-9224,
 2024-05-21,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212024-9229,bzaz/2024-05-21-results-9229.txt
 2024-05-21,bzaz,images,"BZA-Z Agenda (Image Overview) - ""Updated""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212024-9208,
 2024-05-21,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212024-9219,
 2024-05-21,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05212024-9196,
-2024-05-20,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05202024-9204,
+2024-05-20,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05202024-9204,council/2024-05-20-minutes-9204.txt
 2024-05-20,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05202024-9204,
 2024-05-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152024-9222,
 2024-05-15,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05152024-9168,pc/2024-05-15-minutes-9168.txt
 2024-05-15,pc,images,Planning Commission Image Overview,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152024-9189,
 2024-05-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05152024-9168,
-2024-05-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142024-9179,
-2024-05-14,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142024-9177,
+2024-05-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142024-9179,council/2024-05-14-minutes-9179.txt
+2024-05-14,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05142024-9177,council/2024-05-14-minutes-9177.txt
 2024-05-14,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05142024-9179,
 2024-05-14,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05142024-9177,
 2024-05-07,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05072024-9187,bzaz/2024-05-07-results-9187.txt
@@ -808,11 +808,11 @@ date,board,kind,title,url,file
 2024-05-01,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05012024-9246,bzasd/2024-05-01-results-9246.txt
 2024-05-01,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05012024-9151,
 2024-05-01,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05012024-9150,
-2024-04-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232024-9137,
-2024-04-23,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232024-9133,
+2024-04-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232024-9137,council/2024-04-23-minutes-9137.txt
+2024-04-23,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04232024-9133,council/2024-04-23-minutes-9133.txt
 2024-04-23,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04232024-9137,
 2024-04-23,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04232024-9133,
-2024-04-22,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04222024-9134,
+2024-04-22,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04222024-9134,council/2024-04-22-minutes-9134.txt
 2024-04-22,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04222024-9134,
 2024-04-17,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04172024-9169,
 2024-04-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04172024-9120,pc/2024-04-17-minutes-9120.txt
@@ -825,8 +825,8 @@ date,board,kind,title,url,file
 2024-04-16,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04162024-9103,
 2024-04-10,pc,agenda,Zoning Code Assessment Public Meeting Notice,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04102024-9086,pc/2024-04-10-agenda-9086.txt
 2024-04-09,council,staff,City Council Workshop Agenda re: King Street BID Annual Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04092024-9090,
-2024-04-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04092024-9089,
-2024-04-09,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04092024-9088,
+2024-04-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04092024-9089,council/2024-04-09-minutes-9089.txt
+2024-04-09,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04092024-9088,council/2024-04-09-minutes-9088.txt
 2024-04-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04092024-9089,
 2024-04-09,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04092024-9088,
 2024-04-03,bzasd,agenda,"BZA-SD - Meeting Cancellation Notice - April 3, 2024",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04032024-9039,bzasd/2024-04-03-agenda-9039.txt
@@ -835,11 +835,11 @@ date,board,kind,title,url,file
 2024-04-02,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04022024-9083,
 2024-04-02,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04022024-9071,
 2024-03-28,pc,agenda,Special Remote Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03282024-9064,pc/2024-03-28-agenda-9064.txt
-2024-03-26,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262024-9057,
-2024-03-26,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262024-9053,
+2024-03-26,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262024-9057,council/2024-03-26-minutes-9057.txt
+2024-03-26,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03262024-9053,council/2024-03-26-minutes-9053.txt
 2024-03-26,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03262024-9057,
 2024-03-26,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03262024-9053,
-2024-03-25,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03252024-9056,
+2024-03-25,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03252024-9056,council/2024-03-25-minutes-9056.txt
 2024-03-25,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03252024-9056,
 2024-03-20,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03202024-9153,pc/2024-03-20-results-9153.txt
 2024-03-20,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03202024-9015,pc/2024-03-20-minutes-9015.txt
@@ -850,11 +850,11 @@ date,board,kind,title,url,file
 2024-03-19,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192024-9035,
 2024-03-19,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192024-9048,
 2024-03-19,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03192024-9034,
-2024-03-12,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03122024-9017,
-2024-03-12,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03122024-9014,
+2024-03-12,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03122024-9017,council/2024-03-12-minutes-9017.txt
+2024-03-12,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03122024-9014,council/2024-03-12-minutes-9014.txt
 2024-03-12,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03122024-9017,
 2024-03-12,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03122024-9014,
-2024-03-11,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03112024-9021,
+2024-03-11,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03112024-9021,council/2024-03-11-minutes-9021.txt
 2024-03-11,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03112024-9021,
 2024-03-06,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03062024-9038,bzasd/2024-03-06-results-9038.txt
 2024-03-06,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03062024-8998,
@@ -863,11 +863,11 @@ date,board,kind,title,url,file
 2024-03-05,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03052024-8996,
 2024-03-05,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03052024-9011,
 2024-03-05,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03052024-8995,
-2024-02-27,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02272024-8982,
-2024-02-27,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02272024-8981,
+2024-02-27,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02272024-8982,council/2024-02-27-minutes-8982.txt
+2024-02-27,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02272024-8981,council/2024-02-27-minutes-8981.txt
 2024-02-27,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02272024-8982,
 2024-02-27,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02272024-8981,
-2024-02-26,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262024-8980,
+2024-02-26,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02262024-8980,council/2024-02-26-minutes-8980.txt
 2024-02-26,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02262024-8980,
 2024-02-21,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212024-9009,
 2024-02-21,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02212024-8975,pc/2024-02-21-minutes-8975.txt
@@ -878,11 +878,11 @@ date,board,kind,title,url,file
 2024-02-20,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202024-8963,
 2024-02-20,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202024-8971,
 2024-02-20,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02202024-8962,
-2024-02-13,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132024-8947,
-2024-02-13,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132024-8942,
+2024-02-13,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132024-8947,council/2024-02-13-minutes-8947.txt
+2024-02-13,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132024-8942,council/2024-02-13-minutes-8942.txt
 2024-02-13,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02132024-8947,
 2024-02-13,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02132024-8942,
-2024-02-12,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122024-8948,
+2024-02-12,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02122024-8948,council/2024-02-12-minutes-8948.txt
 2024-02-12,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02122024-8948,
 2024-02-07,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072024-8988,bzasd/2024-02-07-results-8988.txt
 2024-02-07,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072024-8926,
@@ -892,12 +892,12 @@ date,board,kind,title,url,file
 2024-02-06,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062024-8923,
 2024-02-06,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062024-8938,
 2024-02-06,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02062024-8924,
-2024-01-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01232024-8897,
-2024-01-23,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01232024-8894,
+2024-01-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01232024-8897,council/2024-01-23-minutes-8897.txt
+2024-01-23,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01232024-8894,council/2024-01-23-minutes-8894.txt
 2024-01-23,council,agenda,City Council Agenda Item D-1 (2024 Standing Committee Appointments),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01232024-8901,
 2024-01-23,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01232024-8897,
 2024-01-23,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01232024-8894,
-2024-01-22,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222024-8893,
+2024-01-22,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01222024-8893,council/2024-01-22-minutes-8893.txt
 2024-01-22,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01222024-8893,
 2024-01-17,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01172024-8900,pc/2024-01-17-results-8900.txt
 2024-01-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01172024-8882,pc/2024-01-17-minutes-8882.txt
@@ -907,9 +907,9 @@ date,board,kind,title,url,file
 2024-01-16,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162024-8872,
 2024-01-16,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162024-8881,
 2024-01-16,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01162024-8869,
-2024-01-10,council,minutes,"Amended City Council Agenda (moved to Wednesday, January 10, 2024 due to inclement weather)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8858,
-2024-01-10,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8857,
-2024-01-10,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8856,
+2024-01-10,council,minutes,"Amended City Council Agenda (moved to Wednesday, January 10, 2024 due to inclement weather)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8858,council/2024-01-10-minutes-8858.txt
+2024-01-10,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8857,council/2024-01-10-minutes-8857.txt
+2024-01-10,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102024-8856,council/2024-01-10-minutes-8856.txt
 2024-01-10,council,agenda,"Amended City Council Agenda (moved to Wednesday, January 10, 2024 due to inclement weather)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102024-8858,
 2024-01-10,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102024-8857,
 2024-01-10,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102024-8856,
@@ -917,3 +917,944 @@ date,board,kind,title,url,file
 2024-01-03,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01032024-8888,bzasd/2024-01-03-results-8888.txt
 2024-01-03,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01032024-8844,
 2024-01-03,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01032024-8845,
+2023-12-20,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202023-8884,pc/2023-12-20-results-8884.txt
+2023-12-20,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202023-8808,pc/2023-12-20-minutes-8808.txt
+2023-12-20,pc,comment,Planning Commission Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202023-8840,
+2023-12-20,pc,agenda,Planning Commission Meeting Presentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202023-8836,
+2023-12-20,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202023-8808,
+2023-12-19,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192023-8828,council/2023-12-19-minutes-8828.txt
+2023-12-19,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12192023-8825,council/2023-12-19-minutes-8825.txt
+2023-12-19,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8828,
+2023-12-19,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8825,
+2023-12-19,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8854,bzaz/2023-12-19-results-8854.txt
+2023-12-19,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8823,
+2023-12-19,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8839,
+2023-12-19,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12192023-8822,
+2023-12-18,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12182023-8826,council/2023-12-18-minutes-8826.txt
+2023-12-18,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12182023-8826,
+2023-12-06,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062023-8830,bzasd/2023-12-06-results-8830.txt
+2023-12-06,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062023-8785,
+2023-12-06,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062023-8800,
+2023-12-06,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062023-8784,
+2023-12-05,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12052023-8787,council/2023-12-05-minutes-8787.txt
+2023-12-05,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12052023-8786,council/2023-12-05-minutes-8786.txt
+2023-12-05,council,agenda,Ways and Means Agenda Item #4 (State Accommodations Tax Advisory Committee Proposed Budgets),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8797,
+2023-12-05,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8787,
+2023-12-05,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8786,
+2023-12-05,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8820,bzaz/2023-12-05-results-8820.txt
+2023-12-05,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8782,
+2023-12-05,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8799,
+2023-12-05,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052023-8781,
+2023-11-28,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282023-8773,council/2023-11-28-minutes-8773.txt
+2023-11-28,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11282023-8772,
+2023-11-28,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11282023-8773,
+2023-11-28,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11282023-8772,
+2023-11-27,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11272023-8771,council/2023-11-27-minutes-8771.txt
+2023-11-27,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11272023-8771,
+2023-11-15,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152023-8764,pc/2023-11-15-results-8764.txt
+2023-11-15,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11152023-8752,pc/2023-11-15-minutes-8752.txt
+2023-11-15,pc,agenda,Planning Commission Meeting Presentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152023-8753,
+2023-11-15,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152023-8752,
+2023-11-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11142023-8740,council/2023-11-14-minutes-8740.txt
+2023-11-14,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11142023-8736,council/2023-11-14-minutes-8736.txt
+2023-11-14,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11142023-8740,
+2023-11-14,council,agenda,Church Creek Flood and Resilience Contract (11.14.23) - Ways and Means Agenda Item 13,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11142023-8737,
+2023-11-14,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11142023-8736,
+2023-11-13,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11132023-8734,council/2023-11-13-minutes-8734.txt
+2023-11-13,council,agenda,City Council Budget Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11132023-8738,
+2023-11-13,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11132023-8734,
+2023-11-07,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11072023-8749,bzaz/2023-11-07-results-8749.txt
+2023-11-07,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11072023-8715,
+2023-11-07,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11072023-8727,
+2023-11-07,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11072023-8714,
+2023-11-01,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012023-8726,bzasd/2023-11-01-results-8726.txt
+2023-11-01,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012023-8703,
+2023-11-01,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012023-8702,
+2023-10-24,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242023-8683,council/2023-10-24-minutes-8683.txt
+2023-10-24,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242023-8678,council/2023-10-24-minutes-8678.txt
+2023-10-24,council,agenda,City Council Budget Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10242023-8692,
+2023-10-24,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10242023-8683,
+2023-10-24,council,agenda,Low Battery Seawall Repairs Phase IV Contract (10.24.23) -- Ways and Means Agenda Item #11,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10242023-8679,
+2023-10-24,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10242023-8678,
+2023-10-23,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10232023-8682,council/2023-10-23-minutes-8682.txt
+2023-10-23,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10232023-8682,
+2023-10-18,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182023-8763,pc/2023-10-18-results-8763.txt
+2023-10-18,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10182023-8665,pc/2023-10-18-minutes-8665.txt
+2023-10-18,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182023-8673,
+2023-10-18,pc,agenda,Planning Commission Meeting Presentation,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182023-8667,
+2023-10-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182023-8665,
+2023-10-17,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10172023-8690,bzaz/2023-10-17-results-8690.txt
+2023-10-17,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10172023-8660,
+2023-10-17,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10172023-8670,
+2023-10-17,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10172023-8659,
+2023-10-10,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102023-8644,council/2023-10-10-minutes-8644.txt
+2023-10-10,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102023-8641,council/2023-10-10-minutes-8641.txt
+2023-10-10,council,agenda,Emergency Resolution Condemning Hamas Terrorism and in Support of Peace in Israel and the City of Charleston (City Council Meeting - 10.10.23),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10102023-8657,
+2023-10-10,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10102023-8644,
+2023-10-10,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10102023-8641,
+2023-10-09,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10092023-8640,council/2023-10-09-minutes-8640.txt
+2023-10-09,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10092023-8640,
+2023-10-05,pc,comment,Planning Commission Special Meeting - Courier Square Phase 3 Informational Session - Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052023-8638,
+2023-10-05,pc,agenda,Planning Commission Special Meeting - Courier Square Phase 3 Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052023-8582,pc/2023-10-05-agenda-8582.txt
+2023-10-04,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042023-8664,bzasd/2023-10-04-results-8664.txt
+2023-10-04,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042023-8622,
+2023-10-04,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042023-8633,
+2023-10-04,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042023-8621,
+2023-10-03,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10032023-8646,bzaz/2023-10-03-results-8646.txt
+2023-10-03,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10032023-8618,
+2023-10-03,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10032023-8630,
+2023-10-03,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10032023-8617,
+2023-09-26,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262023-8604,council/2023-09-26-minutes-8604.txt
+2023-09-26,council,minutes,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262023-8602,council/2023-09-26-minutes-8602.txt
+2023-09-26,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09262023-8604,
+2023-09-26,council,agenda,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09262023-8602,
+2023-09-25,council,minutes,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09252023-8603,council/2023-09-25-minutes-8603.txt
+2023-09-25,council,agenda,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09252023-8603,
+2023-09-20,pc,results,Planning Commission Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202023-8696,pc/2023-09-20-results-8696.txt
+2023-09-20,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09202023-8563,pc/2023-09-20-minutes-8563.txt
+2023-09-20,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202023-8599,
+2023-09-20,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202023-8563,
+2023-09-19,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09192023-8611,bzaz/2023-09-19-results-8611.txt
+2023-09-19,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09192023-8581,
+2023-09-19,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09192023-8592,
+2023-09-19,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09192023-8579,
+2023-09-18,council,agenda,Amended Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09182023-8583,
+2023-09-12,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09122023-8564,council/2023-09-12-minutes-8564.txt
+2023-09-12,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09122023-8558,council/2023-09-12-minutes-8558.txt
+2023-09-12,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09122023-8564,
+2023-09-12,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09122023-8558,
+2023-09-11,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09112023-8559,council/2023-09-11-minutes-8559.txt
+2023-09-11,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09112023-8559,
+2023-09-06,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062023-8585,bzasd/2023-09-06-results-8585.txt
+2023-09-06,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062023-8549,
+2023-09-06,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062023-8554,
+2023-09-06,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062023-8547,
+2023-09-05,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09052023-8578,bzaz/2023-09-05-results-8578.txt
+2023-09-05,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09052023-8548,
+2023-09-05,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09052023-8550,
+2023-09-05,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09052023-8542,
+2023-08-29,council,agenda,Emergency City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08292023-8546,
+2023-08-16,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162023-8530,
+2023-08-16,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162023-8519,pc/2023-08-16-minutes-8519.txt
+2023-08-16,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162023-8516,
+2023-08-16,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162023-8523,
+2023-08-16,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162023-8519,
+2023-08-15,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152023-8508,council/2023-08-15-minutes-8508.txt
+2023-08-15,council,minutes,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152023-8501,council/2023-08-15-minutes-8501.txt
+2023-08-15,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8508,
+2023-08-15,council,agenda,Garage and Lots Grounds Maintenance Contract with Creative Concepts Landscaping (Ways and Means Agenda Item #3b),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8505,
+2023-08-15,council,agenda,Janitorial Services Contract with Quality Touch Janitorial Services (Ways and Means Agenda Item #3c),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8504,
+2023-08-15,council,agenda,Concord Street Pump Station Upfit Contract (Ways and Means Agenda Item #13),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8503,
+2023-08-15,council,agenda,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8501,
+2023-08-15,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8526,bzaz/2023-08-15-results-8526.txt
+2023-08-15,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8498,
+2023-08-15,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8521,
+2023-08-15,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152023-8496,
+2023-08-14,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08142023-8502,council/2023-08-14-minutes-8502.txt
+2023-08-14,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08142023-8502,
+2023-08-02,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022023-8474,
+2023-08-02,bzasd,agenda,"BZA-SD - Meeting Cancellation Notice - August 2, 2023",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022023-8471,bzasd/2023-08-02-agenda-8471.txt
+2023-08-01,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08012023-8489,bzaz/2023-08-01-results-8489.txt
+2023-08-01,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08012023-8468,
+2023-08-01,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08012023-8479,
+2023-08-01,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08012023-8464,
+2023-07-19,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192023-8458,
+2023-07-19,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192023-8427,pc/2023-07-19-minutes-8427.txt
+2023-07-19,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192023-8447,
+2023-07-19,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192023-8452,
+2023-07-19,pc,agenda,College Support District PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192023-8456,
+2023-07-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192023-8427,
+2023-07-18,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07182023-8443,council/2023-07-18-minutes-8443.txt
+2023-07-18,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07182023-8439,council/2023-07-18-minutes-8439.txt
+2023-07-18,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8443,
+2023-07-18,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8439,
+2023-07-18,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8465,bzaz/2023-07-18-results-8465.txt
+2023-07-18,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8436,
+2023-07-18,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8448,
+2023-07-18,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182023-8422,
+2023-07-17,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07172023-8440,council/2023-07-17-minutes-8440.txt
+2023-07-17,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07172023-8440,
+2023-07-05,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07052023-8430,bzasd/2023-07-05-results-8430.txt
+2023-07-05,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07052023-8412,
+2023-07-05,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07052023-8411,
+2023-06-21,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212023-8400,
+2023-06-21,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212023-8364,pc/2023-06-21-minutes-8364.txt
+2023-06-21,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212023-8387,
+2023-06-21,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212023-8390,
+2023-06-21,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212023-8364,
+2023-06-20,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202023-8381,council/2023-06-20-minutes-8381.txt
+2023-06-20,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06202023-8380,council/2023-06-20-minutes-8380.txt
+2023-06-20,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8381,
+2023-06-20,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8380,
+2023-06-20,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8409,bzaz/2023-06-20-results-8409.txt
+2023-06-20,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8379,
+2023-06-20,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8383,
+2023-06-20,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06202023-8376,
+2023-06-12,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06122023-8372,council/2023-06-12-minutes-8372.txt
+2023-06-12,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06122023-8372,
+2023-06-07,pc,comment,Planning Commission - Public Hearing and Special Meeting on Proposed Union Pier Development - Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8359,
+2023-06-07,pc,agenda,Union Pier PUD Document for June 7 Meeting (Submitted 05-30-2023),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8349,pc/2023-06-07-agenda-8349.txt
+2023-06-07,pc,agenda,Planning Commission Agenda - Public Hearing and Special Meeting on Proposed Union Pier Development,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8294,pc/2023-06-07-agenda-8294.txt
+2023-06-07,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8415,bzasd/2023-06-07-results-8415.txt
+2023-06-07,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8352,
+2023-06-07,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072023-8351,
+2023-06-06,bzaz,agenda,BZA-Z Notice (Cancellation of Meeting),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06062023-8344,bzaz/2023-06-06-agenda-8344.txt
+2023-05-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05232023-8322,council/2023-05-23-minutes-8322.txt
+2023-05-23,council,minutes,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05232023-8321,council/2023-05-23-minutes-8321.txt
+2023-05-23,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05232023-8322,
+2023-05-23,council,agenda,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05232023-8321,
+2023-05-22,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05222023-8323,council/2023-05-22-minutes-8323.txt
+2023-05-22,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05222023-8323,
+2023-05-17,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172023-8326,
+2023-05-17,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05172023-8285,pc/2023-05-17-minutes-8285.txt
+2023-05-17,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172023-8304,
+2023-05-17,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172023-8318,
+2023-05-17,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172023-8285,
+2023-05-16,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05162023-8329,bzaz/2023-05-16-results-8329.txt
+2023-05-16,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05162023-8301,
+2023-05-16,bzaz,comment,BZA-Z Public Comment - 2,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05162023-8316,
+2023-05-16,bzaz,comment,BZA-Z Public Comments - 1,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05162023-8314,
+2023-05-16,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05162023-8297,
+2023-05-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092023-8281,council/2023-05-09-minutes-8281.txt
+2023-05-09,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092023-8280,council/2023-05-09-minutes-8280.txt
+2023-05-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05092023-8281,
+2023-05-09,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05092023-8280,
+2023-05-08,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05082023-8284,council/2023-05-08-minutes-8284.txt
+2023-05-08,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05082023-8284,
+2023-05-03,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032023-8296,bzasd/2023-05-03-results-8296.txt
+2023-05-03,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032023-8263,
+2023-05-03,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032023-8264,
+2023-05-02,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05022023-8287,bzaz/2023-05-02-results-8287.txt
+2023-05-02,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05022023-8261,
+2023-05-02,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05022023-8270,
+2023-05-02,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05022023-8258,
+2023-04-25,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252023-8242,council/2023-04-25-minutes-8242.txt
+2023-04-25,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252023-8239,council/2023-04-25-minutes-8239.txt
+2023-04-25,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04252023-8242,
+2023-04-25,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04252023-8239,
+2023-04-24,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04242023-8240,council/2023-04-24-minutes-8240.txt
+2023-04-24,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04242023-8240,
+2023-04-20,pc,comment,Joint Planning Commission and Community Development Committee - Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202023-8238,
+2023-04-20,pc,agenda,Joint Planning Commission and Community Development Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202023-8221,pc/2023-04-20-agenda-8221.txt
+2023-04-19,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192023-8252,
+2023-04-19,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04192023-8205,pc/2023-04-19-minutes-8205.txt
+2023-04-19,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192023-8226,
+2023-04-19,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192023-8233,
+2023-04-19,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192023-8205,
+2023-04-18,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04182023-8262,bzaz/2023-04-18-results-8262.txt
+2023-04-18,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04182023-8218,
+2023-04-18,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04182023-8231,
+2023-04-18,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04182023-8216,
+2023-04-11,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112023-8199,council/2023-04-11-minutes-8199.txt
+2023-04-11,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112023-8198,council/2023-04-11-minutes-8198.txt
+2023-04-11,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04112023-8199,
+2023-04-11,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04112023-8198,
+2023-04-10,council,minutes,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04102023-8197,council/2023-04-10-minutes-8197.txt
+2023-04-10,council,agenda,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04102023-8197,
+2023-04-06,pc,comment,Planning Commission Public Comment Packet - Union Pier Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062023-8195,
+2023-04-06,pc,agenda,Planning Commission Agenda - Union Pier Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062023-8168,pc/2023-04-06-agenda-8168.txt
+2023-04-05,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04052023-8179,
+2023-04-05,bzasd,agenda,"BZA-SD - Meeting Cancelled - April 5, 2023",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04052023-8178,bzasd/2023-04-05-agenda-8178.txt
+2023-04-04,council,agenda,Special City Council Agenda - Sumar Street,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042023-8181,
+2023-04-04,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042023-8194,bzaz/2023-04-04-results-8194.txt
+2023-04-04,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042023-8176,
+2023-04-04,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042023-8186,
+2023-04-04,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04042023-8175,
+2023-03-28,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03282023-8165,council/2023-03-28-minutes-8165.txt
+2023-03-28,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03282023-8162,council/2023-03-28-minutes-8162.txt
+2023-03-28,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03282023-8165,
+2023-03-28,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03282023-8162,
+2023-03-27,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03272023-8163,council/2023-03-27-minutes-8163.txt
+2023-03-27,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03272023-8163,
+2023-03-23,pc,comment,Planning Commission Public Comment Packet - Union Pier Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232023-8161,
+2023-03-23,pc,agenda,Planning Commission Agenda - Union Pier Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232023-8131,pc/2023-03-23-agenda-8131.txt
+2023-03-21,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03212023-8169,bzaz/2023-03-21-results-8169.txt
+2023-03-21,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03212023-8144,
+2023-03-21,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03212023-8157,
+2023-03-21,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03212023-8142,
+2023-03-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152023-8150,
+2023-03-15,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03152023-8103,pc/2023-03-15-minutes-8103.txt
+2023-03-15,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152023-8135,
+2023-03-15,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152023-8145,
+2023-03-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152023-8103,
+2023-03-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142023-8128,council/2023-03-14-minutes-8128.txt
+2023-03-14,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03142023-8123,council/2023-03-14-minutes-8123.txt
+2023-03-14,council,agenda,City Council Agenda Item M-4 - Amended Rules of Order,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03142023-8134,
+2023-03-14,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03142023-8128,
+2023-03-14,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03142023-8123,
+2023-03-13,council,minutes,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03132023-8124,council/2023-03-13-minutes-8124.txt
+2023-03-13,council,agenda,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03132023-8124,
+2023-03-07,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072023-8143,bzaz/2023-03-07-results-8143.txt
+2023-03-07,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072023-8099,
+2023-03-07,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072023-8117,
+2023-03-07,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072023-8097,
+2023-03-01,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012023-8257,bzasd/2023-03-01-results-8257.txt
+2023-03-01,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012023-8083,
+2023-03-01,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012023-8100,
+2023-03-01,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012023-8082,
+2023-02-28,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02282023-8088,council/2023-02-28-minutes-8088.txt
+2023-02-28,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02282023-8085,
+2023-02-28,council,agenda,Proclamation recognizing Thuane Fielding (City Council Agenda Item D-2),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02282023-8098,
+2023-02-28,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02282023-8088,
+2023-02-28,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02282023-8085,
+2023-02-27,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02272023-8087,council/2023-02-27-minutes-8087.txt
+2023-02-27,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02272023-8087,
+2023-02-21,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8058,
+2023-02-21,council,agenda,City Council Workshop Agenda - Parks and Recreation Master Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8074,
+2023-02-21,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8094,bzaz/2023-02-21-results-8094.txt
+2023-02-21,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8064,
+2023-02-21,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8075,
+2023-02-21,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02212023-8061,
+2023-02-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152023-8067,
+2023-02-15,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02152023-8030,pc/2023-02-15-minutes-8030.txt
+2023-02-15,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152023-8062,
+2023-02-15,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152023-8030,
+2023-02-14,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142023-8046,council/2023-02-14-minutes-8046.txt
+2023-02-14,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02142023-8045,council/2023-02-14-minutes-8045.txt
+2023-02-14,council,agenda,City Council Agenda Item M-1 - Rules of Order,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02142023-8060,
+2023-02-14,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02142023-8046,
+2023-02-14,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02142023-8045,
+2023-02-13,council,minutes,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02132023-8049,council/2023-02-13-minutes-8049.txt
+2023-02-13,council,agenda,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02132023-8049,
+2023-02-07,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072023-8057,bzaz/2023-02-07-results-8057.txt
+2023-02-07,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072023-8028,
+2023-02-07,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072023-8039,
+2023-02-07,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072023-8013,
+2023-02-01,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012023-8080,bzasd/2023-02-01-results-8080.txt
+2023-02-01,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012023-8017,
+2023-02-01,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012023-8027,
+2023-02-01,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012023-8016,
+2023-01-24,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242023-8000,council/2023-01-24-minutes-8000.txt
+2023-01-24,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242023-7997,council/2023-01-24-minutes-7997.txt
+2023-01-24,council,agenda,Resolution Reaffirming Support of the Completion of I-526,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01242023-8012,
+2023-01-24,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01242023-8000,
+2023-01-24,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01242023-7997,
+2023-01-23,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01232023-7996,council/2023-01-23-minutes-7996.txt
+2023-01-23,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01232023-7996,
+2023-01-18,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182023-8002,
+2023-01-18,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01182023-7963,pc/2023-01-18-minutes-7963.txt
+2023-01-18,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182023-7989,
+2023-01-18,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182023-7993,
+2023-01-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182023-7963,
+2023-01-17,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01172023-8007,bzaz/2023-01-17-results-8007.txt
+2023-01-17,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01172023-7986,
+2023-01-17,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01172023-7988,
+2023-01-17,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01172023-7981,
+2023-01-10,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102023-7966,council/2023-01-10-minutes-7966.txt
+2023-01-10,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102023-7964,council/2023-01-10-minutes-7964.txt
+2023-01-10,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102023-7966,
+2023-01-10,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102023-7964,
+2023-01-09,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01092023-7965,council/2023-01-09-minutes-7965.txt
+2023-01-09,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01092023-7965,
+2023-01-04,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01042023-8011,bzasd/2023-01-04-results-8011.txt
+2023-01-04,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01042023-7957,
+2023-01-04,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01042023-7956,
+2022-12-20,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202022-7950,council/2022-12-20-minutes-7950.txt
+2022-12-20,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202022-7949,council/2022-12-20-minutes-7949.txt
+2022-12-20,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202022-7950,
+2022-12-20,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202022-7949,
+2022-12-20,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202022-7962,bzaz/2022-12-20-results-7962.txt
+2022-12-20,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202022-7944,
+2022-12-20,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202022-7934,
+2022-12-15,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152022-7951,
+2022-12-15,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152022-7913,pc/2022-12-15-minutes-7913.txt
+2022-12-15,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152022-7943,
+2022-12-15,pc,agenda,Planning Commission Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152022-7941,
+2022-12-15,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152022-7913,
+2022-12-12,pc,agenda,Planning Commission Special Informational Session,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12122022-7925,pc/2022-12-12-agenda-7925.txt
+2022-12-07,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072022-7940,bzasd/2022-12-07-results-7940.txt
+2022-12-07,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072022-7904,
+2022-12-07,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072022-7923,
+2022-12-07,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072022-7903,
+2022-12-06,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062022-7910,council/2022-12-06-minutes-7910.txt
+2022-12-06,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7910,
+2022-12-06,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7907,
+2022-12-06,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7933,bzaz/2022-12-06-results-7933.txt
+2022-12-06,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7906,
+2022-12-06,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7920,
+2022-12-06,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062022-7905,
+2022-12-05,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12052022-7908,council/2022-12-05-minutes-7908.txt
+2022-12-05,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12052022-7908,
+2022-11-28,council,agenda,City Council Workshop Agenda re: Construction of New Slab on Grade Foundations,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11282022-7893,
+2022-11-22,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222022-7886,council/2022-11-22-minutes-7886.txt
+2022-11-22,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222022-7882,council/2022-11-22-minutes-7882.txt
+2022-11-22,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11222022-7886,
+2022-11-22,council,agenda,City Council Agenda Item #E-8 (Battery Island PUD),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11222022-7883,
+2022-11-22,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11222022-7882,
+2022-11-21,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11212022-7884,council/2022-11-21-minutes-7884.txt
+2022-11-21,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11212022-7884,
+2022-11-16,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162022-7896,
+2022-11-16,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11162022-7847,pc/2022-11-16-minutes-7847.txt
+2022-11-16,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162022-7869,
+2022-11-16,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162022-7879,
+2022-11-16,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162022-7847,
+2022-11-16,council,agenda,City Council Budget Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162022-7871,
+2022-11-15,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152022-7892,bzaz/2022-11-15-results-7892.txt
+2022-11-15,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152022-7863,
+2022-11-15,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152022-7877,
+2022-11-15,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11152022-7862,
+2022-11-08,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11082022-7845,council/2022-11-08-minutes-7845.txt
+2022-11-08,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11082022-7840,council/2022-11-08-minutes-7840.txt
+2022-11-08,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11082022-7845,
+2022-11-08,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11082022-7840,
+2022-11-07,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11072022-7844,council/2022-11-07-minutes-7844.txt
+2022-11-07,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11072022-7844,
+2022-11-02,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022022-7858,bzasd/2022-11-02-results-7858.txt
+2022-11-02,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022022-7824,
+2022-11-02,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022022-7823,
+2022-11-01,council,agenda,City Council Budget Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012022-7829,
+2022-11-01,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012022-7853,bzaz/2022-11-01-results-7853.txt
+2022-11-01,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012022-7820,
+2022-11-01,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012022-7838,
+2022-11-01,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11012022-7821,
+2022-10-25,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252022-7805,council/2022-10-25-minutes-7805.txt
+2022-10-25,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252022-7802,council/2022-10-25-minutes-7802.txt
+2022-10-25,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10252022-7805,
+2022-10-25,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10252022-7802,
+2022-10-24,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10242022-7804,council/2022-10-24-minutes-7804.txt
+2022-10-24,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10242022-7804,
+2022-10-19,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192022-7817,
+2022-10-19,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10192022-7776,pc/2022-10-19-minutes-7776.txt
+2022-10-19,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192022-7794,
+2022-10-19,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192022-7801,
+2022-10-19,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192022-7776,
+2022-10-18,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182022-7808,bzaz/2022-10-18-results-7808.txt
+2022-10-18,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182022-7790,
+2022-10-18,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182022-7797,
+2022-10-18,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10182022-7788,
+2022-10-11,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112022-7774,council/2022-10-11-minutes-7774.txt
+2022-10-11,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112022-7772,council/2022-10-11-minutes-7772.txt
+2022-10-11,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10112022-7774,
+2022-10-11,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10112022-7772,
+2022-10-10,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10102022-7773,council/2022-10-10-minutes-7773.txt
+2022-10-10,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10102022-7773,
+2022-10-05,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052022-7787,bzasd/2022-10-05-results-7787.txt
+2022-10-05,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052022-7757,
+2022-10-05,bzasd,comment,BZA-SD Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052022-7764,
+2022-10-05,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052022-7756,
+2022-10-04,council,agenda,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042022-7759,
+2022-10-04,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042022-7771,bzaz/2022-10-04-results-7771.txt
+2022-10-04,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042022-7754,
+2022-10-04,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042022-7763,
+2022-10-04,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10042022-7755,
+2022-09-29,council,agenda,Emergency City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09292022-7758,
+2022-09-27,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272022-7740,council/2022-09-27-minutes-7740.txt
+2022-09-27,council,minutes,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272022-7736,
+2022-09-27,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09272022-7740,
+2022-09-27,council,agenda,Amended Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09272022-7736,
+2022-09-26,council,minutes,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09262022-7737,council/2022-09-26-minutes-7737.txt
+2022-09-26,council,agenda,Amended Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09262022-7737,
+2022-09-21,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212022-7747,
+2022-09-21,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09212022-7698,pc/2022-09-21-minutes-7698.txt
+2022-09-21,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212022-7725,
+2022-09-21,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212022-7731,
+2022-09-21,pc,agenda,Battery Island PUD Document,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212022-7813,
+2022-09-21,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212022-7698,
+2022-09-20,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202022-7733,bzaz/2022-09-20-results-7733.txt
+2022-09-20,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202022-7718,
+2022-09-20,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202022-7729,
+2022-09-20,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09202022-7717,
+2022-09-13,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132022-7703,council/2022-09-13-minutes-7703.txt
+2022-09-13,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132022-7699,council/2022-09-13-minutes-7699.txt
+2022-09-13,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09132022-7703,
+2022-09-13,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09132022-7699,
+2022-09-12,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09122022-7704,council/2022-09-12-minutes-7704.txt
+2022-09-12,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09122022-7704,
+2022-09-07,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09072022-7714,bzasd/2022-09-07-results-7714.txt
+2022-09-07,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09072022-7680,
+2022-09-07,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09072022-7679,
+2022-09-06,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062022-7696,bzaz/2022-09-06-results-7696.txt
+2022-09-06,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062022-7678,
+2022-09-06,bzaz,comment,BZA-Z Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062022-7689,
+2022-09-06,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09062022-7674,
+2022-08-17,pc,staff,Planning Commission Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172022-7664,
+2022-08-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08172022-7627,pc/2022-08-17-minutes-7627.txt
+2022-08-17,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172022-7648,
+2022-08-17,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172022-7655,
+2022-08-17,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172022-7627,
+2022-08-16,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162022-7647,council/2022-08-16-minutes-7647.txt
+2022-08-16,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162022-7644,council/2022-08-16-minutes-7644.txt
+2022-08-16,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7647,
+2022-08-16,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7644,
+2022-08-16,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7659,bzaz/2022-08-16-results-7659.txt
+2022-08-16,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7637,
+2022-08-16,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7654,
+2022-08-16,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162022-7632,
+2022-08-15,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08152022-7640,council/2022-08-15-minutes-7640.txt
+2022-08-15,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08152022-7640,
+2022-08-03,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08032022-7636,bzasd/2022-08-03-results-7636.txt
+2022-08-03,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08032022-7607,
+2022-08-03,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08032022-7577,
+2022-08-02,bzaz,results,BZA-Z Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022022-7622,bzaz/2022-08-02-results-7622.txt
+2022-08-02,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022022-7605,
+2022-08-02,bzaz,comment,BZA-Z Public Comment,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022022-7618,
+2022-08-02,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08022022-7604,
+2022-07-20,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202022-7600,
+2022-07-20,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07202022-7559,pc/2022-07-20-minutes-7559.txt
+2022-07-20,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202022-7574,
+2022-07-20,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202022-7591,
+2022-07-20,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202022-7559,
+2022-07-19,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192022-7576,council/2022-07-19-minutes-7576.txt
+2022-07-19,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192022-7573,council/2022-07-19-minutes-7573.txt
+2022-07-19,council,agenda,Committee on Ways and Means Agenda Item #18 (Memorandum of Understanding with Charleston Downtown Alliance for administration of the King Street BID),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7582,
+2022-07-19,council,agenda,Committee on Ways and Means Agenda Item #20 (OWIP Agreement with Dominion Energy),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7581,
+2022-07-19,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7576,
+2022-07-19,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7573,
+2022-07-19,bzaz,images,BZA-Z Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7571,
+2022-07-19,bzaz,comment,BZA-Z Public Comments,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7588,
+2022-07-19,bzaz,agenda,BZA-Z Agenda (Minutes),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7599,bzaz/2022-07-19-agenda-7599.txt
+2022-07-19,bzaz,agenda,BZA-Z Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192022-7564,bzaz/2022-07-19-agenda-7564.txt
+2022-07-18,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07182022-7575,council/2022-07-18-minutes-7575.txt
+2022-07-18,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07182022-7575,
+2022-07-12,council,agenda,City Council King Street Business Improvement District Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07122022-7558,
+2022-07-06,bzasd,results,BZA-SD Meeting Results,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07062022-7568,bzasd/2022-07-06-results-7568.txt
+2022-07-06,bzasd,images,BZA-SD Agenda (Image Overview),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07062022-7549,
+2022-07-06,bzasd,comment,BZA-SD Public Comments,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07062022-7555,
+2022-07-06,bzasd,agenda,BZA-SD Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07062022-7548,
+2022-06-21,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212022-7528,council/2022-06-21-minutes-7528.txt
+2022-06-21,council,minutes,Joint Committee on Recreation and Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212022-7527,council/2022-06-21-minutes-7527.txt
+2022-06-21,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06212022-7524,council/2022-06-21-minutes-7524.txt
+2022-06-21,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7528,
+2022-06-21,council,agenda,Joint Committee on Recreation and Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7527,
+2022-06-21,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7524,
+2022-06-21,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7522,
+2022-06-21,bzaz,comment,BZAZ Agenda (Public Comments),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7534,
+2022-06-21,bzaz,agenda,BZAZ Agenda (Minutes),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7537,bzaz/2022-06-21-agenda-7537.txt
+2022-06-21,bzaz,agenda,"BZAZ Agenda (""Text Only"") - ""IN PERSON""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06212022-7520,bzaz/2022-06-21-agenda-7520.txt
+2022-06-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152022-7530,
+2022-06-15,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06152022-7493,pc/2022-06-15-minutes-7493.txt
+2022-06-15,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152022-7511,
+2022-06-15,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152022-7523,
+2022-06-15,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152022-7493,
+2022-06-07,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072022-7491,
+2022-06-07,bzaz,comment,"BZAZ Agenda (""Public Comments"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072022-7501,
+2022-06-07,bzaz,agenda,"BZAZ Agenda (""Minutes"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06072022-7516,bzaz/2022-06-07-agenda-7516.txt
+2022-06-01,bzasd,results,"BZASD Agenda (""Meeting Results"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06012022-7495,bzasd/2022-06-01-results-7495.txt
+2022-06-01,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06012022-7482,
+2022-05-24,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242022-7460,council/2022-05-24-minutes-7460.txt
+2022-05-24,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242022-7457,council/2022-05-24-minutes-7457.txt
+2022-05-24,council,agenda,Draft Memorandum of Understanding with Charleston Downtown Alliance re: administration of King Street BID (Discussion Item Only - City Council Agenda Item #I-3),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05242022-7478,
+2022-05-24,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05242022-7460,
+2022-05-24,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05242022-7457,
+2022-05-23,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05232022-7458,council/2022-05-23-minutes-7458.txt
+2022-05-23,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05232022-7458,
+2022-05-18,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182022-7463,
+2022-05-18,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05182022-7426,pc/2022-05-18-minutes-7426.txt
+2022-05-18,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182022-7445,
+2022-05-18,pc,comment,Planning Commission Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182022-7456,
+2022-05-18,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182022-7426,
+2022-05-17,council,minutes,Special City Council Agenda (Public Hearing - King Street BID Objections),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05172022-7443,council/2022-05-17-minutes-7443.txt
+2022-05-17,council,agenda,Special City Council Agenda (Public Hearing - King Street BID Objections),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172022-7443,
+2022-05-17,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172022-7442,
+2022-05-17,bzaz,agenda,"BZAZ Agenda (""Minutes"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05172022-7461,bzaz/2022-05-17-agenda-7461.txt
+2022-05-10,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102022-7428,council/2022-05-10-minutes-7428.txt
+2022-05-10,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102022-7424,council/2022-05-10-minutes-7424.txt
+2022-05-10,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102022-7428,
+2022-05-10,council,agenda,"Ways and Means Agenda Item #13 -- Church Creek NFWF Renaturalization, Habitat Restoration and Flood Protection Project Construction Contract",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102022-7425,
+2022-05-10,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102022-7424,
+2022-05-09,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05092022-7427,council/2022-05-09-minutes-7427.txt
+2022-05-09,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05092022-7427,
+2022-05-04,bzasd,results,"BZASD Agenda (""Meeting Results"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05042022-7492,bzasd/2022-05-04-results-7492.txt
+2022-05-04,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05042022-7413,
+2022-05-03,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032022-7410,
+2022-05-03,bzaz,agenda,"BZAZ Agenda (""Minutes"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05032022-7436,bzaz/2022-05-03-agenda-7436.txt
+2022-04-26,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262022-7393,council/2022-04-26-minutes-7393.txt
+2022-04-26,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262022-7390,council/2022-04-26-minutes-7390.txt
+2022-04-26,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262022-7393,
+2022-04-26,council,agenda,IAAM GMP Change Order #15 Back-up Documents (Way and Means Agenda Item #6),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262022-7391,
+2022-04-26,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262022-7390,
+2022-04-25,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04252022-7392,council/2022-04-25-minutes-7392.txt
+2022-04-25,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04252022-7392,
+2022-04-20,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202022-7395,
+2022-04-20,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04202022-7361,pc/2022-04-20-minutes-7361.txt
+2022-04-20,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202022-7377,
+2022-04-20,pc,comment,Planning Commission (PC) Public Comment Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202022-7388,
+2022-04-20,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202022-7361,
+2022-04-19,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192022-7373,
+2022-04-19,bzaz,comment,"BZAZ Agenda (""Public Comment"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192022-7386,
+2022-04-19,bzaz,agenda,"BZAZ Agenda (""Minutes"") - ""Amended""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04192022-7435,bzaz/2022-04-19-agenda-7435.txt
+2022-04-12,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122022-7360,council/2022-04-12-minutes-7360.txt
+2022-04-12,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122022-7358,council/2022-04-12-minutes-7358.txt
+2022-04-12,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122022-7360,
+2022-04-12,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122022-7358,
+2022-04-11,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04112022-7359,council/2022-04-11-minutes-7359.txt
+2022-04-11,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04112022-7359,
+2022-04-06,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""IN PERSON""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062022-7387,bzasd/2022-04-06-results-7387.txt
+2022-04-06,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062022-7344,
+2022-04-06,bzasd,comment,"BZASD Agenda (""Public Comment"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062022-7352,
+2022-04-05,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04052022-7348,
+2022-04-05,bzaz,agenda,"BZAZ Agenda (""Text Only"") - ""IN PERSON"" (""MEETING CANCELLED DUE TO INCLEMENT WEATHER"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04052022-7353,bzaz/2022-04-05-agenda-7353.txt
+2022-03-22,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222022-7322,council/2022-03-22-minutes-7322.txt
+2022-03-22,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222022-7319,council/2022-03-22-minutes-7319.txt
+2022-03-22,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222022-7322,
+2022-03-22,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222022-7319,
+2022-03-21,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03212022-7321,council/2022-03-21-minutes-7321.txt
+2022-03-21,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03212022-7321,
+2022-03-16,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162022-7326,
+2022-03-16,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03162022-7283,pc/2022-03-16-minutes-7283.txt
+2022-03-16,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162022-7313,
+2022-03-16,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162022-7300,
+2022-03-16,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162022-7283,
+2022-03-15,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152022-7298,
+2022-03-15,bzaz,comment,"BZAZ Agenda (""Public Comments"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152022-7308,
+2022-03-15,bzaz,agenda,"BZAZ Agenda (""Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03152022-7325,bzaz/2022-03-15-agenda-7325.txt
+2022-03-08,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082022-7280,council/2022-03-08-minutes-7280.txt
+2022-03-08,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082022-7276,council/2022-03-08-minutes-7276.txt
+2022-03-08,council,agenda,Resolution Supporting the Citizens and Government of Ukraine,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082022-7291,
+2022-03-08,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082022-7280,
+2022-03-08,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082022-7276,
+2022-03-07,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03072022-7277,council/2022-03-07-minutes-7277.txt
+2022-03-07,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03072022-7277,
+2022-03-02,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03022022-7342,bzasd/2022-03-02-results-7342.txt
+2022-03-02,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03022022-7259,
+2022-03-01,bzaz,images,"BZAZ Agenda (""Image Overview"") updated",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012022-7254,
+2022-03-01,bzaz,comment,"BZAZ (""Public Comments"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012022-7274,
+2022-03-01,bzaz,agenda,"BZAZ Agenda (""Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03012022-7285,bzaz/2022-03-01-agenda-7285.txt
+2022-02-22,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02222022-7243,council/2022-02-22-minutes-7243.txt
+2022-02-22,council,minutes,Committee on Ways and Means Agenda 2.22.22,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02222022-7240,council/2022-02-22-minutes-7240.txt
+2022-02-22,council,minutes,Committee on Real Estate Agenda 2.22.22,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02222022-7239,council/2022-02-22-minutes-7239.txt
+2022-02-22,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02222022-7243,
+2022-02-22,council,agenda,Committee on Ways and Means Agenda 2.22.22,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02222022-7240,
+2022-02-22,council,agenda,Committee on Real Estate Agenda 2.22.22,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02222022-7239,
+2022-02-16,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162022-7242,
+2022-02-16,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02162022-7198,pc/2022-02-16-minutes-7198.txt
+2022-02-16,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162022-7234,
+2022-02-16,pc,extra,Planning Commission Meeting Slides,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162022-7222,
+2022-02-16,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162022-7198,
+2022-02-15,council,minutes,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02152022-7223,council/2022-02-15-minutes-7223.txt
+2022-02-15,council,agenda,City Council Workshop 2.15.22 -- Supporting Documents,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152022-7229,
+2022-02-15,council,agenda,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152022-7223,
+2022-02-15,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152022-7213,
+2022-02-15,bzaz,agenda,"BZAZ Agenda (""Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02152022-7253,bzaz/2022-02-15-agenda-7253.txt
+2022-02-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092022-7200,council/2022-02-09-minutes-7200.txt
+2022-02-09,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092022-7197,council/2022-02-09-minutes-7197.txt
+2022-02-09,council,agenda,Ways and Means Agenda Item 9 - ARPA Funds Transfer 2.9.22,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092022-7209,
+2022-02-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092022-7200,
+2022-02-09,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092022-7197,
+2022-02-08,council,minutes,Special City Council Agenda re: Johns Island MID Objections,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02082022-7201,council/2022-02-08-minutes-7201.txt
+2022-02-08,council,agenda,Special City Council Agenda re: Johns Island MID Objections,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02082022-7201,
+2022-02-07,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02072022-7199,council/2022-02-07-minutes-7199.txt
+2022-02-07,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02072022-7199,
+2022-02-02,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02022022-7233,bzasd/2022-02-02-results-7233.txt
+2022-02-02,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02022022-7185,
+2022-02-01,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012022-7183,
+2022-02-01,bzaz,agenda,"BZAZ Agenda (""Text Only"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012022-7260,bzaz/2022-02-01-agenda-7260.txt
+2022-02-01,bzaz,agenda,"BZAZ Agenda (""Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02012022-7202,bzaz/2022-02-01-agenda-7202.txt
+2022-01-25,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01252022-7166,council/2022-01-25-minutes-7166.txt
+2022-01-25,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01252022-7164,council/2022-01-25-minutes-7164.txt
+2022-01-25,council,agenda,Amended Ordinance - Human Affairs and Racial Reconciliation Commission,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01252022-7173,
+2022-01-25,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01252022-7166,
+2022-01-25,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01252022-7164,
+2022-01-24,council,minutes,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01242022-7165,council/2022-01-24-minutes-7165.txt
+2022-01-24,council,agenda,Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01242022-7165,
+2022-01-19,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192022-7169,
+2022-01-19,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01192022-7137,pc/2022-01-19-minutes-7137.txt
+2022-01-19,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192022-7160,
+2022-01-19,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192022-7155,
+2022-01-19,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192022-7137,
+2022-01-18,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182022-7175,bzaz/2022-01-18-results-7175.txt
+2022-01-18,bzaz,images,"BZAZ Agenda (""Image Overview"") - ""Revised""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01182022-7389,
+2022-01-11,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01112022-7135,council/2022-01-11-minutes-7135.txt
+2022-01-11,council,minutes,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01112022-7132,council/2022-01-11-minutes-7132.txt
+2022-01-11,council,agenda,City Council Agenda Item M-1 - Rules of Order (1.11.22),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112022-7138,
+2022-01-11,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112022-7135,
+2022-01-11,council,agenda,Committee on Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112022-7132,
+2022-01-10,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01102022-7134,council/2022-01-10-minutes-7134.txt
+2022-01-10,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01102022-7134,
+2022-01-05,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01052022-7163,bzasd/2022-01-05-results-7163.txt
+2022-01-05,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01052022-7118,
+2021-12-21,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12212021-7101,council/2021-12-21-minutes-7101.txt
+2021-12-21,council,minutes,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12212021-7100,
+2021-12-21,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12212021-7101,
+2021-12-21,council,agenda,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12212021-7100,
+2021-12-21,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12212021-7126,bzaz/2021-12-21-results-7126.txt
+2021-12-21,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12212021-7097,
+2021-12-21,bzaz,comment,"BZAZ Agenda (""Public Comments 12/21/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12212021-7106,
+2021-12-20,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12202021-7099,council/2021-12-20-minutes-7099.txt
+2021-12-20,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12202021-7099,
+2021-12-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152021-7102,
+2021-12-15,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12152021-7072,pc/2021-12-15-minutes-7072.txt
+2021-12-15,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152021-7098,
+2021-12-15,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152021-7095,
+2021-12-15,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12152021-7072,
+2021-12-07,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12072021-7067,council/2021-12-07-minutes-7067.txt
+2021-12-07,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12072021-7065,
+2021-12-07,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7067,
+2021-12-07,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7065,
+2021-12-07,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7054,
+2021-12-07,bzaz,comment,"BZAZ Agenda (""Public Comments - 194 Jackson Street 12/07/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7085,
+2021-12-07,bzaz,comment,"BZAZ Agenda (""Public Comments 12/07/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7084,
+2021-12-07,bzaz,agenda,"BZAZ Agenda (""Meeting Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12072021-7090,bzaz/2021-12-07-agenda-7090.txt
+2021-12-06,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_12062021-7066,council/2021-12-06-minutes-7066.txt
+2021-12-06,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12062021-7066,
+2021-12-01,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012021-7110,bzasd/2021-12-01-results-7110.txt
+2021-12-01,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_12012021-7048,
+2021-11-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11232021-7037,council/2021-11-23-minutes-7037.txt
+2021-11-23,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11232021-7036,
+2021-11-23,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11232021-7037,
+2021-11-23,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11232021-7036,
+2021-11-22,council,minutes,Joint Committee on Recreation and Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11222021-7035,council/2021-11-22-minutes-7035.txt
+2021-11-22,council,agenda,Joint Committee on Recreation and Committee on Real Estate Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11222021-7035,
+2021-11-17,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11172021-7039,
+2021-11-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11172021-6991,pc/2021-11-17-minutes-6991.txt
+2021-11-17,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11172021-7028,
+2021-11-17,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11172021-7014,
+2021-11-17,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11172021-6991,
+2021-11-16,council,agenda,City Council Budget Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162021-7015,
+2021-11-16,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162021-7010,
+2021-11-16,bzaz,comment,"BZAZ Agenda (""Public Comments 11/16/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162021-7021,
+2021-11-16,bzaz,agenda,"BZAZ Agenda (""Meeting Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11162021-7031,bzaz/2021-11-16-agenda-7031.txt
+2021-11-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11092021-6989,council/2021-11-09-minutes-6989.txt
+2021-11-09,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11092021-6987,
+2021-11-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11092021-6989,
+2021-11-09,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11092021-6987,
+2021-11-08,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_11082021-6988,council/2021-11-08-minutes-6988.txt
+2021-11-08,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11082021-6988,
+2021-11-03,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11032021-6998,bzasd/2021-11-03-results-6998.txt
+2021-11-03,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11032021-6966,
+2021-11-03,bzasd,comment,"BZASD Agenda (""Public Comment 11/03/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11032021-6981,
+2021-11-02,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022021-6964,
+2021-11-02,bzaz,comment,"BZAZ Agenda (""Public Comment 11/02/21"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022021-6982,
+2021-11-02,bzaz,agenda,"BZAZ Agenda (""Meeting Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_11022021-6984,bzaz/2021-11-02-agenda-6984.txt
+2021-10-26,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10262021-6948,council/2021-10-26-minutes-6948.txt
+2021-10-26,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10262021-6946,
+2021-10-26,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10262021-6948,
+2021-10-26,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10262021-6946,
+2021-10-25,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10252021-6945,council/2021-10-25-minutes-6945.txt
+2021-10-25,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10252021-6945,
+2021-10-21,council,agenda,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212021-6941,
+2021-10-21,council,agenda,3x3x3 Civic Design Opportunities (City Council Workshop re: Updated Coastal Flood Risk Management Study - 10.21.21),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10212021-6933,
+2021-10-20,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10202021-6949,
+2021-10-20,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10202021-6901,
+2021-10-20,pc,extra,Planning Commission Meeting Citizen Participation Packet,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10202021-6942,
+2021-10-20,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10202021-6929,
+2021-10-20,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10202021-6901,
+2021-10-19,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192021-6925,
+2021-10-19,bzaz,agenda,"BZAZ Agenda (""Meeting Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10192021-6943,bzaz/2021-10-19-agenda-6943.txt
+2021-10-12,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10122021-6900,council/2021-10-12-minutes-6900.txt
+2021-10-12,council,agenda,City Council Budget Workshop,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10122021-6918,
+2021-10-12,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10122021-6900,
+2021-10-11,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_10112021-6899,council/2021-10-11-minutes-6899.txt
+2021-10-11,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10112021-6899,
+2021-10-06,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10062021-6908,bzasd/2021-10-06-results-6908.txt
+2021-10-06,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10062021-6885,
+2021-10-05,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052021-6881,
+2021-10-05,bzaz,agenda,"BZAZ Agenda (""Meeting Minutes"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_10052021-6902,bzaz/2021-10-05-agenda-6902.txt
+2021-09-28,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09282021-6870,council/2021-09-28-minutes-6870.txt
+2021-09-28,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09282021-6869,
+2021-09-28,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09282021-6870,
+2021-09-28,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09282021-6869,
+2021-09-27,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09272021-6868,council/2021-09-27-minutes-6868.txt
+2021-09-27,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09272021-6868,
+2021-09-23,council,agenda,Joint City Council and Planning Commission Workshop Agenda re: Comprehensive Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09232021-6853,
+2021-09-21,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212021-6867,bzaz/2021-09-21-results-6867.txt
+2021-09-21,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09212021-6845,
+2021-09-15,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09152021-6859,
+2021-09-15,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09152021-6818,pc/2021-09-15-minutes-6818.txt
+2021-09-15,pc,comment,Planning Commission Meeting Public Comment Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09152021-6848,
+2021-09-15,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09152021-6840,
+2021-09-15,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09152021-6818,
+2021-09-14,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09142021-6831,council/2021-09-14-minutes-6831.txt
+2021-09-14,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09142021-6829,
+2021-09-14,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09142021-6831,
+2021-09-14,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09142021-6829,
+2021-09-13,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_09132021-6830,council/2021-09-13-minutes-6830.txt
+2021-09-13,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09132021-6830,
+2021-09-07,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09072021-6832,bzaz/2021-09-07-results-6832.txt
+2021-09-07,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09072021-6814,
+2021-09-01,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09012021-6990,bzasd/2021-09-01-results-6990.txt
+2021-09-01,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_09012021-6807,
+2021-08-18,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182021-6788,
+2021-08-18,pc,minutes,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08182021-6745,
+2021-08-18,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182021-6773,
+2021-08-18,pc,agenda,Planning Commission Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08182021-6745,
+2021-08-17,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08172021-6768,council/2021-08-17-minutes-6768.txt
+2021-08-17,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08172021-6766,
+2021-08-17,council,agenda,"Emergency Ordinance requiring face coverings (Subject to amendment of agenda; requested by Councilmember Gregorie, Councilmember Jackson, and Councilmember Sakran)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6783,
+2021-08-17,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6768,
+2021-08-17,council,agenda,Rhett's Cove PUD (City Council Agenda Item E-4 - 8.17.21),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6767,
+2021-08-17,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6766,
+2021-08-17,council,agenda,Laurel Island Development Agreement (City Council Agenda Item E-2 - 8.17.21),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6765,
+2021-08-17,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6789,bzaz/2021-08-17-results-6789.txt
+2021-08-17,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08172021-6758,
+2021-08-16,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08162021-6769,council/2021-08-16-minutes-6769.txt
+2021-08-16,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08162021-6769,
+2021-08-11,council,minutes,Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_08112021-6763,council/2021-08-11-minutes-6763.txt
+2021-08-11,council,agenda,Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08112021-6763,
+2021-08-04,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08042021-6772,bzasd/2021-08-04-results-6772.txt
+2021-08-04,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08042021-6715,
+2021-08-03,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08032021-6740,bzaz/2021-08-03-results-6740.txt
+2021-08-03,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_08032021-6713,
+2021-07-29,council,minutes,Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07292021-6710,council/2021-07-29-minutes-6710.txt
+2021-07-29,council,minutes,Special Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07292021-6709,
+2021-07-29,council,agenda,Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07292021-6710,
+2021-07-29,council,agenda,Special Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07292021-6709,
+2021-07-21,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07212021-6712,
+2021-07-21,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07212021-6645,pc/2021-07-21-minutes-6645.txt
+2021-07-21,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07212021-6678,
+2021-07-21,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07212021-6645,
+2021-07-20,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07202021-6676,council/2021-07-20-minutes-6676.txt
+2021-07-20,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07202021-6675,
+2021-07-20,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202021-6676,
+2021-07-20,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202021-6675,
+2021-07-20,council,agenda,Parks and Recreation Master Plan (City Council - 7.20.21),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202021-6674,
+2021-07-20,bzaz,results,"BZAZ Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202021-6700,bzaz/2021-07-20-results-6700.txt
+2021-07-20,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07202021-6672,
+2021-07-19,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_07192021-6677,council/2021-07-19-minutes-6677.txt
+2021-07-19,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07192021-6677,
+2021-07-07,bzasd,results,"BZASD Agenda (""Meeting Results"") - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07072021-6673,bzasd/2021-07-07-results-6673.txt
+2021-07-07,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_07072021-6644,
+2021-06-30,council,minutes,Amended Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06302021-6639,council/2021-06-30-minutes-6639.txt
+2021-06-30,council,minutes,Amended Special Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06302021-6638,council/2021-06-30-minutes-6638.txt
+2021-06-30,council,agenda,Joint City Council and Planning Commission Workshop Agenda re: Comprehensive Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06302021-6640,
+2021-06-30,council,agenda,Amended Special City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06302021-6639,
+2021-06-30,council,agenda,Amended Special Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06302021-6638,
+2021-06-23,pc,staff,Special Planning Commission (City Plan) Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06232021-6634,
+2021-06-23,pc,minutes,Special Meeting of the Planning Commission: City Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06232021-6622,
+2021-06-23,pc,agenda,Special Meeting of the Planning Commission: City Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06232021-6622,
+2021-06-16,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162021-6612,
+2021-06-16,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06162021-6572,pc/2021-06-16-minutes-6572.txt
+2021-06-16,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162021-6604,
+2021-06-16,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06162021-6572,
+2021-06-15,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06152021-6593,council/2021-06-15-minutes-6593.txt
+2021-06-15,council,minutes,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06152021-6592,council/2021-06-15-minutes-6592.txt
+2021-06-15,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152021-6593,
+2021-06-15,council,agenda,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152021-6592,
+2021-06-15,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152021-6619,bzaz/2021-06-15-results-6619.txt
+2021-06-15,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06152021-6589,
+2021-06-14,council,minutes,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06142021-6594,council/2021-06-14-minutes-6594.txt
+2021-06-14,council,agenda,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06142021-6594,
+2021-06-09,pc,staff,Special Planning Commission Meeting (City Plan) Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06092021-6596,
+2021-06-09,pc,minutes,Special Planning Commission Meeting (City Plan) Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_06092021-6596,pc/2021-06-09-minutes-6596.txt
+2021-06-09,pc,agenda,Special Meeting of the Planning Commission: City Plan *Public Hearing*,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06092021-6583,
+2021-06-02,bzasd,results,"BZASD Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06022021-6618,bzasd/2021-06-02-results-6618.txt
+2021-06-02,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06022021-6548,
+2021-06-01,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06012021-6574,bzaz/2021-06-01-results-6574.txt
+2021-06-01,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_06012021-6545,
+2021-05-26,pc,minutes,Special Planning Commission Meeting Agenda and Draft City Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05262021-6536,pc/2021-05-26-minutes-6536.txt
+2021-05-26,pc,agenda,Special Planning Commission Meeting Agenda and Draft City Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05262021-6536,
+2021-05-25,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05252021-6529,council/2021-05-25-minutes-6529.txt
+2021-05-25,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05252021-6524,council/2021-05-25-minutes-6524.txt
+2021-05-25,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05252021-6529,
+2021-05-25,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05252021-6524,
+2021-05-24,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05242021-6527,council/2021-05-24-minutes-6527.txt
+2021-05-24,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05242021-6527,
+2021-05-19,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05192021-6526,
+2021-05-19,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05192021-6483,pc/2021-05-19-minutes-6483.txt
+2021-05-19,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05192021-6515,
+2021-05-19,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05192021-6483,
+2021-05-18,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182021-6557,bzaz/2021-05-18-results-6557.txt
+2021-05-18,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182021-6511,
+2021-05-18,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05182021-6510,
+2021-05-11,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05112021-6486,council/2021-05-11-minutes-6486.txt
+2021-05-11,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05112021-6484,council/2021-05-11-minutes-6484.txt
+2021-05-11,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05112021-6486,
+2021-05-11,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05112021-6484,
+2021-05-10,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_05102021-6485,council/2021-05-10-minutes-6485.txt
+2021-05-10,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05102021-6485,
+2021-05-05,bzasd,results,"BZASD Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05052021-6546,bzasd/2021-05-05-results-6546.txt
+2021-05-05,bzasd,images,"BZASD Agenda (""Image Overview"") - (Revised)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05052021-6476,
+2021-05-04,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05042021-6556,bzaz/2021-05-04-results-6556.txt
+2021-05-04,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_05042021-6463,
+2021-04-28,bzasd,images,"BZASD Agenda (""Image Overview"") (Special Meeting)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04282021-6444,
+2021-04-28,bzasd,agenda,"BZASD Agenda (""Text Only"") - ""virtually via Zoom Webinar"" (Special Meeting)",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04282021-6516,bzasd/2021-04-28-agenda-6516.txt
+2021-04-27,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04272021-6448,council/2021-04-27-minutes-6448.txt
+2021-04-27,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04272021-6447,council/2021-04-27-minutes-6447.txt
+2021-04-27,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04272021-6448,
+2021-04-27,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04272021-6447,
+2021-04-26,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04262021-6446,council/2021-04-26-minutes-6446.txt
+2021-04-26,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04262021-6446,
+2021-04-21,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04212021-6445,
+2021-04-21,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04212021-6402,pc/2021-04-21-minutes-6402.txt
+2021-04-21,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04212021-6432,
+2021-04-21,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04212021-6402,
+2021-04-20,council,agenda,Special City Council Agenda re: redistricting and 2021 Municipal Election,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202021-6433,
+2021-04-20,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202021-6555,bzaz/2021-04-20-results-6555.txt
+2021-04-20,bzaz,images,"BZAZ Meeting (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04202021-6420,
+2021-04-13,council,minutes,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04132021-6407,council/2021-04-13-minutes-6407.txt
+2021-04-13,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04132021-6403,council/2021-04-13-minutes-6403.txt
+2021-04-13,council,agenda,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04132021-6407,
+2021-04-13,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04132021-6403,
+2021-04-12,council,minutes,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_04122021-6401,council/2021-04-12-minutes-6401.txt
+2021-04-12,council,agenda,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04122021-6401,
+2021-04-07,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04072021-6387,
+2021-04-07,bzasd,agenda,"BZASD Agenda (""Text Only"") - ""virtually via Zoom Webinar"" - (""Cancelled due to lack of a quorum"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04072021-6386,bzasd/2021-04-07-agenda-6386.txt
+2021-04-06,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062021-6554,bzaz/2021-04-06-results-6554.txt
+2021-04-06,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_04062021-6384,
+2021-03-23,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03232021-6362,council/2021-03-23-minutes-6362.txt
+2021-03-23,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03232021-6361,council/2021-03-23-minutes-6361.txt
+2021-03-23,council,agenda,Resolution in Remembrance of Councilmember Brenda Scott,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232021-6369,
+2021-03-23,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232021-6362,
+2021-03-23,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03232021-6361,
+2021-03-22,pc,minutes,Special Planning Commission Meeting Agenda (rescheduled),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222021-6344,pc/2021-03-22-minutes-6344.txt
+2021-03-22,pc,agenda,Special Planning Commission Meeting Agenda (rescheduled),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222021-6344,
+2021-03-22,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03222021-6360,council/2021-03-22-minutes-6360.txt
+2021-03-22,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03222021-6360,
+2021-03-17,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03172021-6363,
+2021-03-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03172021-6329,pc/2021-03-17-minutes-6329.txt
+2021-03-17,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03172021-6348,
+2021-03-17,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03172021-6329,
+2021-03-16,bzaz,results,"BZAZ Agenda (Meting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162021-6553,bzaz/2021-03-16-results-6553.txt
+2021-03-16,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03162021-6341,
+2021-03-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03092021-6324,council/2021-03-09-minutes-6324.txt
+2021-03-09,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03092021-6323,council/2021-03-09-minutes-6323.txt
+2021-03-09,council,agenda,(Amended) Emergency Ordinance amending Emergency Ordinance 2020-134,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03092021-6338,
+2021-03-09,council,agenda,City Council Agenda Item L-7 (Amended Code of Conduct Ordinance),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03092021-6330,
+2021-03-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03092021-6324,
+2021-03-09,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03092021-6323,
+2021-03-08,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_03082021-6322,council/2021-03-08-minutes-6322.txt
+2021-03-08,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03082021-6322,
+2021-03-03,bzasd,results,"BZASD Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03032021-6408,bzasd/2021-03-03-results-6408.txt
+2021-03-03,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03032021-6301,
+2021-03-02,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03022021-6552,bzaz/2021-03-02-results-6552.txt
+2021-03-02,bzaz,images,"BZAZ Agenda (""Image Overview"") - Revised",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_03022021-6306,
+2021-02-23,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232021-6280,council/2021-02-23-minutes-6280.txt
+2021-02-23,council,minutes,Amended Ways and Means Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02232021-6279,council/2021-02-23-minutes-6279.txt
+2021-02-23,council,agenda,MOU/License Agreement with Medical University Hospital Authority,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232021-6297,
+2021-02-23,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232021-6280,
+2021-02-23,council,agenda,Amended Ways and Means Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02232021-6279,
+2021-02-22,pc,minutes,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02222021-6284,pc/2021-02-22-minutes-6284.txt
+2021-02-22,pc,agenda,Special Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02222021-6284,
+2021-02-22,council,minutes,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02222021-6278,council/2021-02-22-minutes-6278.txt
+2021-02-22,council,agenda,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02222021-6278,
+2021-02-18,council,agenda,City Council Workshop Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02182021-6265,
+2021-02-17,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172021-6283,
+2021-02-17,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02172021-6230,pc/2021-02-17-minutes-6230.txt
+2021-02-17,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172021-6266,
+2021-02-17,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02172021-6230,
+2021-02-16,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162021-6551,bzaz/2021-02-16-results-6551.txt
+2021-02-16,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02162021-6256,
+2021-02-09,council,minutes,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6227,
+2021-02-09,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02092021-6226,council/2021-02-09-minutes-6226.txt
+2021-02-09,council,agenda,City Council Agenda Item M-1 - Coastal Flood Risk Management Study Citizen and Business Advisory Committee,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092021-6241,
+2021-02-09,council,agenda,City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092021-6227,
+2021-02-09,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02092021-6226,
+2021-02-08,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_02082021-6225,
+2021-02-08,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02082021-6225,
+2021-02-03,bzasd,results,"BZASD Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02032021-6254,bzasd/2021-02-03-results-6254.txt
+2021-02-03,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02032021-6207,
+2021-02-02,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02022021-6550,bzaz/2021-02-02-results-6550.txt
+2021-02-02,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_02022021-6203,
+2021-01-26,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6182,
+2021-01-26,council,minutes,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01262021-6180,
+2021-01-26,council,extra,Huger Street/King Street Intersection Improvements Appendix B Drawings (1.26.21 Ways and Means Agenda Item #9),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262021-6178,
+2021-01-26,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262021-6182,
+2021-01-26,council,agenda,Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262021-6180,
+2021-01-26,council,agenda,Huger Street/King Street Intersection Improvements Contract Documents (1.26.21 Ways and Means Agenda Item #9),https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01262021-6177,
+2021-01-25,council,minutes,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01252021-6181,
+2021-01-25,council,agenda,Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01252021-6181,
+2021-01-20,pc,staff,Planning Commission Meeting Report,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202021-6188,
+2021-01-20,pc,minutes,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01202021-6143,pc/2021-01-20-minutes-6143.txt
+2021-01-20,pc,agenda,Planning Commission Meeting Agenda Package,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202021-6170,
+2021-01-20,pc,agenda,Planning Commission Meeting Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01202021-6143,
+2021-01-19,bzaz,results,"BZAZ Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192021-6549,bzaz/2021-01-19-results-6549.txt
+2021-01-19,bzaz,images,"BZAZ Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01192021-6158,
+2021-01-12,council,minutes,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122021-6138,
+2021-01-12,council,minutes,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01122021-6137,
+2021-01-12,council,agenda,Amended City Council Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122021-6138,
+2021-01-12,council,agenda,Amended Ways and Means Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01122021-6137,
+2021-01-11,pc,agenda,Special Planning Commission Meeting: Charleston City Plan,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112021-6132,pc/2021-01-11-agenda-6132.txt
+2021-01-11,council,minutes,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Minutes/_01112021-6136,
+2021-01-11,council,agenda,Amended Real Estate Committee Agenda,https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01112021-6136,
+2021-01-06,bzasd,results,"BZASD Agenda (Meeting Results) - ""virtually via Zoom Webinar""",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01062021-6163,bzasd/2021-01-06-results-6163.txt
+2021-01-06,bzasd,images,"BZASD Agenda (""Image Overview"")",https://www.charleston-sc.gov/AgendaCenter/ViewFile/Agenda/_01062021-6118,
