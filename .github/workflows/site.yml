@@ -49,7 +49,7 @@ jobs:
         timeout-minutes: 60   # the City asks for 10 s between requests; new files only, so normally a few minutes
         continue-on-error: true
         env:
-          CHS_FROM: 2021   # 2013-2020 formats are added once checked
+          CHS_FROM: 2016   # 2013-2015 are added once checked
         run: tools/charleston/build.sh
       - name: Upcoming agendas and meeting videos
         timeout-minutes: 45   # a slow county service must not hold up agendas, alerts and the deploy

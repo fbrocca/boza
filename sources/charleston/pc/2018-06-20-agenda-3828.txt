@@ -1,0 +1,1120 @@
+  DEVELOPMENT GUIDELINES
+                          FOR
+
+THE MARSHES AT COOPER RIVER
+        City of Charleston, South Carolina
+
+
+
+
+                   October 13, 2014
+              Revised: December 15, 2014
+               Revised: January 11, 2015
+               Revised January 29, 2016
+                Revised: May 21, 2018
+
+
+
+
+                      Prepared for:
+
+                  Beazer Homes, LLC
+             4401 Belle Oaks Drive, Ste. 120
+                 Charleston, SC 29405
+
+        Prepared by: Christopher D. Donato, Jr. PE
+                   Project #: 7120.00
+
+          City ID – 160113-ClementsFerryRd-1
+
+
+
+
+            1250 Fairmont Avenue
+          Mount Pleasant, SC 29464
+              (843)224-4264
+           cdonato@sitecastsc.com
+
+
+
+
+                                                     0|Page
+                           TABLE OF CONTENTS
+1. DEVELOPMENT GUIDELINES
+
+   1.1.     Relationship to the Zoning Ordinance   Page 3
+   1.2.     Project Location and Description       Page 3
+   1.3.     Land Use Summary                       Page 4
+   1.4.     Zoning Districts                       Page 5
+   1.5.     Open Space                             Page 9
+   1.6.     Buffers                                Page 9
+   1.7.     Tree Summary                           Page 9
+   1.8.     Right of Ways                          Page 10
+   1.9.     Drainage Basin Analysis                Page 11
+   1.10.    Cultural Resources                     Page 11
+   1.11.    Docks                                  Page 11
+   1.12.    Model Homes                            Page 11
+   1.13.    Alternative Site Access                Page 11
+
+2. TRAFFIC STUDY
+
+3. CULTURAL RESOURCES
+
+   3.1. Brockington & Associates Report
+
+4. LETTERS OF COORDINATION
+   4.1. Charleston Water System
+
+5. APPENDIX
+   5.1. Survey with Trees
+   5.2. Master Plan
+   5.3. Trail and Open Space Plan
+   5.4. Project Location Map
+   5.5. Aerial
+
+
+
+
+                                                      1|Page
+          1
+DEVELOPMENT GUIDELINES
+
+
+
+
+                         2|Page
+1.1(A) Relationship to the Zoning Ordinance
+
+The Development Guidelines and Land Use Plan for The Marshes at Cooper River Planned Unit
+Development (PUD) District, attached hereto and made a part hereof, are part of the PUD
+conditional use Master Plan application submitted in accordance with the Zoning Ordinance of
+the City of Charleston, Article 2, Part 7 Sections 54-250, et seq. The Zoning Ordinance of the City
+of Charleston is incorporated herein by reference, except as amended herein.
+
+No person shall erect or alter any building or structure on any tract of land or use any tract of land
+within The Marshes at Cooper River PUD except in conformance with these guidelines and
+regulations. Unless modified herein, definitions of terms used in The Marshes at Cooper River
+PUD Development Guidelines shall follow definitions listed in the Zoning Ordinance of the City of
+Charleston, as amended from time to time. Administration and enforcement of the adopted The
+Marshes at Cooper River Master Plan shall follow Article 9 of the Zoning Ordinance of the City of
+Charleston.
+
+The Marshes at Cooper River PUD Master Plan was approved by Charleston City Council on
+_____________________ Ordinance Number____________________.
+
+1.1(B) Criteria for Review
+
+The design guidelines for The Marshes at Cooper River subdivision:
+   a) Are consistent with the City’s adopted comprehensive plan, and all adopted sub-areas of
+      the City;
+   b) Better achieves the goals of adopted plans allowing for the development of this property
+      due to existing grades and trees and cultural/historical value than would develop under
+      the zoning district regulations;
+   c) Is consistent with the City’s adopted master road plan;
+   d) Better protects and preserves natural and cultural resources than would development
+      under other zoning district regulations, allowing for development with reduced impact to
+      existing conditions;
+   e) Is compatible with the density and maximum building height of adjacent developed
+      neighborhoods and the zoning of adjacent undeveloped areas.
+   f) Is compatible with the existing network of public streets in adjacent neighborhoods and
+      areas;
+   g) provides adequate parking for residents and users of the PUD;
+   h) can be accommodated by existing and planned public facilities including but not limited to,
+      roads, sewer, water, schools and parks;
+   i) provides adequate public facilities, open space and recreational amenities; and
+   j) adequately provides for the continued maintenance of common areas, open space, and
+      other public facilities not dedicated to the city
+
+1.2    Project Location and Description
+
+The project site is comprised of 14 properties in Berkeley County, South Carolina. The parcel
+with tax map number (TMS) 267-00-00-005 is located within the limits of the City of Charleston
+and the remaining parcels, which are located in unincorporated Berkeley County, have the
+following TMS numbers: 267-00-00-004, 267-00-00-010, 267-00-00-049 267-00-00-050 through
+267-00-00-057, 267-00-00-069, 267-00-00-071, 267-00-00-015, 267-00-00-016 and 267-00-00-
+017.
+
+                                                                                           3|Page
+The project site consists of approximately 36.09 gross acres. The property is bounded to the
+north by the Jessen Lane commercial park, to the south by residential development along Yellow
+House Road, to the east by Clements Ferry Road and to the west by marsh and the Cooper River.
+A project location map is located in the Appendix (Appendix #5.3)
+
+1.3    Land Use Summary
+
+The purpose of the (PUD) District is to provide for the creation of a planned, integrated community
+incorporating a broad range of residential types and commercial uses serving the inhabitants of
+the district and adjacent developments. This project meets the requirements for a PUD by
+providing several different uses which are listed below:
+
+       Single Family Residential - There are two different types of residential uses in this
+       development: single family detached and single family attached (townhouses). The single
+       family detached houses will primarily favor alley-fed, rear-loaded lots, with some traditional
+       front-loaded lots. The single family attached lots will mostly be alley-fed with the
+       opportunity for on-street parking in many locations. The variety of single family home
+       types and lot configurations will attract a diversity of price points that will equally benefit
+       from a modern, amenitized neighborhood.
+
+       Commercial - The commercial component of this development will follow the General
+       Business (GB) Zoning set forth in the City of Charleston Zoning Code. The GB district is
+       intended to provide for a broad range of commercial uses and activities. It is the
+       most intensive commercial zoning district. Prohibited uses include junk and
+       salvage yards, storage yards (except for vehicles and boats), and warehouses
+       including self-storage mini-warehouses. Automotive repair shops, veterinary
+       clinics, and stables are permitted only as special exceptions subject to the approval
+       of the Board of Zoning Appeals.
+
+       Open Space – The open space for this project centers around a freshwater wetland
+       that bisects the property. This will be a great gathering place for the community
+       as it serves as the central point along the interconnected walking trail between the
+       town square and the amenity center. The concept of this system is that a resident
+       can travel from one end of the subdivision to the other without having to walk along
+       a road.
+The proposed land use is as follows:
+(All acreages are approximate and subject to change)
+
+       Gross Land Area                                                                36.09 Ac.
+
+       Critical (Salt Water) Marsh                                                    0.85 Ac.
+
+       Total Wetlands                                                                 2.10 Ac.
+
+       Maximum Dwelling Units                                                         160 DU
+
+       Net Density (High Ground Only)                                                 4.71 DU/Ac.
+
+       Net Developable Land                                                           33.99 Ac.
+
+                                                                                           4|Page
+               Land Use                   Area               Dwelling Units
+                                                               (approx.)
+           Single Family Res.
+                                        11.01 ac.                   120
+               Detached
+           Single Family Res
+                                         2.01 ac                    40
+                Attached
+           Commercial District           1.00 ac.                   NA
+           Shared Use Open
+                                         0.37 ac.                   NA
+                 Space
+
+
+
+
+1.4    Zoning Districts
+
+1.4.1a Single Family Residential Detached (Type A, B, & C Single Family)
+
+Permitted Uses:
+
+      1.   Single-family detached dwellings.
+
+      2.   Park, playground or athletic field, not operated as a business for profit, except that
+           outdoor lighting shall be permitted only as an exception where the Board of Appeals
+           shall find that the lights will not adversely impact adjacent residential areas.
+
+      3.   Non-commercial horticultural activity, including garden or greenhouse.
+
+      4.   Home occupations may be established in a dwelling unit as per the City of Charleston
+           Zoning Ordinance
+
+      5.   Signs or bulletin boards - see City of Charleston Zoning Ordinance
+
+      6.   Family day care homes subject to permitting procedures and restrictions for family
+           day care homes in single family residential districts as specified in the City of
+           Charleston Zoning Ordinance.
+
+
+      7.   Sales Office – A temporary sales office will be allowed and located in a Model Home.
+           See Section 1.12
+
+
+
+
+                                                                                      5|Page
+                                                          Minimum Lot Area Per                                      Accessory Bldgs.
+                    Setbacks for Principal
+                                                             Family Type of                                          To Residence
+                      Buildings *see note
+ Zone                                                         Dwelling Unit                                             Setback
+District                                                                                                            Required *see note
+ Area                                                                               Max.        Max.       Max.
+                                                                                   % Lot                                      From
+                        Front
+           Total
+
+
+
+
+                                   Rear
+                                           Total   Min.   Single   Two    Multi-               Height     Height    From
+                                                                                   Occup                                       Side
+                                           Side    Side   Fam.     Fam.   Fam.                 Limits      Limits   Rear
+                                                                                   for All                                    (total)
+                                                                                   Bldgs     Structures   Fences
+ SFR
+District   15’          10’        5’       6’      3’    3,000    N/A    N/A       65%         36’         6’        5’        3’
+A,B,C
+
+       *Note - Critical Line Buffer and Building Setback supersede the above
+
+                                            i. Maximum Driveway width of 12 ft within the front 10 ft of the lot
+                                           ii. Dwelling units or heated living space are allowed in accessory buildings
+                                               (i.e. Mother-in-law Suites on a shared meter with the main house.)
+                                          iii. Front-loaded garages must be setback a minimum of 10 ft from the
+                                               principal building frontage.
+                                          iv. For alley served lots, no front driveway will be permitted
+                                           v. Porches and/or stairs can encroach into the front setback up to 5 ft.
+                                          vi. Lot width shall be a minimum of 20 ft at the road right of way.
+
+       1.4.1b Single Family Residential Detached (Type C2 Single Family)
+
+       Permitted Uses:
+
+                   1.           Single-family detached dwellings.
+
+                   2.           Park, playground or athletic field, not operated as a business for profit, except that
+                                outdoor lighting shall be permitted only as an exception where the Board of Appeals
+                                shall find that the lights will not adversely impact adjacent residential areas.
+
+                   3.           Non-commercial horticultural activity, including garden or greenhouse.
+
+                   4.           Home occupations may be established in a dwelling unit as per the City of Charleston
+                                Zoning Ordinance
+
+                   5.           Signs or bulletin boards - see City of Charleston Zoning Ordinance
+
+                   6.           Family day care homes subject to permitting procedures and restrictions for family
+                                day care homes in single family residential districts as specified in the City of
+                                Charleston Zoning Ordinance.
+
+
+
+
+                                                                                                                    6|Page
+                                                    Minimum Lot Area Per                                      Accessory Bldgs.
+                   Setbacks for Principal
+                                                       Family Type of                                          To Residence
+                     Buildings *see note
+ Zone                                                   Dwelling Unit                                             Setback
+District                                                                                                      Required *see note
+ Area                                                                         Max.        Max.       Max.
+                                                                             % Lot                                      From
+                     Front
+           Total
+
+
+
+
+                             Rear
+                                     Total   Min.   Single   Two    Multi-               Height     Height    From
+                                                                             Occup                                       Side
+                                     Side    Side   Fam.     Fam.   Fam.                 Limits      Limits   Rear
+                                                                             for All                                    (total)
+                                                                             Bldgs     Structures   Fences
+ SFR
+District   15’      10’      5’       6’      3’    3,000    N/A    N/A       65%         42’         6’        5’        3’
+  C2
+
+       *Note - Critical Line Buffer and Building Setback supersede the above
+
+                                      i. Maximum Driveway width of 12 ft from the curb to the right-of-way line
+                                     ii. Dwelling units or heated living space are allowed in accessory buildings
+                                         (i.e. Mother-in-law Suites on a shared meter with the main house.)
+                                    iii. Porches and/or stairs can encroach into the front setback up to 5 ft.
+                                    iv. Lot width shall be a minimum of 20 ft at the road right of way.
+
+       1.4.2 Single Family Residential Attached
+
+       Permitted Uses:
+
+                   1. Single-family attached (townhouse) dwellings.
+
+                   2. Park, playground or athletic field, not operated as a business for profit, except that
+                   outdoor lighting shall be permitted only as an exception where the Board of Appeals shall
+                   find that the lights will not adversely impact adjacent residential areas.
+
+                   3. Non-commercial horticultural activity, including garden or greenhouse.
+
+                   4. Home occupations may be established in a dwelling unit as per the City of Charleston
+                   Zoning Ordinance
+
+                   5. Signs or bulletin boards - see City of Charleston Zoning Ordinance
+
+                   6. Family day care homes subject to permitting procedures and restrictions for family
+                   day care homes in single family residential districts as specified in the City of Charleston
+                   Zoning Ordinance.
+
+
+
+
+                                                                                                              7|Page
+                                                    Minimum Lot Area Per                                      Accessory Bldgs.
+                   Setbacks for Principal
+                                                       Family Type of                                          To Residence
+                     Buildings *see note
+ Zone                                                   Dwelling Unit                                             Setback
+District                                                                                                      Required *see note
+ Area                                                                         Max.        Max.       Max.
+                                     Total   Min.                            % Lot                                      From
+                     Front
+           Total
+
+
+
+
+                             Rear
+
+
+                                                    Single   Two    Multi-               Height     Height    From
+                                     Side    Side                            Occup                                       Side
+                                                    Fam.     Fam.   Fam.                 Limits      Limits   Rear
+                                      **      **                             for All                                    (total)
+                                                                             Bldgs     Structures   Fences
+ SFR
+District   0’        0’      0’      N/A      6’    1,300    N/A    N/A      100%         42’         6’        0’        0’
+  D
+
+       *Note - Critical Line Buffer and Building Setback supersede the above.
+       ** Side setbacks shall be from exterior units. 10 ft Setbacks from Public Rights of Way, 6 ft from
+       Property Line with adjacent buildings.
+
+                                      i. Maximum Driveway width of 12 ft within the front 10 ft of the lot
+                                     ii. Dwelling units or heated living space are allowed in accessory buildings
+                                         (i.e. Mother-in-law Suites on a shared meter with the main house.)
+                                    iii. Front-loaded garages must be setback a minimum of 10 ft from the
+                                         principal building frontage.
+                                    iv. For alley served lots, no front driveway will be permitted
+                                     v. Porches and/or stairs can encroach into the front setback up to 5 ft.
+                                    vi. Lot width shall be a minimum of 18 ft at the road right of way.
+
+       1.4.3 Commercial District
+
+       The GB district is intended to provide for a broad range of commercial uses and activities. It is the
+       most intensive commercial zoning district. Prohibited uses include junk and salvage yards,
+       storage yards (except for vehicles and boats), and warehouses including self-storage mini-
+       warehouses. Automotive repair shops, veterinary clinics, and stables are permitted only as special
+       exceptions subject to the approval of the Board of Zoning Appeals.
+
+       Permitted uses: The permitted uses are detailed in the City of Charleston Zoning Code.
+
+                                                    Minimum Lot Area Per                                      Accessory Bldgs.
+                   Setbacks for Principal
+                                                       Family Type of                                          To Residence
+                     Buildings *see note
+ Zone                                                   Dwelling Unit                                             Setback
+District                                                                                                      Required *see note
+ Area                                                                         Max.        Max.       Max.
+                                                                             % Lot                                      From
+                     Front
+           Total
+
+
+
+
+                             Rear
+
+
+
+
+                                     Total   Min.   Single   Two    Multi-               Height     Height    From
+                                                                             Occup                                       Side
+                                     Side    Side   Fam.     Fam.   Fam.                 Limits      Limits   Rear
+                                                                             for All                                    (total)
+                                                                             Bldgs     Structures   Fences
+
+  GB       NR       NR       NR      N/R     N/R     N/A     N/A    N/A       N/A         45’        N/A       N/A       N/A
+
+
+                                                                                                              8|Page
+1.5        Open Space
+
+20% of the gross project acreage must be set aside as permanent open space. Of this open
+space, 25 percent must be set aside as usable/open space. The purpose of this section is to
+describe the characteristics of open space land and uses allowed within permanent open space.
+
+By using minimum height and area requirements and variations in unit types, lots and units may
+be clustered to create additional open space within neighborhoods.
+
+Open spaces and parks designated on the Master Plan or identified during Site Plan approval
+shall be improved or conveyed as adjacent development phases are developed. Potential uses
+that may be located within individual parks are listed within this section.
+
+The developers/owner shall be responsible for the maintenance of the open space. This may be
+transferred by means of the establishment of a homeowner’s association or neighborhood regime.
+
+1.5.1 Shared Use Open Space
+
+Shared Use Open space is designed to have either an enclosed amenity center or an open air
+pavilion that can be used for event such as an oyster roast or community gathering.
+
+      1. We envision The Marshes at Cooper River to be a biking/walking community and have
+         attempted to minimize Open Space parking to consist of up to two on-street or off-street
+         parking spaces, including one designated ADA parking space. The Open Space site plan
+         will have to be approved by the City of Charleston.
+
+      2. No setbacks, buffers, minimum lot size, building occupancy are required. Critical line
+         buffer and setbacks apply.
+
+      3.   Maximum building height will be 42’ measured from the base flood elevation.
+
+
+
+
+1.5.2 Open Space Requirement
+
+A total of 7.05 acres of open space (20 percent) is required with the PUD districts, of which 1.76
+acres (25 percent) is required to be Active /Usable open space. Open space is provided is as
+follows.
+
+                 Total Upland Usable Open Space              5.53 ac.
+                      1. Usable/Active Open Space            2.56 ac. (1.76 ac. required)
+                      2. Community Amenity Open Space        0.37 ac.
+                      3. Natural Upland Open Space           2.60
+                 Wetlands/Salt Marsh                         2.10 ac
+                 Total Open Space Provided                   7.05 ac. (7.05 ac. required)
+
+
+
+
+                                                                                         9|Page
+1.6    Buffers
+
+Buffers within the PUD District shall meet or exceed requirements of the City of Charleston Zoning
+Ordinance and/or any applicable deed restrictions or agreements which ever is more stringent.
+
+Buffer areas should be preserved and protected during the construction process and existing
+vegetation should be augmented with new plant material as necessary to provide a consistent
+sense of spatial separation and effectively screen different land uses, zoning designations or
+roads visually.
+
+Landscaping should meet or exceed requirements of the City of Charleston Zoning Ordinance,
+Section 54-110. Landscape regulations apply specifically to:
+
+      1.    Street Frontage
+      2.    Parking Lots
+      3.    Buffers and Screening
+      4.    Refuse Collection Facilities
+
+Critical Line buffer to be a minimum of 25 ft plus a 10 ft building setback.
+
+All projects affected by the landscape and screening requirements shall submit a plan for review
+and approval by the Zoning Division. The plan shall be consistent with the requirements outlined
+in the City of Charleston Zoning Ordinance. Buffers are not required between the different Districts
+in the PUD.
+
+1.7    Tree Summary
+
+The trees depicted on the Master Plan (Appendix 5.2) shall adhere to Article 16 of the City of
+Charleston Zoning Ordinance.
+
+It is of utmost importance to the PUD District that significant existing vegetation be preserved
+whenever possible. All structures and other improvements should be planned in such a manner
+that existing vegetation, particularly healthy and viable Grand trees, are preserved and protected
+where possible.
+
+
+
+1.8    Right of Ways
+
+Street types as indicated on the Master Plan will be subject to review and approval during
+the Technical Review Committee (TRC) process and may be substituted with another
+listed street type from the chart below. Minor changes to the design standards below may
+be approved by staff during the TRC review of the construction drawings. Private roads
+are allowed and should meet the design standards of the similar public roads in the
+development. The site distance visibility at all exits and/or intersections will be maintained
+in accordance to the SCDOT’s Access and Roadside Management Standards manual.
+Directional and traffic signage must conform to the MUTCD standards.
+
+
+
+                                                                                        10 | P a g e
+                                                 On-                                                      Street
+                                  Travel                             Curb/Intersection   Street trees
+Street Type       R-O-W                         street       Curb                                          tree    Sidewalks
+                                  Lanes*                                   Radii           2-Sides
+                                               Parking                                                   spacing
+
+
+
+
+                                 Two-ways                                                Tree Well (1)
+Residential                                                                                                         5′ min. (1
+                  50′ min.         10' min.    7′ (1 side)   Vert.          15            or Planting    30′—50′
+ Street 1                                                                                                              side)
+                                 travel lane                                                Strip (2)
+
+
+
+                                                                                                                     5’ min.
+                                 Two-ways                                                Tree Well (1)
+Residential                                                                                                         Sidewalk
+                  50’ min.         10' min.       n/a        Vert.          15            or Planting    50’-60’
+ Street 2                                                                                                           or Trail (1
+                                 travel lane                                                Strip (2)                  side)
+                                 Two-ways                                                Tree Well (1)
+Residential
+                  35′ min.         11' min.       n/a        Vert.          15            or Planting    30′—50′        n/a
+  Road
+                                 travel lane                                                Strip (2)
+                                One-way 14′
+   Alley          20′ min.       min. travel      n/a        n/a            25′              n/a           n/a          n/a
+                                    lane
+
+                                One-way 14'                                              Tree Well (1)
+ One Way                                                                                                            5′ min. (1
+                  35' min.       min. travel   7' (1 side)   Vert.          15’           or Planting    30′—50′
+  Street                                                                                                               side)
+                                    lane                                                    Strip (2)
+
+
+           -  All Travel Lanes and Parking Lanes do not include the width of the gutter.
+           -  No gates are permitted
+           -  Street lights will be required on all roads and alleys
+           -  No Parking will be permitted on any of these streets that do not provide the adequate width
+              necessary for on-street parking. The City of Charleston’s Department of Traffic and
+              Transportation has the authority to alter or restrict parking on any of these streets as necessary to
+              provide safe and efficient travel lanes and parking areas
+     (1)
+         – Tree Wells to be a minimum of 4’ by 6’
+     (2)
+         – Planting Strip to be a minimum of 4’ in width
+
+
+     1.9       Drainage Basin Analysis
+
+     The Marshes at Cooper River subdivision will be developed within the current stormwater
+     management guidelines of the City of Charleston and South Carolina Department of Health and
+     Environmental Control for water quality and quantity. Due to the existing soil types, a detention
+     waver may be necessary to meet certain storm water events in the post-developed condition.
+
+     The existing drainage patterns for this parcel drain to the existing wetlands in the center of the
+     parcels and Yellow House Creek to the northwest. The wetlands and critical area have been
+     certified by OCRM and ACOE SAC 2008-00577-2JD. The majority of the land is wooded. The
+     majority of the site does drain to the central wetland which ultimately leads to Yellow House Creek.
+     The topography has elevations ranging from approximate 4.0 to 46.0 Mean Sea Level (NAVD
+     29). The proposed project will include a drainage plan in accordance with the City requirements.
+
+                                                                                                         11 | P a g e
+The proposed drainage for the development will maintain the existing drainage pattern through a
+series of drainage boxes, pipes, swales and ponds. Conceptual stormwater management designs
+may call for the use of ponds and individual lot drainage systems to achieve adequate control of
+run-off quality. Subsequent stormwater management plans will include appropriate best
+management practices for stormwater control.
+
+1.10   Cultural Resources
+
+No cultural resources were found on this site. Please see Section 3 for Brockington & Associates
+report.
+
+1.11   Docks
+
+Community dock may be constructed as part of the Shared Use Community Open Space. A
+master dock plan will be developed that meets OCRM and City of Charleston requirements.
+
+1.12   Model Homes
+
+There will be a maximum of three Model Homes allowed in each Residential District (per Phase)
+of the development. A sales office can be located inside a model home (see section 1.4.1)
+
+1.13   Alternative Site Access
+
+ The City of Charleston is currently in discussions with one or more nearby property owners and
+ the South Carolina Department of Transportation to allow for the installation of a traffic signal
+ at the intersection of Clements Ferry Road and Heidie Lane. The construction of a traffic
+ signal, in combination with the realignment and improvement of Heidie Lane, would create an
+ alternative means of ingress/egress to The Marshes at Cooper River thereby providing a
+ potential benefit to its residents. As such, the developer/owner does not object to the City
+ of Charleston's construction of a traffic signal or the "Possibile Alternative Entrance" as
+ approximately depicted on the Master Plan in the Appendix. However, no contribution of
+ any kind, including, but not limited to, donations of land or money, revisions to these
+ Development Guidelines or updates of traffic or feasibility studies, will be solicited or required
+ from the developer/owner for the construction of these or any related improvements.
+
+
+
+
+                                                                                        12 | P a g e
+      2
+TRAFFIC STUDY
+
+
+
+
+                13 | P a g e
+                                                                                             SRS Engineering, LLC
+                                                                                                 801 Mohawk Drive
+                                                                                          West Columbia, SC 29169
+   December 15, 2014
+                                                                                                 (803) 739-2548 fax
+
+
+   Mr. Jack Daniels
+   Middle Street Partners, LLC
+   2113 Middle St., Suite 309
+   Sullivan's Island, SC 29482
+
+   RE:     Traffic Impact and Access Study
+           The Marshes at Cooper River
+           Charleston, SC
+
+
+   Dear Mr. Daniels:
+
+   As requested, SRS Engineering, LLC (SRS) has completed an assessment of the traffic impacts
+   associated with the proposed mixed-use development to be known as The Marshes at Cooper River to be
+   located along the north side of Clements Ferry Road opposite the existing SPARC campus within the
+   municipal limits of the City of Charleston, South Carolina. The following provides a summary of this
+   study’s findings:
+
+
+   PROJECT DESCRIPTION
+
+   The project site (31.5-acres) is generally located the north side of Clements Ferry Road, opposite the
+   SPARC campus, between Heidie Lane and Jessen Lane and is currently undeveloped. The project
+   proposal is to develop the project with the following uses/densities:
+
+            135 Single-Family Residences;
+            25 Residential Townhomes; and
+            an estimated 10,000 square-feet (sf) of commercial space assumed as office space.
+
+   As scheduled, this project is planned to be constructed fully and operational within approximately three
+   years. For purposes of this report, a 2017 horizon/completion year has been utilized.
+
+   There is an existing access drive for the project that connects with Clements Ferry Road that is paved for
+   approximately 50-feet and is then gated. This existing access is located approximately 250-feet east of
+   Heidie Lane and 250-feet west Jessen Lane and is offset approximately 100-feet west of the existing
+   SPARC access on the south side of Clements Ferry Road. The current plan is to utilize this existing
+   access drive for access for the project. Details regarding this access drive an additional future
+   connectivity are discussed in the Mitigation section of this report.
+
+   A general site location map is provided as Figure 1. The proposed site plan is shown in Figure 2.
+
+
+
+
+Todd E. Salvagin (803) 252-1488 ● Mike Ridgeway, P.E. (803) 252-1799 ● Matt Short, P.E. (803) 252-1599
+Mr. Jack Daniels
+December 15, 2014
+Page 2
+
+
+EXISTING CONDITIONS
+
+A comprehensive field inventory of the project study area has been conducted. The field inventory
+included a collection of geometric data, traffic volumes and traffic control within the study area. The
+following section details the current traffic conditions and includes a description of the roadway serving
+the site and traffic flow in close proximity to the project site.
+
+Study Area Roadway
+
+Clements Ferry Road (S-8-33) - is currently a two-lane divided east/west oriented roadway within the
+study area. Throughout the study area, this roadway provides one travel lane in each direction generally
+separated by a center two-way left-turn lane (TWLTL). This roadway has a posted speed limit of 45
+miles-per-hour (mph) and is under the jurisdiction of the South Carolina Department of Transportation
+(SCDOT).
+
+Traffic Volumes
+
+In order to determine the existing traffic volume flow patterns along site frontage, weekday morning
+(7:00-9:00 AM) and evening (4:00-6:00 PM) peak period count data was gathered for Clements Ferry
+Road at the point of the existing access that will be utilized for the project. It should be noted that the
+existing access is currently not servicing traffic volumes.
+
+Figure 3, located in the appendix of this report, graphically depicts the Existing AM and PM peak-hour
+traffic volumes for Clements Ferry Road fronting the site.
+
+
+FUTURE CONDITIONS
+
+Traffic analyses for future conditions have been conducted for the proposed access intersection with
+Clements Ferry Road for Future Build Conditions.
+
+Annual Growth Rate
+
+Growth in the area was investigated via a nearby SCDOT (Berkeley County) permanent count station
+(Station #269) along Clements Ferry Road as well as growth rate information utilized in recent traffic
+studies. Based on this information, a generalized 3-percent per year growth rate was developed for the
+study area.
+
+Planned Roadway Improvements
+
+Based on conversations with City/SCDOT staff, Clements Ferry Road (S-8-33) will be widened from a
+point east of Interstate 526 to SC 41 to provide two travel lanes in each direction separated by a striped
+center median treatment. This project is fully funded and is currently in the planning/design phase. It is
+scheduled to be completed by 2016 and has therefore been assumed to be complete for future year
+analyses contained within this report.
+
+Furthermore, it is understood that there are ongoing discussions regarding a potential future traffic signal
+along this segment of Clements Ferry Road although a formal plan has not been selected/approved. One
+option that has been reviewed in the past is a re-alignment of Deanna Lane such that it would intersect
+Clements Ferry Road directly opposite Wambaw Creek Road to create a formal four-legged intersection
+with the installation of traffic signal control. Another option that has been discussed is a potential signal
+Mr. Jack Daniels
+December 15, 2014
+Page 3
+
+
+at Rebellion Farms Place. Recent correspondence with SCDOT indicates that the Clements Ferry Road
+widening plans are to a point where no changes are being made.
+
+Site-Generated Traffic
+
+Traffic volumes expected to be generated by the proposed project were forecasted using the Eighth
+Edition of the ITE Trip Generation manual, as published by the Institute of Transportation Engineers.
+Land-Use Codes #210 (Single Family Residential), #230 (Residential Condominium/Townhome) and
+#710 (General Office) were used to estimate the specific site-generated traffic. Table 1 depicts the
+anticipated site-generated traffic.
+
+                                               Table 1
+                                PROJECT TRIP-GENERATION SUMMARY1
+                                      The Marshes at Cooper River
+
+                                         135 Lots                 25            10,000 sf       Total
+                                      Single-Family           Residential       General      Development
+                                                     2                      3            4
+                                       Residences             Townhomes         Office          Trips
+               Time Period                 (a)                   (b)             (c)           (a+b+c)
+
+              Weekday Daily               1,370                  190              110          1,670
+             AM Peak-Hour
+                 Enter                      26                   3                14            43
+                 Exit                       78                   14                2            94
+                 Total                     104                   17               16            137
+
+              PM Peak-Hour
+                  Enter                     87                   13                3            103
+                  Exit                      51                   6                12            69
+                  Total                    138                   19               15            172
+
+             1. ITE Trip Generation manual, Eighth Edition.
+             2. ITE Trip Generation manual - LUC 210 (Single-Family Detached Housing)
+             3. ITE Trip Generation manual - LUC 230 (Residential Condominium/Townhouse)
+             4. ITE Trip Generation manual - LUC 710 (General Office)
+
+
+As shown, the project as a whole can be expected to generate a total of 1,670 two-way vehicular trips on a
+weekday daily basis, of which a total of 137 trips (43 entering, 94 exiting) can be expected during the AM
+peak-hour. During the PM peak-hour, 172 trips (103 entering, 69 exiting) can be expected.
+
+As shown, the commercial component (office space) is a relatively small component of project trips.
+
+Distribution Pattern
+
+The directional distribution of site-generated traffic on the study area roadways has been based on an
+evaluation of existing travel patterns within the study area and the proximity of the project to I 526. The
+distribution pattern utilized for this project is shown in Table 2.
+Mr. Jack Daniels
+December 15, 2014
+Page 4
+
+
+
+
+                                                     Table 2
+                                          TRIP DISTRIBUTION PATTERN
+                                            The Marshes at Cooper River
+
+                                                                                        AM & PM
+                                                                                       PEAK-HOUR
+
+                Roadway                                      Direction To/From          Enter/Exit
+
+                Clements Ferry Road                        East (toward SC 41)             25
+                                                        West (toward Interstate 526)       75
+
+                                                                     Total                 100
+
+                Note: Based on the existing and projected future traffic patterns.
+
+
+This distribution pattern has been applied to the site-generated traffic volumes from Table 1 to develop
+the site-generated specific volumes for the study area intersections illustrated in Figure 4.
+
+Build Traffic Conditions
+
+The site-generated traffic, as depicted in Figure 4, has been combined with the projected volumes for
+Clements Ferry Road for 2017 (Existing volumes grown at 3-percent annually). This results in the peak-
+hour 2017 Build traffic volumes, which are graphically depicted in Figure 5. These volumes were used as
+the basis to determine potential improvement measures needed at the proposed site access intersection.
+
+
+TRAFFIC OPERATIONS
+
+Analysis Methodology
+
+A primary result of capacity analysis is the assignment of Level-of-Service (LOS) to traffic facilities
+under various traffic flow conditions. The concept of Level-of-Service is defined as a qualitative measure
+describing operational conditions within a traffic stream and their perception by motorists and/or
+passengers. A Level-of-Service designation provides an index to the quality of traffic flow in terms of
+such factors as speed, travel time, freedom to maneuver, traffic interruptions, comfort, convenience, and
+safety.
+
+Six Levels-of-Service are defined for each type of facility (signalized and unsignalized intersections).
+They are given letter designations from A to F, with LOS A representing the best operating conditions
+and LOS F the worst.
+
+Since the Level-of-Service of a traffic facility is a function of the traffic flows placed upon it, such a
+facility may operate at a wide range of Levels-of-Service depending on the time of day, day of week, or
+period of a year.
+
+Capacity Analysis Results
+
+As part of this traffic study, capacity analyses have been performed for the site access intersection under
+Future conditions, which account for normal background growth in traffic and specific traffic related to
+the project. The results of these analyses are summarized in Table 3.
+Mr. Jack Daniels
+December 15, 2014
+Page 5
+
+
+                                                      Table 3
+                                           LEVEL-OF-SERVICE SUMMARY
+                                             The Marshes at Cooper River
+
+                                                                           Time           2017 BUILD CONDITIONS
+                                                                                                 a           b
+        Unsignalized Intersection                                         Period           Delay          LOS
+
+        Clements Ferry Road at Site Access                                  AM               19.1         C
+                                                                            PM               19.3         C
+
+        a. Delay in seconds-per-vehicle.
+        b. LOS = Level-of-Service.
+
+        GENERAL NOTES:
+
+        1. For unsignalized intersections, Delay is representative of critical movement/approach.
+
+
+As shown in Table 3, the site access intersection with Clements Ferry Road is expected to operate
+acceptably during both peak hours with the incorporation of recommended geometry and traffic control
+detailed in the next section of this report. It should be noted that this analysis assumes the widening of
+Clements Ferry Road to a four-lane divided cross-section as currently proposed.
+
+
+MITIGATION
+
+The final phase of the analysis process is to identify mitigating measures which may either minimize the
+impact of the project on the transportation system or tend to alleviate poor service levels not caused by the
+project. The following section describes measures necessary to mitigate the project’s impact.
+
+Proposed Site Access
+
+As planned, access to/from the site will be provided via a single access drive to Clements Ferry Road at
+an existing access drive that is located approximately 250-feet east of Heidie Lane and 250-feet west
+Jessen Lane. It should be noted that this access is offset approximately 100-feet west of the existing
+SPARC access on the south side of Clements Ferry Road. The proposed project access is an existing
+paved connection to Clements Ferry Road that is shown to remain in the SCDOT widening plans for
+Clements Ferry Road.
+
+Left-turns into the project will be accommodated via the center striped median within Clements Ferry
+Road, which will allow left-turns to store and minimize impacts on eastbound Clements Ferry Road
+through volumes. The volume of right-turns entering the site during peak hours (11 during AM; 26
+during PM) do not warrant a dedicated right-turn lane for westbound Clements Ferry Road.
+
+With regards to the access road approach, consideration should be given to providing two lanes exiting
+(separate left and separate right) with one lane for entrances. This will allow for right-turns exiting the
+project to maneuver around a queued left-turning vehicle. The access road approach should be placed
+under STOP sign control.
+
+Provisions for future interconnectivity to the east and west should be planned so as to allow potential
+future connectivity to a future traffic signal location along Clements Ferry Road.
+         SITE
+
+
+
+
+  N
+                          Figure 1
+            SITE LOCATION MAP
+NOT TO    The Marshes at Cooper River : Charleston, SC
+SCALE
+                Figure 2
+  PROPOSED SITE PLAN
+The Marshes at Cooper River : Charleston, SC
+                                        3
+               CULTURAL RESOURCES
+ (Full Report has been provided to the City of Charleston. The section included in
+this PUD is the results/recommendations of the report. Please contact our office if
+                              a pdf copy is desired.)
+
+
+
+
+                                                                         14 | P a g e
+           4
+LETTERS OF COORDINATION
+
+
+
+
+                          15 | P a g e
+8/28/2014
+
+Mr. Chris Donato
+Sitecast, LLC
+1250 Fairmont Avenue
+Mt. Pleasant, SC 29464
+
+Re: Water Availability to TMS #267-00-00-004, 005, 010, 049 - 057, 069 to serve 180 single family
+residential units and 10,000 sf of commercial units
+
+Dear Mr. Donato,
+
+This letter is to certify our willingness and ability to provide water to the above referenced site in Charleston
+County, South Carolina. We currently have a 30” water main in the right-of-way of Clements Ferry Rd. that
+your property may be served from. Please be advised that it may be necessary to loop the proposed mains so
+that sufficient fire flow demands are met. This review does not supplant any other review as required by
+governing authorities and municipalities. It will of course be a developer responsibility to ensure there are
+adequate pressures and quantities on this line to serve this site with domestic water/fire flow and not
+negatively impact the existing developments. Please be advised any extensions or modification to the
+infrastructure as well as any additional fire protection will be a developer expense. All fees and costs
+associated with providing water service to this site will be a developer expense. This letter does not reserve
+capacity in the Charleston Water System infrastructure and it is incumbent upon the developer or his agent to
+confirm the availability herein granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+
+                             This is an "uncontrolled" copy of a controlled document.
+8/28/2014
+
+Mr. Chris Donato
+Sitecast, LLC
+1250 Fairmont Avenue
+Mt. Pleasant, SC 29464
+
+Re: Sewer Availability to TMS #267-00-00-004, 005, 010, 049 - 057, 069 to serve 180 single family
+residential units and 10,000 sf of ocmmercial units
+
+Dear Mr. Donato,
+
+This letter is to certify our willingness and ability to provide wastewater collection service to the above
+referenced site in Charleston County, South Carolina. Wastewater collection service to this site may be made
+available via the existing 24” force main in the right of way of Clements Ferry Rd. Any subdividing of the
+property subsequent to this correspondence will require a review process of the civil engineering plans to
+ensure compliance with the Charleston Water System minimum standards. Please be advised that it is the
+policy of Charleston Water System that the proposed gravity sewer mains be designed and constructed at a
+depth that will allow future development to tie into the gravity mains. Any extensions and/or modifications
+to the infrastructure to serve this site will be a developer expense. Please be advised that wastewater impact
+fees, wastewater tap fees, change-in-use fees, and/or cost to extend fees will be due prior to connection of any
+Charleston Water System’s sewer system. This letter does not reserve capacity in the Charleston Water
+System infrastructure and it is incumbent upon the developer or his agent to confirm the availability herein
+granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing sewer main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+                             This is an "uncontrolled" copy of a controlled document.
+APPENDIX
+
+
+
+
+           16 | P a g e
+EXISTING SITE ADDRESS:
+2382 CLEMENTS FERRY RD.
+
+
+
+
+                          Utility Notes:
+                          1. Water will be provided to the site of the
+                          existing main along Clements Ferry Rd.
+                          2. A new pump station will be built to provide
+                          gravity sewer to the site and a new force main
+                          will tie the pump station into the existing force
+                          main along Clements Ferry Rd.
+          CITY PROJECT ID 160113-CLEMENTS FERRYRD-1
+
+
+
+
+PHASE 2
+
+
+
+
+                                                           THE MARSHES AT
+                                                            COOPER RIVER
+                                                                        TRC SUBMITTAL DATE: 5.2.16
+                                                                                            BEAZER HOMES
+                                                 PHASE 1
+
+
+
+
+                                                           OPEN SPACE
+                                                           PLAN
+
+
+                                                           SHEET       4 OF 72
+                                                               PHASE 2
+
+
+
+
+                       PHASE 1
+
+
+
+
+                                 THE MARSHES AT
+ SHEET
+          PLAN
+
+
+
+
+                                  COOPER RIVER
+                                  TRC SUBMITTAL DATE: 5.2.16
+                                   BEAZER HOMES
+          OPEN SPACE
+
+
+
+4 OF 72
+LOCATION
+MAP
+
+
+APPENDIX 5.4
+AERIAL
+PHOTOGRAPH
+
+
+APPENDIX 5.5
+

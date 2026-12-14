@@ -33,6 +33,17 @@ def load(name, default):
     return json.load(open(p)) if os.path.exists(p) else default
 
 
+OWNED = re.compile(r"[^.]*\bowned\s+by\s+(?!the\s+City\b)[^.]*(?:\.|$)", re.I)
+HONORIFIC = re.compile(r"\b(?:Mr|Mrs|Ms|Miss)\.?\s+[A-Z][A-Za-z'’-]+(?:\s+[A-Z][A-Za-z'’-]+)?")
+
+
+def scrub_names(s):
+    """Owner sentences ("This property is owned by ...") and named private individuals ("Mr. X") go."""
+    s = re.sub(r"“[^”]*(?:”|$)", "", s or "")  # quoted speech, possibly over several lines
+    s = re.sub(r"[^\n]*[A-Za-z.,!?]\s*[”\"][^\n]*", "", s)  # stray closing quotes (inch marks follow digits)
+    return HONORIFIC.sub("[name]", OWNED.sub("", s)).strip()
+
+
 def days(a, b):
     return abs((datetime.date.fromisoformat(a) - datetime.date.fromisoformat(b)).days)
 
@@ -92,7 +103,7 @@ def excerpt_and_page(url, needle, length=1600):
     chunk = chunk.replace("\f", "\n")
     # "... in Charleston County. Owner: <names>" mid-line: put the party on its own line so it is dropped
     chunk = re.sub(r"(?<=\S)[ \t]+((?:Property )?(?:Owners?|Applicants?|Appellants?)\s*:)", r"\n\1", chunk)
-    chunk = re.sub(r"\s*The\s+propert(?:y|ies)\s+(?:is|are)\s+owned\s+by[^.]*(?:\.|$)", "", chunk, flags=re.I)
+    chunk = scrub_names(chunk)
     chunk = re.sub(r"\n[^\n]*\bminutes\b[^\n]*\bPage \d+[^\n]*", "", chunk)  # running page headers
     chunk = strip_parties(chunk)
     # Keep the item and its motion, never the discussion (speakers at public comment are residents).
@@ -136,6 +147,8 @@ def main():
     global FILES
     FILES = {r["url"]: r["file"] for r in csv.DictReader(open(os.path.join(SRC, "index.csv"))) if r["file"]}
     bza, pc, council = load("bza-cases.json", []), load("pc-cases.json", []), load("council-events.json", [])
+    since = os.environ.get("CHS_FROM", "2013")  # years before this are not published (formats not yet checked)
+    bza, pc, council = ([x for x in lst if x["date"][:4] >= since] for lst in (bza, pc, council))
     parcels = load("parcels.json", {})
     texts = {}
     props = {}
@@ -265,7 +278,7 @@ def main():
             if len(c["request"]) > 700:  # long requests: stop at a sentence end
                 cut = c["request"].rfind(". ", 0, 700)
                 c["request"] = c["request"][:cut + 1 if cut > 200 else 700].rstrip() + ("" if cut > 200 else "…")
-            c["request"] = re.sub(r"\s*The\s+propert(?:y|ies)\s+(?:is|are)\s+owned\s+by[^.]*(?:\.|$)", "", c["request"], flags=re.I)
+            c["request"] = scrub_names(c["request"])
         p["cases"].sort(key=lambda c: c["date"], reverse=True)
         n = collections.Counter()
         for c in p["cases"]:
@@ -277,6 +290,7 @@ def main():
                 if t:
                     texts[e["id"]] = t
         p["date"] = p["cases"][0]["date"]
+        p["address"] = re.sub(r"\.(?=[A-Za-z])", ". ", p["address"] or "")
         if not p["address"]:
             p["address"] = f"TMS {p['tms']}"
         out.append(p)
@@ -288,6 +302,10 @@ def main():
             "events": len(evd), "first": evd[0] if evd else None, "last": evd[-1] if evd else None,
             "events_with_docs": 0, "reviewed": 0, "corrected": 0}
     json.dump({"meta": meta, "properties": out}, open(os.path.join(DATA, "properties.json"), "w"), separators=(",", ":"))
+    texts = {k: scrub_names(v) for k, v in texts.items()}
+    # transcript passages (public hearings) are not excerpted; the event still links the PDF page
+    texts = {k: v for k, v in texts.items()
+             if v and not re.search(r"\b(?:said|continued|asked|recognized)\b|\[name\]|No one asked to speak", v)}
     json.dump(texts, open(os.path.join(DATA, "minutes-text.json"), "w"), separators=(",", ":"))
     st = collections.Counter(c["status"] for c in allc)
     print(f"properties {meta['properties']} (mapped {meta['mapped']}); cases {meta['cases']}; events {meta['events']} "
