@@ -206,7 +206,7 @@ def main():
     for i, e in enumerate(sorted(council, key=lambda e: e["date"])):
         for c in pcases:
             alltms = {c["tms"], *[t for it in c["items"] for t in it.get("other_tms", [])]}
-            if set(e["tms"]) & alltms and c["items"][0]["date"] <= e["date"] and days(c["items"][-1]["date"], e["date"]) <= 548:
+            if set(e["tms"]) & alltms and (c["items"][0]["date"] <= e["date"] or days(c["items"][0]["date"], e["date"]) <= 90) and days(c["items"][-1]["date"], e["date"]) <= 548:
                 c["council"].append(e)
                 used.add(id(e))
                 break

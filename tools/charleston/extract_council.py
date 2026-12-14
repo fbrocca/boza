@@ -26,7 +26,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SRC = os.path.join(ROOT, "sources", "charleston")
 
 ORD = re.compile(r"(?:^|\n)\s*(?:(\d{4}\s*[-–—]\s*\d{1,3})\s*[-–—]?\s+)?AN ORDINANCE TO AMEND THE ZONING ORDINANCE(.{0,1600}?)CLASSIFICATION\s*\.", re.S | re.I)
-TMS10 = re.compile(r"(\d{3})-?(\d{2})-?(\d{2})-?(\d{3})")
+TMS10 = re.compile(r"(?<!\d)(\d{3})\s*-?\s*(\d{2})\s*-?\s*(\d{2})\s*-?\s*(\d{3})(?!\d)")  # numbers wrap across lines in the minutes
 READING = [
     (re.compile(r"ratified", re.I), "Ratified"),
     (re.compile(r"third reading", re.I), "Third reading"),
