@@ -120,8 +120,8 @@ def excerpt_and_page(url, needle, length=1600):
             notes = False
         kept.append(ln)
     item = "\n".join(kept).strip()
-    if seen_ord or re.search(r"\bbe\s+(?:re)?zoned\b", item, re.I):  # Council titles end "... CLASSIFICATION. <OWNER NAMES>.": stop at the classification
-        m = re.search(r"classification\s*\.", item, re.I)
+    if seen_ord or re.search(r"\bbe\s+(?:re)?zoned\b|\bannex", item, re.I):  # Council titles end "... CLASSIFICATION. <OWNER NAMES>.": stop at the classification
+        m = re.search(r"(?:classification|district\s+\d+)\s*\.", item, re.I)
         if m:
             item = item[:m.end()]
     mot = re.search(r"On a motion of [^.]*?Planning Commission[^.]*\.", t[i:i + 20000].replace("\n", " "))
@@ -206,7 +206,7 @@ def main():
     for i, e in enumerate(sorted(council, key=lambda e: e["date"])):
         for c in pcases:
             alltms = {c["tms"], *[t for it in c["items"] for t in it.get("other_tms", [])]}
-            if set(e["tms"]) & alltms and c["items"][0]["date"] <= e["date"] and days(c["items"][-1]["date"], e["date"]) <= 548:
+            if set(e["tms"]) & alltms and (c["items"][0]["date"] <= e["date"] or days(c["items"][0]["date"], e["date"]) <= 90) and days(c["items"][-1]["date"], e["date"]) <= 548:
                 c["council"].append(e)
                 used.add(id(e))
                 break
@@ -257,6 +257,14 @@ def main():
         for c in p["cases"]:  # last guard: no owner or applicant names in any request text
             c["request"] = re.sub(r"\s*\b(?:Property )?(?:Owners?|Applicants?|Appellants?|Agents?)\s*:.*?(?=\b(?:APPROVED|DENIED|DEFERRED|WITHDRAWN)\b|$)",
                                   " ", c["request"] or "", flags=re.S).strip()
+            # page headers and staff discussion that follow the request in PC minutes
+            c["request"] = re.split(r"\s*(?:City of Charleston Planning Commission|City Council minutes|\b(?:Mr|Ms|Mrs|Dr)\.\s+[A-Z][a-z]+\s+(?:explained|presented|reviewed|said|stated)|An additional public|(?:Staff|Applicant) Presentation|In Favor\s*:|Opposed\s*:|Public Comment|\bMeeting At \d|\b[A-Z][a-z]+ [A-Z][a-z]+ Said\b)",
+                                    c["request"], flags=re.I)[0]
+            c["request"] = re.sub(r"\s*Board of Zoning Appeals\s*[–-]\s*[\w ]+Agenda Page \d+|\s*AGENDA PAGE \d+", "", c["request"])
+            c["request"] = re.sub(r"\s*Planning Commission \w+ \d{1,2}, \d{4} Page \d+", "", c["request"])
+            if len(c["request"]) > 700:  # long requests: stop at a sentence end
+                cut = c["request"].rfind(". ", 0, 700)
+                c["request"] = c["request"][:cut + 1 if cut > 200 else 700].rstrip() + ("" if cut > 200 else "…")
             c["request"] = re.sub(r"\s*The\s+propert(?:y|ies)\s+(?:is|are)\s+owned\s+by[^.]*(?:\.|$)", "", c["request"], flags=re.I)
         p["cases"].sort(key=lambda c: c["date"], reverse=True)
         n = collections.Counter()
