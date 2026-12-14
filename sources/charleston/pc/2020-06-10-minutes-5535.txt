@@ -1,0 +1,495 @@
+                                      SPECIAL PLANNING COMMISSION
+                                               June 10, 2020
+
+
+A special meeting of the Planning Commission was held this date at 3:30 p.m. via Zoom Webinar.
+Notice of this meeting was sent to all local news media.
+                                                  PRESENT
+Mr. Charles Karesh, Chair, Mr. Harry Lesesne, Vice Chair, Mr. Jimmy Bailey, Jr., Ms. Erica Harrison, Dr.
+Eddie Irions, Jr., Ms. Donna Jacobs, Mrs. Angie Johnson, Ms. Sunday Lempesis and Mr. Chaun Pflug.
+CITY STAFF: Mr. Christopher Morgan, Planning Director, Mr. Philip Overcash, Senior Planner and Ms.
+Chloe Stuber, Planner, and Ana Harp, Planner 1, Jacob Lindsay, Director
+Chair Karesh explained the rules of procedure.
+Mr. Morgan said in this meeting today they will have updates and introduction to consultant teams, review
+the revised schedule for the plan and activities, and how the department was handling the plan updates
+from the staff standpoint. It will be in a public meeting format.
+     Mr. Lindsay:
+        Plan West Ashley, the Comprehensive Transportation Plan, the Dutch Dialogues, Housing for
+         Fair Charleston and the Parks and Recreation Master Plan would be incorporated into the
+         comprehensive Charleston City Plan
+        The same group of consultants who helped staff with the Dutch Dialogues would also be working
+         with staff on the City Plan; they would be giving the same methodology and same way of thinking
+         about water; it would have the true force of an adopted master plan, which was going to have
+         more staying power and influence than the recommendations from the Dutch Dialogues
+        This special meeting was to give the Commission members a chance to talk to the consultants
+         and to discuss the process with them while helping the staff to confront these challenges in a
+         way they never had before.
+Charleston City Plan Updates
+1.       Updates and introductions to consultant teams
+Mr. Morgan said there were four different consultant teams, three of which the Commissioners will meet
+with today:
+Water Impact and Land Use Analysis: Waggoner & Ball - Dale Morris, Director of Strategic Partnerships,
+The Water Institute of the Gulf; David Waggoner, Principal, Waggoner & Ball Architect/Environment; Andy
+Sternad, Architect and Urban Planner, Project Manager, Waggoner & Ball Architecture/Environment
+Mr. Waggoner:
+        There were two local parties who weren’t on the call with them but would be a part of the team –
+         Joshua Robinson of Robinson Design Engineers, and Erin Stevens of Surculus.
+        They learned after Katrina the importance of getting the base layer right (land and water being
+         the base layer) with biodiversity, the networks and transportation systems that interact above
+         that and the habitation above all of that; if you get off with respect to your relationship with land
+         and water, you create so many problems for yourself you spend the rest of your time trying to
+         bail out
+        During the Dutch Dialogues they didn’t look at Cainhoy, Daniel Island and James Island (not in a
+         design sense); they were trying to give people the best information they could about the situation
+         that exists today and what was projected to exist the next 10, 30 or 50 years; he thought they
+         could give the Commission a sound basis for planning
+Dale Morris:
+                                                                               Special Planning Commission
+                                                                                       June 10, 2020 Page 2
+
+       He worked with the Water Institute of the Gulf, a nonprofit applied technical research
+        organization based in Louisiana for over two years; Prior to that he worked for over 20 years with
+        the Netherlands Embassy, first and primarily as their senior economist, but also post-Katrina as
+        the coordinator/ director of the Dutch government’s water work in the US
+       He and Mr. Waggoner started this process on their own called the Dutch Dialogues to
+        understand the Dutch approaches to living with water and water management, and where and
+        where not they were applicable to US cities; it was important to understand that they did this
+        work in a few other places and were eventually brought to Charleston by the Charleston
+        Resilience Network, with whom he shared a panel in Virginia in 2015
+       Originally he was reluctant to do work in Charleston because he wasn’t quite sure they would be
+        able to help; as they moved through the process they found and discovered a jewel of a place
+        that was under substantial risk;
+       He was the project manager for the Dutch Dialogues last year; they established deep
+        relationships within the City and beyond with the stakeholders; that would go far to make sure
+        they ground their analysis in what people want
+       They would look at Cainhoy, Daniel Island and James Island and try to establish relationships
+        there over the next month so they could understand those landscapes better
+       This would run through the Planning staff to make sure this all moved forward; they intend to be
+        open, transparent and honest in what they do and say; if there was anything they could do from
+        their team to support the Planning Commission with answers to questions, they would work via
+        the Planning staff and they intend to be open, transparent and honest
+Andy Sternad:
+       Their role was holistic but technical; they expected to be providing objective data and some
+        objective recommendations based on land and water but they won’t be writing policies
+        themselves so the translation of that data would be up to the City and the people of Charleston
+Housing Analysis: Community Data Platforms – Anna Tap, Lead Data Scientist and Benjamin Maskell,
+Project Manager
+Mr. Maskell:
+       His background was in data science, behavioral health; worked for a couple mayoral
+        administrations in New York looking at issues of homeless and housing
+       All of the issues were intertwined and he thought the comprehensive plan was an opportunity to
+        thread all of these different topics together and generate insights that generate policy
+       Ms. Tap has extensive experience in GIS, specifically with planning efforts such as this one
+       They would like to start was a clear and compelling question; once they got past that question
+        they could develop methodologies and collect data to answer that question
+       They thought that visualizations and storytelling were key to advancing data efforts; without
+        those clear compelling tools, policy can’t be advanced and public awareness can’t be built
+        around these issues
+       Their mandate was to map the supply of housing in Charleston, the demand and also do a
+        complementary affordability analysis to determine just how many of those parcels are actually
+        affordable to people earning income in Charleston; they would be building a model to predict
+        both sale and vacation rental prices;
+       Ms. Stuber and Mr. Hemphill had been essential in connecting them to partners in Charleston
+        because they believed that data only told certain stories so that the context of community
+        partners and understanding what was actually going on the ground was crucial to everything
+        they did
+Anna Tap:
+                                                                                  Special Planning Commission
+                                                                                          June 10, 2020 Page 3
+
+       Lead data scientist for community data platforms; in all of their modeling and processes they try
+        to give the most up to date picture about what was going on; their goal would be to leverage
+        setting this data as appropriate but they also pull in data from commercial, consumer and
+        alternate data sources because they believed the City needed the best data possible to make
+        really good plans for the future
+       They have a team of machine learning specialists who were going to work to bring some of the
+        older data sets up to date for the City because that was the least of what was needed to plan for
+        the future
+In reference to the City’s recent five-year housing plan, Ms. Jacobs said she didn’t know how they were
+going to view or use the plan. She wanted to know what they considered the criteria for affordability or
+what was their normal range for affordability. While she understood there was a standard for it, she didn’t
+know if they were using that standard or if they added something to it. She also asked how they factored
+in short term rental effects on affordable housing or if that was something they assessed.
+Mr. Maskell said they recently spoke to Mrs. Geona Johnson, director of the Department of Housing and
+Urban Development, and they saw that report as being the foundation upon which they would build. They
+wanted to capitalize on everything that’s gone before it.
+In response to Ms. Jacob’s second point, he said the AMI (Average Median Income) in an area only tells
+part of the story so what other factors must they consider to accurately capture affordability?
+Transportation was a big factor as they heard from different stakeholders regarding commute times. He
+thought it was an evolving understanding of affordability. But the stakeholders interviews were pivotal to
+understanding what was happening on the ground and they wanted to be sure they interpreted their data
+correctly.
+Ms. Tap noted they sought to provide the Commissioners with the data they needed to make their
+decisions. They were going around asking people what they needed. They specifically asked about AMI
+levels, what was helpful, and did they need to go all the way to 120 to encompass workforce housing.
+They were very open minded in this stage and were talking to people to create the data the Commission
+needed.
+In reference to the short term rentals, rentals and ownership in general, part of their process was to pull in
+the current data sources, overlay that on the address data in Charleston, and develop an understanding
+about which properties were used for which type of resident or tenant. They would then highlight based
+on what they pulled in. They thought the short term rentals were regular 12 month typical rentals. They
+were reasonably confident they weren’t owner occupied and that would be part of their process in
+understanding because they talked to other communities. They developed different alternatives for how
+they wanted to create initiatives to maybe convert housing from one thing to another. They were going to
+give them as many options as possible in the data.
+Ms. Jacobs asked Ms. Tap how long did she think it took them to analyze that data and bring it to the
+Commission.
+Mr. Maskell said there were economies of scale when you did data processing so they were aiming for all
+data being completed by early July, then they could get into the modeling and analysis phase.
+Community Solutions Consulting, LLC – Asiko – Civic Communications: Community Engagement and
+Outreach – Anjene Davis, Project Co-Manager, Community Solutions Consulting, LLC; Erick Jackson,
+Community Solutions Consulting, LLC; Julie Hussey, Civic Communications; Facilitation - Thetyka
+Robinson, Project Co-Manager, Asiko
+Mr. Anjene “AJ” Davis spoke on behalf of his other team members. Some of them had to travel out of
+town and were taking on other work projects.
+Mr. Davis said they represent a contingent of three separate firms who believed in the power of
+community engagement. He and Eric Jackson founded Community Solutions Consulting, LLC last year in
+response to a need he saw in their communities for community engagement supports, especially for
+projects such as this.
+                                                                                Special Planning Commission
+                                                                                        June 10, 2020 Page 4
+
+Ms. Julie Hussey, who represents Civic Communications, was the expert on their team. She spent more
+than 20 years in successful infrastructure planning and construction projects, primarily in the Charleston
+region.
+Ms. Thetyka Robinson of the Asiko group was great with campaign managing, communication strategies,
+creative alignment with organizational approaches to engage and connect diverse communities for good.
+Mr. Davis said:
+       Their approach to community engagement was the process of involving people in the decision
+        that affects them; they had several definitions of community that they would be using in this
+        process.
+       The most common community was the community of place where people identified with a
+        defined geographic area – council district, a housing development or neighborhood.
+       They also defined community as communities of interest where people share particular
+        experiences, interests, or characteristics, such as the young people, faith based organizations or
+        groups, older populations, people with disabilities, migrant groups and community or sporting
+        groups.
+       Another group of community was the community of circumstance whose existence was based
+        on circumstances that may or may not be within their control such as homeless people, transient
+        workers, or college students, etc.; they believed that all of these individuals would make up the
+        communities that their teams would seek to engage during this project.
+       In working with the planning department, they have been able to map out some of their priority
+        groups which they would engage: one of the biggest pieces outside of the acknowledgement of
+        housing was that water and land usage would be two of the most significant talking points; it was
+        also the reach which they would try to make within this project.
+       They recognized there would probably be the need for education; there was an assumption in
+        projects such as this that the average individual or resident understood the planning process,
+        comprehensive planning and everything that came with it; they found that this wasn’t always
+        true; so their approach would be to make sure they understood exactly what their residents and
+        participants knew, and to expand on that during their engagements.
+       They recognized that with the COVID-19 situation, a traditional in-person meeting approach to
+        engagement was no longer possible; they decided to take a multi-faceted approach that would
+        include some of the traditional in person safe distanced activities, use social media, front porch
+        conversations, flyers, reach out to community stakeholders with connections in the various
+        communities they represented, as well as use some of the tools the planning department was
+        developing regarding telling the story of why the comprehensive plan was important and what it
+        would accomplish.
+Mr. Davis said the biggest piece they wanted to do in this project was to make sure that as many people
+within the city understood it, their role in it, how much their feedback and input was needed and ensure
+that from their position they do everything possible to ensure that those things happened in a timely and
+efficient manner.
+Ms. Jacobs said she served on the West Ashley Revitalization Commission when they put the Plan West
+Ashley together. They used every possible format they could use, which she thought that was critical. As
+she listened to a City Council meeting a few nights ago, two people called saying they realized they could
+never come in and speak during City Council but they were able to navigate the virtual world to do so.
+She felt having that blend was also critical.
+During Plan West Ashley, she used to hang out in a local barbershop in an African American community
+and had some pretty dynamic conversations. While she wasn’t sure there was a way to recreate that
+barbershop conversation in a virtual world, she felt their challenge would be to do a front porch or
+barbershop conversation that was an honest and listening situation. She wanted to hear his perspective
+about what he sees as a challenge to the virtual world and how to continue to make it work for them.
+                                                                                   Special Planning Commission
+                                                                                           June 10, 2020 Page 5
+
+Mr. Davis said the biggest challenge they saw was access to broadband internet and people having
+access to the platforms. Virtual meetings are great things for those who have access to the technology in
+terms of the hardware to be able to attend the meetings and the platforms to be able to participate. They
+had a team recognized that the virtual piece will be but one. With social distancing guidelines in place,
+they also recognized they couldn’t forget those who weren’t connected via the web and virtually, which
+would be some of the elderly population who they wanted to ensure they continue communications with
+them. They couldn’t to assume there would be someone within their households or neighborhood that
+might be able to have access. They were going to take the approach using virtual communication where it
+was fitting, but they also wanted to maintain that “human touch” of being able to speak to people and
+have them talk to his teams.
+In reference to the Ms. Jacob’s comment about the barbershop, he said they were looking at not just
+barbershops and beauty salons, but also grocery stores. They recognized they were going to have to be
+extremely creative in going to where the people might be to make sure they could convey that not only
+this plan was taking place but also convey the necessity of their participation and input in the plan.
+Design - Mary Mac Wilson
+Mr. Morgan said Ms. Wilson wasn’t present today. She would be assisting stand up with graphic design
+and all of the look of the plan, putting it together in a user friendly document. She was a local individual.
+She was a multidisciplinary designer and registered architect. She was interested in the relationship
+between space, graphics and branding. She won’t be appearing before Planning. They wanted to
+introduce the Commission to some of her work.
+Review revised schedule and activities
+Charleston City Plan Organizational Chart
+
+
+
+
+Mr. Morgan explained organization chart:
+       Mr. Lindsay is the direct link to the Mayor and the department director; he would be responsible
+        for the vision, strategy, political capital and final decisions related to the comprehensive plan; he
+        would be working with the Planning Commission
+       The state Enabling Act charges the Planning Commission with writing the plan; however, the
+        Planning staff would present Commission documents and ask their for comments rather than
+        having the Commission compose the plan themselves
+Plan Activities:
+                                                                              Special Planning Commission
+                                                                                      June 10, 2020 Page 6
+
+       Research and Analysis – This would be headed by Mr. Overcash, the data go to person in the
+        office, and Mr. Hemphill, who will be working with Mr. Overcash on research, analysis and several
+        other things
+       Economic Development – Eric Pohlman would be helping with the economic development
+        component of the plan and Mr. Hemphill will be his backup and assistant
+       Water – Related to land use; Waggoner and Ball would be the consultant; Mr. Lindsay would be
+        heading up direct relations with the water and land use elements; Mr. Overcash would assist him
+       Housing – Mr. Hemphill would be working directly with Community Data Platforms and compiling
+        local information; Ms. Stuber would be assisting him
+       Website – Related to the plan; to be coordinated with Mr. Hemphill and Civic Communications, as
+        would the overall outreach engagement
+       Outreach and Engagement – Ms. Stuber would be the key primary link with outreach and
+        engagement, and key primary link with Civic Communications; Ms. Stuber created the
+        organization chart
+       There would be outside assistance outside the Planning division from Business and
+        Neighborhood Services, which was a division of the Planning, Preservation and Sustainability
+        Department, and the City’s GIS Division, who will help with the mapping elements
+       Mary Mac would be the consultant on the design of the plan; Mr. Pohlman and Mr. Lindsay would
+        be the lead contacts
+       Plan Creation - Mr. Morgan and Mr. Overcash would write the plan; they would like the input from
+        the Commission; will bring before the Commission for comments and editing;
+Internal Operations:
+       Budget and Contracts– Ms. Mandi Herring
+       Logistics and Process Facilitation – Ms. Stuber would be putting together slides and working as
+        they get the engagement and outreach going
+       Media Relations – Mr. Lindsay
+City Plan Schedule
+
+
+
+
+Chair Karesh asked how often would they get updates/timetables for this process.
+                                                                                Special Planning Commission
+                                                                                        June 10, 2020 Page 7
+
+Mr. Morgan said they could set up an engagement with the Commission as regularly they would like but it
+would have to be a public meeting and until they could have in-person or social distancing meetings, it
+would have to be virtual meetings.
+Chair Karesh said he would get some input from the Commission members at the end of the meeting.
+Ms. Stuber noted they were really getting started right now so this was the beginning of the timeline. They
+were ready to launch when COVID-19 happened. So for the past couple of months they had been getting
+resituated, adjusting their timeline and plan. The revised timeline understood that staff had had a lot of
+these planning conversations looking into their complex challenges related to housing and water. They’ve
+been doing that through other planning processes. Therefore, what they wanted to do in the first stage,
+“Defining Existing Conditions and Establishing shared vision” was bring up those conversations again,
+inviting the public to help staff understand what they had heard through the other planning processes and
+conversations, and ask the public if they got something right and how do they factor this into the
+comprehensive plan being a land use document.
+Defining Existing Conditions and Establishing Shared Vision
+       Much of the first stage in July and August would be an orientation to what a comprehensive plan
+        was, what they would be doing with the City plan
+       Education- looking at the data and creating a shared understanding of the challenges and
+        opportunities that they had before them
+       There would be a lot of community conversations
+       They would be inviting third party subject matter experts to do a deeper dive into some of the
+        complex issues to help staff navigate those
+In the fall (September – October) they would move into Applying The Recommendations:
+       They would be doing a lot of data gathering, not just in quantitative data analysis that the housing
+        and water teams would be looking at, but also data of important stories from residents and
+        stakeholders
+        Going into applying recommendations, they were going into the conceptual planning phase
+        looking at what were potential solutions and creating alignment making sure that what they were
+        putting into the plan reflected the values and priorities that residents and stakeholders have
+        expressed
+Finalizing the Plan (November and December)
+       At the end of the year, presenting a draft plan to City Council, Planning Commission and
+        residents for feedback, continued discussion and review
+Ms. Stuber said this was the current proposed timeline with the understanding that something might
+happen tomorrow that would require it to be adjusted again. She felt very confident that with the
+engagement teams and other consultants they could be nimble and respond appropriately.
+Ms. Jacobs said the items under Defining Existing Conditions and Establishing Shared Vision looked
+similar to the things the West Ashley Revitalization Commission did for Plan West Ashley where the
+Commissioners were encourage to attend and be involved in listening. She asked Mrs. Stuber if that was
+what she envisioned for these items.
+Mr. Morgan said if the Commissioners wanted to be involved in many of those as possible and if there
+were other opportunities that would help them understand what was going on in the community with what
+the feelings within the community were, staff would be happy to try to work those into their schedule.
+Ms. Jacobs said she knew staff’s concern about having a quorum and having a public situation. She
+asked if they were a having stakeholders interview or civic lab that was already publically published,
+would the Commissioners be able to attend without having any quorum issues.
+                                                                                 Special Planning Commission
+                                                                                         June 10, 2020 Page 8
+
+Mr. Morgan thought that was the way it worked. He said it could be the stakeholder interviews that were
+with staff and consultants might not be always publically announced. They would have to check with City
+attorneys to see how to handle that.
+Mr. Lesesne said this was an appropriately aggressive timeline and he supported it. He said they heard a
+lot of good things from Mr. Davis and he thought this put a lot of pressure on him and his team. He
+wanted Mr. Davis to tell him he was confident he could get the public engagement they wanted from a
+wide variety of people in Charleston in this kind of timeline. He said while we’re all dealing with a world
+that we’re unfamiliar with and felt disconnected from one another, that sense is even greater in the
+community.
+Mr. Davis noted in his conversations with the Planning Department, since this was a significant election
+year, one of the concerns they brought forth to the teams was that in the October/November window they
+recognized there would probably be a lot of competition for public attention due to campaign events. Their
+teams were committed to boots on the ground and connecting with many community stakeholders early,
+including priority groups like conservationists and environmentalists, so they could ensure they touch
+everyone at least once in this process. They were very conscious of the timeline and would work diligently
+to make sure that all of the people that they could reach within the city boundaries were touched.
+Mr. Bailey felt giving the uncertainty they were dealing with they ought not be afraid to take another look
+at this timeline once they were into this process. There were a lot of people who had high hopes that they
+were going to get it right. If they made it into the September/October timeframe, and Mr. Davis and his
+teams were competing with too much noise out there, he thought they shouldn’t be afraid to step back to
+see whether or not this needed to be adjusted. He concurred with Mr. Lesesne that they should move
+forward and see if they could make it work.
+Ms. Harrison said she thought they brought it up at their first meeting, which was materials they might
+need to review, not necessarily for content but the collection of ideas and where that came from, not only
+from our community but also from outside our community, and information that they read and brought to
+the table and how we could engage that so that we’re doing this 30,000-foot degree view. The community
+engagement process and not getting lost in the noise was one of the things she liked about the City,
+which was that it’s nonpartisan. So were we going to be working on making sure issues don’t become
+partisan questions? She questioned if that was something we could try to avoid or how could we do that
+through our community engagements.
+Mr. Davis said their approach was basically to provide the facilitation for the city’s Planning Department
+and any other official to be present answer questions on behalf of residents. Going in, they would do their
+best to set the tone for what the engagement would be. He noted anyone who does engagement on a
+regular basis knows that many times you can’t account for every and all questions.
+When they talk about the noise of the political season that they might run into, they recognized that some
+people who do not understand this process might attribute it to political party. He said they would do their
+best to make sure they understood this was irrespective of the political party, that this is part of city and
+municipal growth, and this was a benefit to all regardless of party affiliation. They would make sure that in
+that process they have people understand that this was part of planning, and while City Council would
+vote on this, this was where the input of the public was the most important part. They would do their best
+within the process of engagement. He felt this wouldn’t be something hard to do because with the
+information the Planning Department was coming up with and what they intended to add to that would be
+as nonpartisan as possible. It was basically going to be information.
+Ms. Harrison asked how would the Commission be able to either bring to the table information or review
+information or even how this process was working in terms of materials that the Commission needed to
+be reviewing independently on their own as opposed to looking at a draft.
+Ms. Stuber said one of the tools they would be using and part of leading those conversations in a way
+that wasn’t partisan was starting with the data and bringing in the subjective analysis that their housing
+consultants and water consultants were going to help staff with. What they were working on in the
+meantime was trying to figure out how to operate in this new environment was compiling the information
+they already had available and figure out how they could communicate this in a way that wasn’t jargon
+heavy, relatable and easy to navigate. They started developing a story map. It integrated with the GIS
+                                                                                Special Planning Commission
+                                                                                        June 10, 2020 Page 9
+
+platform so there would be interactive maps, informational tools, and info graphics visuals. Planning staff
+would be working closely with their data analysis consultants and engagement consultants to make sure
+they were communicating everything they were learning during this process with everyone. They were
+engaging with including the Planning Commissioners so that everyone was able to feel well informed and
+that there wasn’t a knowledge gap or power dynamic between the people who know the subject and the
+people that don’t. There will be other tools. This was something the staff would be doing along the way as
+giving this information to everyone involved in the planning process.
+Ms. Jacobs noted there was a mention of a website. She wanted to know would that be an independent
+website or something within the Charleston website for Planning Commission with regard to the City Plan
+and when would that come online.
+Ms. Stuber said right now they do have a landing page on their City website but it isn’t published yet.
+They have discussed doing a stand-alone website but haven’t purchased the domain or have a
+subscribed platform at this time. This was something they would want to have live by July at the latest.
+Mr. Morgan said they would spin off their City website and do something that helped facilitate all types of
+communication at all times of the day when people have time to look at info and give them comments.
+Public Input
+Mr. Morgan said there were a few letters that were submitted. Mr. Morgan read them into the record:
+Johns Island Task Force (this letter was endorsed by the Johns Island Community Association):
+“The Johns Island Task Force is a coalition of community members, landowners and nonprofit
+organizations dedicated to promoting the welfare of the diverse and vibrant community of Johns Island by
+providing places dedicated to traditional land uses, including culture, history, agriculture, forestry and
+outdoor recreation.
+“On behalf of the members of the Johns Island Task Force I respectfully submit consideration following
+regarding City’s updated land use element comprehensive plan. We understand redevelopment and
+growth on Johns Island. However, the development must be in the right places and done smartly. To this
+end we advocate for the following:
+    1. Development that respects the fragile nature of the island and adds to its regional resiliency
+    2. Preservation of the rural character and culture of the island outside of the urban boundary
+    3. Development within the urban growth boundary that provides a sense of place
+    4. Public access to waterways and preserve landscapes
+“The current effort to update the comprehensive plan is an historic opportunity to implement key land use
+elements: the Johns Island Community Plan from 2007 and the Dutch Dialogues from last year. The
+Johns Island specific land use elements that we believe are imperative to be included the updated
+comprehensive plan and the subsequent zoning ordinances are:
+    1. Implement elevation-based zoning to ensure development occurs only where the resiliency of the
+       land can support it
+    2. Limit land disturbance so that the natural water absorption properties of the land and the flora are
+       used to minimize impact water events on surrounding lands and downstream properties
+    3. Codify the urban growth boundary (UGB) by ordinance to ensure that rural and urban Johns
+       Island can continue to coexist for generations
+    4. Prohibit annexations outside the UGB to recognize the sacrosanct nature of the UGB
+    5. Strengthen zoning to ensure development outside the UGB is restricted to rural land uses only
+    6. Provide safe and perpetual access to waterways for fishing and crabbing
+                                                                                 Special Planning Commission
+                                                                                       June 10, 2020 Page 10
+
+    7. Implement flight safety zones surrounding Charleston Executive Airport to limit development
+       thereby enhancing the safety of the community and sustainability of JZI as a vital economic
+       presence of the region
+    8. Since the typology and hydrology of the island do not follow jurisdictional lines, the City and
+       County must work together to harmonize the comprehensive plans and zoning ordinances,
+       provide island wide linkage of green spaces for walking and bicycling
+“We offer our assistance to work with staff and your consultants to help ensure the livability and resiliency
+of Johns Island. We also welcome the opportunity to work with the other Johns Island based advocacy
+groups, including Concerned Citizens of Johns Island, Johns Island Council, Johns Island Community
+Association to further our collective vision.” John Zlogar, Johns Island Task Force
+Mr. Morgan read the letter from the Preservation Society of Charleston by Kristopher King:
+” The Comprehensive Plan is the single most important document in shaping the City of Charleston’s
+future and determining the path towards a resilient, and thriving city over the next decade. Charleston
+desperately needs a vision for where we are going, and an effective plan to get us there.
+“As a city, we must ensure maximum public involvement throughout the Comprehensive Plan update
+process, which Mr. Lindsay pointed out “for Charleston, that means meeting in person,” during the City
+Council meeting on April 28. The PSC fully supports City Staff in their efforts to continue with the update
+process during this time, but remains extremely concerned about the feasibility of executing a successful
+Comprehensive Plan on such a compressed timeline. As public engagement process will not begin until
+late summer at the earliest, we believe that a February 2021 deadline will not allow the time and attention
+necessary to achieve a quality plan. The PSC urges you not allow this critical process and plan be rushed
+– which may mean pursuing a deadline extension from the State government.
+“Secondly, we feel the Planning Commission members should be engaged to a greater extent in the
+update process. The Commission Members bring the expertise and experience necessary to drive a
+thoughtful approach to the plan update, and should be meaningfully integrated into the process.
+“The Preservation Society stands ready to assist the City with the Comprehensive Plan update and looks
+forward to discussing partnership opportunities further.”
+John Zlogar of the Johns Island Task Force said he wanted to reiterate two things: 1) it was key that they
+get the elevation based zoning done as recommended by the Dutch Dialogues, limiting the disturbance of
+the land and flora 2) as an island based organization to assist staff and consultants in any way they see
+fit.
+Councilmember Jackson commented it was good to see Waggoner and Ball again and that they would be
+involved in working with the comprehensive plan. She was excited to see all of the preparations that had
+been done. She had been waiting to have these public sessions. She spoke to the Mayor, Jacob and
+Christopher as to how Council could be cheerleaders and encouragers of this process. Anything that
+Councilmembers could do, not to get in the way but work alongside, she hoped they would call on them.
+Ms. Jacobs said a comment came up about what was important to the comprehensive plan was engaging
+adjacent jurisdictions. She wanted to make sure that in that process they engaged all of the different
+jurisdictions in the process because it was important.
+In reference to Ms. Jacobs’ comments, Mr. Morgan noted they would all be key stakeholders and staff
+would be involved in all of those other jurisdictions.
+Mr. Morgan said staff received an internet comment. Susan Collins, 882 White Point Boulevard, said
+there were already too many hotels in Charleston and to consider putting in another large hotel at the
+gateway in from James Island was unnecessary. The more hotels you build, the more tourists will come
+and overrun the city. The charm of Charleston was its scale. Where does it stop?” Mr. Morgan felt she
+was referencing an item on the BAR agenda this week.
+Chair Karesh asked the Commission members how often did they want to get updated and how often
+could they get updated.
+                                                                                Special Planning Commission
+                                                                                      June 10, 2020 Page 11
+
+Mr. Lesesne assumed the Commission members would get notification of all of the public engagements
+activities. Since they were meeting monthly and given there were seven more meetings until the end of
+this process, he suggested a brief update at each meeting. It wouldn’t need to be long to let them know
+significant milestones and meetings that were upcoming that they might have otherwise missed.
+Mr. Morgan added that as they get closer to having a draft later in the year there might be a joint session
+with the Commission and City Council in reference to that draft. Since their goal was to wrap up at the
+end of the year so they would have January and February to have discussions and make revisions, there
+would be other joint sessions in those months also.
+Mrs. Johnson said if they could get as much notice as possible she could be involved as much as need
+be even if there were additional meetings. If the Commission could have a lot of notice in this weird
+environment it was helpful to have a schedule that they could stick to.
+Chair Karesh called for a motion to adjourn.
+Mr. Lesesne moved for adjournment.
+Ms. Jacobs seconded the motion.
+The meeting was unanimously adjourned at 4:59 p.m.
+
+
+Marcia L. Grant
+Administrative Assistant II
+
