@@ -1,0 +1,725 @@
+DEVELOPMENT GUIDELINES FOR
+
+SHADE TREE
+PLANNED UNIT DEVELOPMENT
+
+CITY OF CHARLESTON – JOHNS ISLAND, SOUTH CAROLINA
+CITY PROJECT ID#: 150727-MaybankHwy-1
+
+
+
+
+PREPARED FOR:
+Pulte Group, Inc.
+4000 Faber Place Dr., Suite 110
+North Charleston, South Carolina 29405
+
+PREPARED BY:
+HLA, Inc.
+29A Leinbach Drive
+Charleston, South Carolina 29407
+843-763-1166
+                      Shade Tree Planned Unit Development
+                              Table of Contents
+
+SECTION 1     RELATIONSHIP TO THE CITY ORDINANCE                1
+      1.01    Approval Date                                     1
+      1.02    Relationship to the Zoning Ordinance              1
+
+SECTION 2     INTRODUCTION AND BACKGROUND INFORMATION           1
+      2.01    Project Location                                  1
+      2.02    Total Area                                        2
+      2.03    TMS#’s/Property Owners                            2
+      2.04    Current Zoning                                    2
+      2.05    Background Information                            2
+      2.06    Development Summary                               3
+      2.07    Goals for the Project                             3
+
+SECTION 3     LAND USE                                          3
+       3.01   Area Breakdown                                    3
+       3.02   Net Density                                       4
+       3.03   Development Pods                                  4
+
+SECTION 4     ZONING CRITERIA                                   5
+       4.01   Permitted Land Uses                               5
+       4.02   Zoning Criteria per Development Pod               5
+
+SECTION 5     OPEN SPACE                                        6
+       5.01   Total Open Space Area                             6
+       5.02   Total Useable Open Space                          6
+       5.03   Conceptual Plan for Open Space                    6
+       5.04   Ownership and Maintenance of Open Space           7
+       5.05   Open Space Definition from the Zoning Ordinance   7
+
+SECTON 6      BUFFERS                                           7
+      6.01    Required Landscape Buffers                        7
+      6.02    Wetland Buffers                                   8
+      6.03    Ownership and Maintenance                         8
+
+SECTION 7     TREE SUMMARY                                      8
+       7.01   Summary of Existing Trees                         8
+       7.02   Tree Protection Standards                         8
+
+SECTION 8     RIGHT-OF-WAY                                      9
+       8.01   Road Ownership                                    9
+       8.02   Dimensions                                        9
+       8.03   Sidewalks                                         9
+       8.04   Street Lights / Street Trees                      9
+       8.05   Emergency / Public Service Access                 10
+SECTION 9      DRAINAGE BASIN ANALYSIS                               10
+       9.01    Flood Zone                                            10
+       9.02    Topography                                            10
+       9.03    Wetland Verification                                  10
+       9.04    Preliminary Stormwater Techniques                     10
+       9.05    City / SCDHEC Drainage Guideline                      10
+
+SECTION 10   TRAFFIC STUDY                                           10
+       10.01 Traffic Study                                           10
+
+SECTION 11     CULTURAL RESOURCES                                    11
+       11.01   Information Resource                                  11
+       11.02   Cultural Resource Findings                            11
+       11.03   Protection Plan                                       11
+
+SECTION 12     LETTER OF COORDINATION                                11
+
+SECTION 13     ADDITIONAL DEVELOPMENT CRITERIA                       12
+       13.01   Signage                                               12
+       13.02   Phasing                                               13
+       13.03   Street Trees                                          13
+
+
+EXHIBITS:
+       SITE LOCATION MAP
+       SITE AERIAL PLAN
+       EXISTING CONDITIONS PLAN
+       LAND USE PLAN
+       CONCEPT MASTER PLAN
+       OPEN SPACE CONCEPT PLAN
+       STREET CONCEPT PLAN
+       DRAINAGE CONCEPT PLAN
+       CONCEPT UTILITIES PLAN
+       FIRE PROTECTION PLAN
+       CULTURAL RESOURCES (Memorandum of Agreement)
+       RECORDED PLATS
+       LETTERS OF COORDINATION
+       TRAFFIC STUDY (Traffic Study finding provided under separate cover)
+                                        DEVELOPMENT GUIDELINES
+                                                     FOR
+                                                SHADE TREE
+                                       PLANNED UNIT DEVELOPMENT
+                                      JOHNS ISLAND, SOUTH CAROLINA
+                                               (July 20, 2015)
+
+  EXCEPT AS SPECIFICALLY SET FORTH BELOW, CURRENT MINIMUM PLANNED
+   UNIT DEVELOPMENT STANDARDS SET FORTH IN THE CITY OF CHARLESTON
+                   ZONING ORDINANCE SHALL CONTROL.
+
+SECTION 1         RELATIONSHIP TO THE ZONING ORDINANCE OF THE CITY OF CHARLESTON
+
+1.01     Approval Date
+         The Shade Tree PUD Master Plan was approved by Charleston City Council on
+         _____________, Ordinance Number ____________.
+
+1.02     Relationship to the Zoning Ordinance
+         The Development Guidelines and Land Use Plan for Shade Tree Planned Unit
+         Development (PUD), attached hereto and made a part hereof, are part of the PUD
+         conditional use Master Plan application submitted in accordance with the Zoning
+         Ordinance of the City of Charleston, Article 2, Part 7 Sections 54-250, et seq. The Zoning
+         Ordinance of the City of Charleston is incorporated herein by reference, except as
+         amended herein.
+
+         No person shall erect or alter any building, structure, or sign on any tract of land or use
+         any tract of land within Shade Tree PUD except in conformance with these guidelines
+         and regulations. Unless modified herein, definitions of terms used in the Shade Tree
+         PUD Development Guidelines shall follow definitions listed in the Zoning Ordinance of
+         the City of Charleston, as amended from time to time. Administration and enforcement
+         of the adopted Shade Tree PUD Master Plan shall follow article 9 of the Zoning
+         Ordinance of the City of Charleston.
+
+SECTION 2         INTRODUCTION AND BACKGROUND INFORMATION
+
+2.01     Project Location
+         Shade Tree is located on Johns Island, in the City of
+         Charleston, Charleston County, South Carolina. The project
+         will be located over sixteen (16) tracts of land situated on the
+         south side of Maybank Highway, west of River Road off of
+         Maybank Highway and Cane Slash Road. (See Location map
+         below)
+
+
+
+Shade Tree PUD Development Guidelines - July 2015                                          1
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+2.02        Total Area
+            The Site consists of 352.70 gross acres with a highland acreage of 262.211 acres and
+            90.489 acres of wetlands. There are no OCRM Critical Areas on the Site and there is one
+            dedicated use for an existing multi-family apartment community on Tract 1 (TMS #313-
+            00-00-085).
+
+2.03        TMS #’s/Property Owners
+            The properties included within the PUD have the following TMS’s:
+                 TMS #'s         Tract               Owner
+               313-00-00-085   Tract 1     Shade Tree Associates, LLC
+               278-00-00-038   Tract A     Shade Tree Partners, LLC
+               313-00-00-337   Tract 2     Shade Tree Partners, LLC
+               313-00-00-338   Tract 5     Shade Tree Partners, LLC
+               313-00-00-340   Tract 3     Shade Tree Partners, LLC
+               313-00-00-341   Tract 4     Shade Tree Partners, LLC
+               313-00-00-342   Tract 6     Shade Tree Partners, LLC
+               313-00-00-343   Tract 7     Shade Tree Partners, LLC
+               313-00-00-343   Tract 8     Shade Tree Partners, LLC
+               278-00-00-040   Tract B     Shade Tree Partners, LLC
+               278-00-00-041   Tract C-1   Shade Tree Partners, LLC
+               278-00-00-043   Tract D-1   Shade Tree Partners, LLC
+               278-00-00-044   Tract H     Shade Tree Partners, LLC
+               278-00-00-045   Tract G     Shade Tree Partners, LLC
+               278-00-00-046   Tract F     Shade Tree Partners, LLC
+               278-00-00-047   Tract E     Shade Tree Partners, LLC
+
+2.04        Current Zoning
+            All properties are currently zoned SR-1 and have an overlapping special zoning of
+            Neighborhood District (ND).
+
+2.05        Background information
+            The Shade Tree tracts are located on Johns Island in South Carolina’s Coastal Zone.
+            Previously this property was designed as a Neighborhood District development which
+            would allow for a density up to 5 Dwelling Units (DU) per net acre. An existing
+            Neighborhood Development Concept Plan was approved on September 6, 2012 that
+            allowed 1,360 DU with a density of 4.56 DU per net acres. The approved Neighborhood
+            District Concept Plan allowed for 274 dwelling units within Tracts 1 – 8. On February 14,
+            2014 the existing multi-family community received final TRC approval for 248 dwelling
+            units within the approved ND plan and guidelines. The multi-family community will be
+            open for business in 2015. This rezoning does not affect the previous approvals of the
+            developed multi-family community and the mixed-use areas within Tracts 1-8. The
+            dwelling unit allocations for Tracts 1-8 will remain the same.
+
+
+Shade Tree – PUD Guidelines                                                                         2
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+2.06        Development Summary
+            This current PUD is proposing a community for the development of single family
+            detached homes, single family attached homes, multi-family residential, mixed use
+            residential and mixed use commercial. The mixed use commercial areas will not exceed
+            30,000 total square feet.
+
+2.07        Goals for the Project
+            The development goal for this tract is to integrate single-family residential, multi-family
+            residential and commercial land use patterns with an open space system that is in
+            keeping with some of the urban growth recommendations of The City of Charleston
+            Comprehensive Plan. In addition, and above the City requirements a trail system will be
+            provided to connect the residential and mixed use areas with the open space areas of
+            the neighborhood. These neighborhood trails could provide opportunity for future
+            connection to the regional trail system that is indicated in the Johns Island Community
+            Greenway Plan.
+
+            This planned development is intended to allow flexibility in a neighborhood design that
+            is not allowed within a straight SR-1 zoning. A portion of this PUD will continue to
+            follow the Neighborhood District (ND) regulations with the remaining property
+            proposing standards intended to provide greater flexibility in protecting and retaining
+            more natural resources than the development would under a base zoning, through the
+            creative integration of more moderately sized lots and setbacks. The smaller lot size will
+            allow for more preservation of the natural resources which provide more flexibility to
+            work around the grand trees and save natural areas for the whole community to share.
+            The community will consist of tree lined streets with sidewalks and a trail system for
+            community walkability. There will be several points of entry into the community, tying
+            the community into the existing infrastructure network. This community masterplan
+            blends proposed site elements and neighborhood uses into a community concept that
+            promotes the goals of the City of Charleston and Johns Island Community Plan.
+
+SECTION 3           LAND USE
+
+3.01        Area breakdown*
+
+             Gross Acreage:                                         352.70 acres
+             Net Acreage:                                           262.21 acres
+             Jurisdictional Wetlands:                               89.36 acres*
+             Non-Jurisdictional Wetlands:                            1.13 acres*
+            *Table to be updated upon receipt of jurisdictional determination letter.
+
+
+
+
+Shade Tree – PUD Guidelines                                                                           3
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+3.02        Net Density
+
+            Allowed Net Density: The following is the Net Density per the City of Charleston,
+            Century V, 2010 Comprehensive Plan:
+
+               Comp. Plan            Net       Comp.
+                                                   Comp. Plan                  PUD           PUD Max.
+                Land Use           Acreage   Plan Max.
+                                                  Max. Dwelling                Max.        Dwelling Units
+              Designation*                    Density
+                                                   Units (DU)                 Density      (DU) Allowed
+                                                     Allowed
+               Suburban     17.528         8        140 DU**                   8             140 DU**
+             Suburban Edge 244.683         4         978 DU                   3.9             954 DU
+                        Comprehensive Plan Total:   1,118 DU                PUD Total:       1,094 DU
+
+            *The properties included within the Suburban area are Tracts 1-8 and properties included within
+            the Suburban Edge area are Tracts A-E.
+            **All dwelling unit allocations that were approved in the September 6, 2012 Neighborhood
+            District Concept Plan within the Suburban area will remain as previously approved.
+
+3.03        Development Pods
+
+            Neighborhood District (ND):
+            The area designated as a Neighborhood District (ND) will adhere to the City of
+            Charleston Zoning Ordinance Part 13 – Neighborhood District, Section 54-286 – Section
+            54-295. This district will include a mix of uses including single family residential, multi-
+            family residential, commercial and neighborhood open spaces. Density for this district is
+            based on the existing SR-1 zoning. The Neighborhood District Code for density is N-2,
+            which allows up to 5 units per acre.
+
+              Gross        Net        Maximum Dwelling        Net Density
+              Acres       Acres       Units (DU) Allowed
+              90.05       79.65               398             5 D.U. / acre
+
+            Single Family Residential District (SFR):
+            The SFR is a single-family residential district that allows for a variety of residential
+            dwelling units along with neighborhood open spaces.
+
+              Gross         Net       Maximum Dwelling        Net Density
+              Acres        Acres      Units (DU) Allowed
+             262.65       182.56              696             3.8 D.U. / acre
+
+
+
+
+Shade Tree – PUD Guidelines                                                                               4
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+SECTION 4          ZONING CRITERIA
+
+4.01        Permitted Land Uses
+            ND Land Uses: The Neighborhood District Permitted Land Uses include all principal use
+            types by right per Article 2, Part 3, Table of Permitted uses for the base zoning district of
+            the property and as properties zoned Neighborhood District as set forth in Section 54-
+            290, Land Uses.
+
+            SFR Land Uses: The SFR development areas will contain residential land uses,
+            neighborhood commercial uses, amenity centers, and open spaces. The open spaces
+            may include ponds, fields, trails and wetlands. Location of land use may be adjusted to
+            meet site concerns at staff level.
+
+4.02        Zoning Criteria per development pod
+            ND Zoning Criteria shall adhere to the current City of Charleston Zoning Ordinance per
+            Section 54-294, Urban Design Requirements.
+
+            SFR Zoning Criteria shall allow single family residential uses with the following setback,
+            height and lot occupancy requirements.
+
+                   SFR – Single Family Residential
+                   Density/Intensity and Dimensional Standards
+                   Minimum Lot Area                          4,000 square feet
+                   Minimum Lot Width                               40’ feet
+                   Minimum Lot Width for cul-de-sacs               30’ feet
+                   Minimum Lot Depth                              100’ feet
+                   Minimum Setbacks:
+                     Front                                         20 feet
+                     Side                                           5 feet
+                     Rear                                          10 feet
+                   Accessory Building Setbacks:
+                     Front                                20 feet beyond front of
+                                                             primary structure
+                     Side                                           3 feet
+                     Rear                                           3 feet
+                   Maximum Lot Occupancy                         60% of lot
+                   Maximum Height                             42’ / 3-1/2 story
+                   Minimum Parking Requirement                   2 per unit
+
+
+
+
+Shade Tree – PUD Guidelines                                                                             5
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+            Within the SFR district land buildings may be erected, altered, or used for the following
+            permitted uses:
+
+               1. One-family detached dwelling units.
+               2. Two-family attached dwelling units.
+               3. All permitted and accessory uses allowed under the current SR-1 zoning will be
+                   allowed and shall comply with applicable regulations.
+               4. Community Clubhouse and Amenities
+               5. Park, playground or athletic field not operated as a business for profit.
+               6. Accessory uses, incidental to any of the principal uses above listed, including
+                   private garages and carports (attached or not attached) to the principal building,
+                   tool sheds and similar storage facilities, gazebos, private swimming pools and the
+                   like.
+               7. Home occupations, subject to permitting procedures and restrictions for home
+                   occupations within the City of Charleston.
+               8. Temporary sales center and model homes will be allowed for marketing and/or
+                   sale associated uses.
+               9. Accessory mother-in-law/garage suites may be permitted but shall not count
+                   towards the density cap.
+               10. Accessory buildings shall adhere to existing City of Charleston Residential District
+                   ordinances.
+               11. Corner lots shall meet City of Charleston vision clearance triangle requirements.
+               12. Front yard setbacks do not apply to alleys. Side yard or rear yard setbacks apply
+                   on alleys.
+               13. Steps, open stairways, and decks may extend up to 5’ into setbacks, but in no
+                   instance can they extend into the right of way.
+               14. Maximum height of dwelling units shall be measured from the FIRM base flood
+                   elevation or finished grade, whichever is higher.
+
+SECTION 5          OPEN SPACE
+
+5.01        Total Open Space Area
+               - 352.70 Gross Acres x 20% = 70.54 Acres of Open Space Required
+                   (Minimum 20% of gross area open space required)
+
+5.02        Total Useable Open Space
+               - 70.54 Acres of Open Space x 25% = 17.63 Acres of Usable Open Space Required
+                   (Minimum 25% of total open space required)
+
+5.03        Conceptual Plan for Open Space
+            The open space shall consist of a community open space, parks, passive recreation
+            areas, walking trails, ponds, wetland areas, as well as an amenity center that includes a
+            clubhouse, recreational swimming pool and a playground area that will be created for
+
+
+Shade Tree – PUD Guidelines                                                                           6
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+            the enjoyment of all residents. All Amenities will be ADA complaint. See the Exhibits for
+            the Open Space plan.
+
+            There is a separate area off of Cane Slash Road that is made up of four (4) tracts
+            equaling 26.24 gross acres that has the potential for a City of Charleston public park.
+            This park area is to be considered as a part of this PUD’s open space. The developer will
+            dedicate this park to the City, if the City requests so, within the first 5 years following
+            approval of this ordinance.
+
+5.04        Ownership and Maintenance of Open Space
+            Open space shall be privately owned and maintained by the HOA (Home Owners
+            Association) for the use of the community. All open space created in the PUD shall be
+            for the use of all residents of the Shade Tree community.
+
+            If the separate park area off of Cane Slash Road is provided to the City of Charleston,
+            then such park will be owned and maintained by the City’s Parks Department.
+
+5.05        Open Space Definition from the Zoning Ordinance
+            (The following definitions are from the zoning ordinance and have not been altered.)
+            Section 54-120 – Definitions:
+            Open Space - Any parcel or area of land or water essentially unimproved and set aside,
+            dedicated, designated or reserved for public or private use or enjoyment, or for the use
+            and enjoyment of owners and occupants of land adjoining or neighboring such open
+            space. Open space shall not include streets, drives, off-street parking and loading areas,
+            area so located or of such size or shape to have no substantial aesthetic or recreational
+            value and any area within residential lots.
+            Section 54-256 – PUD Zoning Regulations:
+            e. Open Space - For PUD's with a net acreage greater than ten (10) acres, a minimum of
+            twenty (20) percent of the gross acreage shall remain as open space; twenty-five (25)
+            percent of the required open space shall be developed and maintained as usable open
+            space.
+
+SECTION 6          BUFFERS
+
+6.01        Required landscape buffers
+            Buffers shall follow the standards in the zoning ordinance as defined in Section 54-348 –
+            Buffer Types of the City of Charleston Zoning Ordinance, as follows:
+            (These buffer requirements have not been altered.)
+               - Where property abuts Maybank Highway a type “G” buffer (75’ wide) is
+                    required. Required plant material per 100 LF = 9 canopy trees, 12 understory
+                    trees, and 35 shrubs.
+               - Type “E” buffer is required along Cane Slash Road (50’ average/40’ minimum
+                    width). Required plant material per 100 LF = 6 canopy trees, 5 understory trees,
+                    and 20 shrubs.
+
+Shade Tree – PUD Guidelines                                                                           7
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+               -   No buffers are required where single family residential (SR-1) abuts adjacent
+                   residential zoning.
+
+6.02        Wetland Buffers
+            Wetland buffers shall be determined during the wetland fill permitting process. The
+            buffer requirements are designated by the United States Army Corps of Engineers
+            (Corps) as well as OCRM and supersede any City of Charleston requirements. Paved or
+            non-paved walking trails, six feet (6’) wide or less will be allowed within wetland buffers
+            subject to SCDHEC-OCRM & the Corps approval.
+
+6.03        Ownership and Maintenance
+            All buffer areas shall be owned and maintained by the HOA (Home Owners
+            Associations).
+
+SECTION 7          TREE SUMMARY
+
+7.01        Summary of Existing Trees
+            Please see the existing conditions plan in the exhibits section of this document for the
+            locations and size of all existing Grand Trees (as defined in the City of Charleston Zoning
+            Ordinance as any tree, 24ʺ or greater in D.B.H., excluding pine trees and sweetgum
+            trees). This PUD will be subject to the Grand Tree Ordinance, as currently defined at the
+            time of the PUD Ordinance approval for the lifespan of the development. A local
+            Certified Arborist evaluated the health and condition of all Grand Trees on the Site and a
+            report will be provided to the City of Charleston planning staff at the time of submission
+            of the construction drawings and/or variance request.
+
+7.02        Tree Protection Standards
+            Tree barricades shall be required to provide tree protection. All tree protection
+            standards as described below are from in the Zoning Ordinance, and shall control:
+            (The following standards have not been altered from the ordinance that governed at the
+            date of this PUD approval.)
+            1. For protected trees twenty-three Inches (23ʺ) or less D.B.H. protective barricades
+                shall be placed a minimum distance of ten feet (10ʹ) from the base of each protected
+                tree; and
+            2. For protected trees greater than twenty-three inches (23ʺ) D.B.H. and grand trees.
+                Protective barricades shall provide a diameter of protection around the tree equal in
+                feet to the diameter breast height of the tree (i.e., a 24ʺ diameter tree would
+                require a 24-foot diameter protective barricade).
+            Any request for removal or encroachment of a Grand Tree shall comply with the Zoning
+            Ordinance.
+
+
+
+
+Shade Tree – PUD Guidelines                                                                           8
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+SECTION 8          RIGHT-OF-WAY
+
+8.01        Road Ownership
+            The project shall be served by a publicly dedicated street system designed and
+            constructed to meet the City of Charleston standards. Access will be provided to the
+            community via entrances from Maybank Highway and Cane Slash Road, but rights-of-
+            way will extend to the adjacent property lines to allow for connectivity with future
+            developments. Site distance and visibility at all exits and/or intersections will be
+            maintained in accordance with SCDOT Access and Roadside Management Standards
+            (ARMS) Manual. Roadway and traffic signage shall conform to the Manual on Uniform
+            Traffic Control Devices (MUTCD).
+
+8.02        Dimensions
+            All main road rights-of-way shall be a minimum of 50’ and alleys to be 20’ right-of-way.
+            The public street section shall include a 22’ minimum paved section, 18” rolled curb.
+            The public alley street section shall have a 12’ minimum paved section. Parking will not
+            be permitted on streets with widths less than 27’. Parking will only be permitted on one
+            side of the street with a width of 27’. No parking will be permitted on alleys. The public
+            street system within the ND development area will be as per the City Ordinance for
+            Neighborhood District requirements. A divided street section may also be used in order
+            to preserve grand trees within the right of way. The paved section and right-of-way for
+            local single-family residential access streets may be reduced to 20 feet and 42 feet,
+            respectively, with the approval of the Zoning Administrator, the Director of the
+            Department of Public Service, and the Director of the Department of Traffic and
+            Transportation, and in consideration of the utility providers and their needs for installing
+            utility services within the rights-of-way which are proposed to be reduced. Minor
+            adjustments to the road layout and location may be approved at a staff level. See
+            Exhibits at the end of this document for street sections. On-street parking will be
+            permitted within the right-of-way with approval by the Department of Traffic and
+            Transportation.
+
+8.03        Sidewalks
+            Sidewalks throughout the development will be a minimum of five feet (5’) in width, on
+            both sides of the street and within the right-of-way. Sidewalks are not required on both
+            sides of the street where there is an off-street path. The sidewalk will meet the ADA
+            requirements and ADA compliant ramps shall be installed at street corners with
+            sidewalks to provide accessible routes.
+
+8.04        Street Lights/Street Trees
+            Street lights and street trees shall be installed per the requirements of the Department
+            of Parks street design standards. Street tree species selection, size, location and spacing
+            shall require approval of the Department of Parks, pursuant to the City of Charleston
+            Street Tree Manual (Date of Publication: June 2011).
+
+
+Shade Tree – PUD Guidelines                                                                            9
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+8.05        Emergency/Public Service Access
+            All main rights-of-way shall accommodate emergency vehicles and public service
+            vehicles. Access will be provided to the community via entrances from Maybank
+            Highway and Cane Slash Road. Alley right-of-ways shall accommodate public service
+            vehicles.
+
+SECTION 9          DRAINAGE BASIN ANALYSIS
+
+9.01        Flood Zone
+            The Site lies within flood zone ‘X’ as scaled FEMA Map Number 45019C0660J,
+            Community Panel 455413 0660, Suffix J. Dated November 17, 2004.
+
+9.02        Topography
+            The site is relatively flat with the topography of the site ranging from approximately
+            elevation 20 to elevation 11 near the existing wetland locations across the site. There
+            are several wetland areas throughout the site and Charleston County maintained
+            ditches along the southern and eastern property boundaries.
+
+9.03        Wetland Verification
+            The existing 90.489 acres wetland are in the process of being classified as
+            “jurisdictional” and “non-jurisdictional” by the Corps. A nationwide wetland fill permit
+            and state wetland fill permit will be applied for to address partial filling and the
+            protection of the remaining wetland system, as required. There are no OCRM critical
+            areas on the site.
+
+9.04        Preliminary Stormwater Techniques
+            The property will be developed using on-site detention systems and best management
+            practices for both water containment and quality control. Proposed drainage will be
+            managed via a network of storm pipes, dry ponds, wet ponds and other approvable
+            BMP’s, as required for release into the existing Charleston County maintained ditches
+            along the southern and eastern boundaries. The eastern ditch and southern ditches
+            merge at the southeast corner of the site and continue conveying drainage south to
+            Burden Creek, which empties into the Stono River 2.8 miles from the Shade Tree
+            boundary.
+
+9.05        City/SCDHEC Drainage Guidelines
+            The development of the property will comply with the stormwater requirements of all
+            applicable City of Charleston Stormwater Design Standards Manual and State agency
+            regulations. See the Conceptual Drainage Concept Plan in the Exhibits section of this
+            document for a preliminary concept.
+
+
+
+
+Shade Tree – PUD Guidelines                                                                       10
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+SECTION 10         TRAFFIC STUDY
+
+10.01 Traffic Study
+      A current traffic study has been conducted and will be provided to the South Carolina
+      Department of Transportation (SCDOT) and City of Charleston Department of Traffic and
+      Transportation. SCDOT and City of Charleston Department of Traffic and Transportation
+      will review the traffic study and will work with the developer to ensure that traffic safety
+      and traffic operations in and around the site are maintained as the project moves
+      forward during construction permitting.
+
+SECTION 11         CULTURAL RESOURCES
+
+11.01 Information Resource
+      Brockington and Associates, Inc. conducted a cultural resources survey of the Shade
+      Tree property to assess the potential for development of this tract to affect any historic
+      properties. The tasks performed to accomplish this objective included background
+      research, systematic survey investigations, laboratory analysis, and the assessment of
+      the NRHP eligibility of identified resources.
+
+11.02 Cultural Resource Findings
+      There are no existing buildings or structures located within the project tract boundaries.
+      No buildings greater than 50 years of age and historic properties exist within or near the
+      Shade Tree tract. Upon the Archaeologist’s consultation with The State Historic
+      Preservation Officer (SHPO) and the OCRM, under the direction of the OCRM’s Coastal
+      Management Program, it has been determined that there is one eligible archaeological
+      site (38CH2048).
+
+11.03 Protection Plan
+      The property owners, the South Carolina SHPO, and the OCRM, under the direction of
+      the OCRM’s Coastal Management Program, agree that the archaeological site’s
+      protection undertaking shall be implemented in accordance with stipulations set forth in
+      a Memorandum of Agreement dated March 2006 and attached in the exhibits of this
+      document.
+
+SECTION 12         LETTERS OF COORDINATION
+
+            The community will be served by the following service providers which have submitted
+            letters indicating willingness and sufficient capacity to serve the proposed development.
+            These letters are attached in the supporting Exhibits section.
+
+            Potable Water Service
+            The St. Johns Water Company provides potable water service to this area of Johns
+            Island. A 6” and 10” water main is located in the Cane Slash Road right-of-way.
+
+
+Shade Tree – PUD Guidelines                                                                        11
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+            Sanitary Sewer Service
+            The sewer system will be coordinated and dedicated to CWS. A pump station will be
+            designed and located internally to serve this project and possibly other future
+            development projects in the immediate surrounding area.
+
+            Gas
+            All gas services will be provided by SCE&G.
+
+            Electric
+            All electric services will be provided by Berkeley Electric Cooperative.
+
+            Telephone & Cable
+            Phone, cable and internet service may be coordinated with and provide by Comcast,
+            AT&T or other available providers.
+
+            School
+            The site is located within the Charleston County School District and area schools
+            currently include Angel Oak Elementary, Haut Gap Middle School, and St. Johns High
+            School.
+
+SECTION 13         Additional Development Criteria
+
+13.01 Signage
+      A Master Community sign shall be constructed where the property fronts Maybank
+      Highway and be located adjacent to the entrance within the buffer. The master
+      community sign may be seventy-five (75) square feet maximum per sign face, maximum
+      ten (10’) feet in height to the top of the sign face, well landscaped, lighted, and
+      approved by the zoning administrator as part of the TRC review.
+
+            There will be subdivision/multi-family identification signs located throughout the
+            development. Entrance signs will be constructed at each subentry. Entry and
+            identification signs will be allowed in the right-of-way. All signs and associated
+            landscaping will be maintained by the HOA. Neighborhood identification signs may also
+            be placed at secondary entrances to adjacent parcels. Additional identification and
+            directional signage may be used within the neighborhood for identification of
+            community amenities.
+
+            Temporary / sales signs and directional signs will be permitted within Shade Tree. These
+            signs will be allowed within the City right-of-way and will not require DRB approval.
+
+            Signs shall conform to all other City of Charleston sign regulations under Article 4 and
+            will be subject to the City’s Design Review Board (DRB) approval if the sign location falls
+            within the Design Review District.
+
+
+Shade Tree – PUD Guidelines                                                                           12
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+13.02 Phasing
+      The proposed development will be designed and built in phases. Sales and/or
+      construction trailers will be allowed on HOA areas or lots prior to and after the
+      recording of the bonded plats. Site plan review and issuance of clearing and grading
+      permits are required prior to the issuance of the required permit. Bondable items
+      include drainage, water, sewer, base material, curb and gutter, asphalt, sidewalks,
+      grassing, and street trees. Model homes can be built prior to final plat for the purpose
+      of modeling the product and for use as a marketing / sales office.
+
+            In all cases where bondable items area required prior to the approval of the final plat for
+            the property, bondable items shall either be installed, inspected and deemed acceptable
+            by the City, or the Owner shall provide a performance bond, letter of credit, or other
+            security acceptable to the City in the amount of 125% of construction as a guarantee
+            that the work will be performed. Bondable items shall be contingent upon approval of
+            encroachment permit and construction plans by the City.
+
+13.03 Street Trees
+
+            Canopy street trees will be allowed in the right-of-way between the sidewalk and curb,
+            whether it’s roll curbing or standup curbing.
+
+
+
+
+Shade Tree – PUD Guidelines                                                                          13
+Shade Tree Planned Unit Development Guidelines
+July 2015
+
+
+                                                 EXHIBITS
+
+
+
+
+Shade Tree – PUD Guidelines                                 14
+LOCATION MAP
+  NOT TO SCALE
+

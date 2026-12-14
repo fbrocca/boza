@@ -1,0 +1,1812 @@
+SITE DEVELOPMENT REGULATIONS
+
+
+   LEGION POST
+      THE CITY OF CHARLESTON
+             SOUTH CAROLINA
+
+
+  A PLANNED UNIT DEVELOPMENT
+
+     City Project ID # 150706-Mutual Dr-1
+
+
+
+
+           OWNER & DEVELOPER
+              4S CAPITAL LLC
+
+
+                CONSULTANT
+          BYERS DESIGN GROUP
+
+
+                August 14, 2015
+                              TABLE OF CONTENTS
+
+I.     INTRODUCTION
+          A. Relationship to the City of Charleston Zoning Ordinance    1
+          B. Executive Summary                                          2
+          C. Comprehensive Plan Alignment                               3
+
+II.    SITE & CONTEXT
+          A. Cultural Resources Assessment                              5
+          B. Aerial Exhibit                                             7
+          C. Existing Survey                                            8
+
+III.   LAND USE STRATEGY
+          A. Development Plan                                           9
+
+IV.    SITE DESIGN
+          A. Land Use Plan                                              16
+          B. Open Space Plan                                            17
+          C. Drainage Analysis                                         18
+          D. Traffic Impact Analysis                                   19
+
+V.     GENERAL GUIDELINES
+          A. Parking                                                   20
+          B. Residential Units                                         20
+          C. Commercial Units                                          20
+          D. Building Heights & Massing                                20
+          E. Flood Zone                                                20
+          F. Property Owners Association                               20
+          G. Utilities                                                 21
+          H. Signage                                                   21
+          I. Landscape                                                 21
+          J. Lighting                                                  21
+          K. Streets & Sidewalks                                       21
+          L. Trees                                                     21
+          M. West Ashley Greenway                                      22
+          N. Public Benefit                                            22
+
+VI.    APPENDIX
+ RELATIONSHIP TO THE CITY OF CHARLESTON ZONING ORDINANCE
+
+        The Development Guidelines and Land Use Plan for the Legion Post Planned Unit Development
+(PUD), attached hereto and made part hereof, are part of the PUD conditional use Master Plan application
+submitted in accordance with the Zoning Ordinance of the City of Charleston, Article 2, Part 7 Sections 54-
+250, et seq. The Zoning Ordinance of the City of Charleston is incorporated herein by reference, except as
+amended herein.
+
+         No person shall erect or alter any building, structures or sign on any tract of land or use any tract of
+land within the Legion Post PUD except in conformance with these guidelines and regulations. Unless
+modified herein, definitions of terms used in the Legion Post PUD Development Guidelines shall follow
+definitions listed in the Zoning Ordinance of the City of Charleston, as amended from time to time.
+Administration and enforcement of the adopted Legion Post PUD Master Plan shall follow Article 9 of the
+Zoning Ordinance of the City of Charleston.
+
+       The Legion Post PUD Master Plan was approved by the Charleston City Council on _________,
+Ordinance Number ____________________.
+
+
+
+
+                                                         1
+                                     EXECUTIVE SUMMARY
+
+         Legion Post is a Planned Unit Development combining single-family residential and residential office
+live/work uses. The project is located off of Mutual Drive, at the intersection of Lantern Street, within the
+West Ashley District of the City of Charleston. The project is a single parcel totaling 5.226 acres. The street
+addressing for the parcel is currently 0 Mutual Drive. The Charleston County TMS # is 310-06-00-106.
+
+        The current zoning of the parcel is SR-6, Single Family Residential at a density of 8.7 DU/AC. It is
+adjacent to Residential to the West, intense commercial uses to the North & East and the West Ashley
+Greenway to the South.
+
+         Currently, the site is comprised of undeveloped land with trees of varying sizes. Grand Trees exist,
+ranging in health quality from “Good” (B) to “Poor” (F). The goal will be to preserve as many trees as
+possible, per their long-term health prognoses. A cultural resources assessment of the site was performed and
+is included with this document. Additionally, there are no required adjacent Zoning buffers.
+
+          The development concept of the neighborhood is the incorporation of residential and live/work
+residential office (RO) & residential units. The only allowed building uses will be Residential Office, Detached
+Single-Family Residential Homes and Attached Single-Family Residential Townhome units that will have the
+ability to be sold as fee-simple. Residential Office uses will be limited to Professional Office.
+
+         Per the City of Charleston Zoning Code:
+
+        “The RO District is intended to allow limited office uses within converted residential structures along major
+roadways. This district shall provide for the daily convenience and personal service needs of the surrounding
+community and shall be designed to mix compatibly and aid in the preservation and stabilization of the local
+neighborhood. The RO zoning district is not intended to permit the loss of viable housing stock.”
+
+          Allowed uses for areas designated as Residential Office include single-family detached homes as well
+as live/work residential office uses. Residential Offices in all appearances are single-family homes. They are
+disallowed from the opportunity of looking like commercial office buildings.
+
+
+
+
+                                                          2
+                       COMPREHENSIVE PLAN ALIGNMENT
+
+The Legion Post site is a classic example of a transitional zoning parcel. The site is positioned between intense
+commercial uses, traditional neighborhoods, and a civic recreational open space: the West Ashley Greenway.
+Additionally, the site has several environmental characteristics that make it uniquely charming: grand trees,
+wetlands, existing topography, natural drainage swales, and a 50’ Zoning buffer along the West Ashley
+Greenway.
+
+Our recommended land use analysis of the site is residential; aligning with the current zoning and future land
+use classifications. However, to achieve reasonable development density of the site, these conflicting
+neighboring land use adjacencies compounded with existing environmental site factors make reasonable
+development under the current zoning challenging. PUD Rezoning allows an effective utilization of
+townhomes to offer a transitional residential use that effectively buffers commercial uses “stepping down” to
+the traditional neighborhoods as well as a more efficient means of land development. PUD Zoning also allows
+the utilization of a narrower Right-of-Way, furthering land development efficiency. These practices provide
+effective means of residential land use at acceptable densities while preserving more natural resources.
+
+The Legion Post Planned Unit Development is aligned with the City of Charleston’s vision for future land use
+utilizing redevelopment and infill opportunities. As stated in the City of Charleston’s PUD Zoning Ordinance,
+the intent is as follows…
+
+        “A planned unit development (PUD) is intended to provide flexibility in the design of developments; to
+        encourage comprehensive planning of developments; to permit innovation in neighborhood design that
+        includes incorporation of open space, preservation of natural features and other amenities; to provide
+        opportunity for a mixture of uses within a development and to insure compatibility of developments with
+        surrounding areas”
+
+        “Redevelopment and Infill Opportunities…These underused or abandoned sites are one of Charleston’s
+        greatest physical assets because their development or redevelopment can help repair or complete existing
+        neighborhoods. These sites can reduce the need to travel further to shop or work, preserve lands further
+        out, and save taxpayers infrastructure costs.”
+
+Through contextually sensitive design, innovative shared open space planning, the goal of the Legion Post
+Planned Unit Development is to most appropriately comply with the City of Charleston’s Comprehensive
+Plan Goals as follows…
+
+        “Ensure a high quality of life throughout the City by maintaining existing and building new quality
+        neighborhoods, encouraging infill and redevelopment and providing new gathering places throughout
+        the City.
+                                                           &
+
+        Ensure all citizens of Charleston have a choice of transportation options moving within
+        neighborhoods, between neighborhoods and across the City and region.”
+
+                                                        3
+Cultural Resources
+An archaeologist at Brockington and Associates, Inc. assessed the potential for development
+of the American Legion tract to affect historic properties (structures, sites, landscapes, or
+cemeteries that are eligible for or that are listed on the National Register of Historic Places
+[NRHP]). The assessment is based on previously recorded historic properties that are within
+one half mile of the proposed project combined with the current conditions in and around the
+project.
+
+The project tract is bound to the north by modern commercial development that fronts on US
+Highway 17, to the east by a former trailer park, to the south by an abandoned railroad
+corridor that has been converted into a greenway, and to the west by modern single family
+residential development.
+
+There are no standing structures on the project tract. Mapped soils on the tract include
+Wadmalaw fine sandy loam and Yonges loamy fine sand ( Miller 1971). Both of these soils
+types are classified as poorly drained. Typically, significant archaeological sites are located in
+moderately well to well drained soils in close proximity to a navigable water source.
+
+The project archaeologist conducted a search of previously recorded historic properties within
+one half mile of the project tract using the state’s online database called ArchSite. The results
+of that search are shown in Figure 1 below. There is one historic property within the half mile
+buffer. Battery Wilkes consisted of three Civil War era defensive batteries constructed in
+1862 to protect the crossing of Mutual Drive and the Savannah-Charleston Railroad. This
+battery is one of two remaining in the St. Andrews area and is well preserved. It was listed on
+the NRHP in 1982 (Battery Wilkes, National Register Nomination, South Carolina
+Department of Archives and History). The location of the battery is shown as a blue polygon
+south of the project tract on Figure 1 below. The relationship of the project tract to Battery
+Wilkes is also shown on a portion of the Civil War Map of Charleston and Its Defenses in
+Figure 2 below (Davis et al. 1983). This historic property is located well south of the railroad
+corridor from the project tract and will not be affected by the proposed project.
+
+To summarize, the American Legion project tract is in an area surrounded by modern
+commercial and residential development. The tract itself does not contain any structures and,
+given its distance from a navigable water sources and poorly drained soils, it does not have a
+high potential for significant archaeological sites. A review of previously recorded historic
+properties indicates that one of the three batteries known as Battery Wilkes is located south of
+the railroad corridor from the project tract. This resource will not be impacted by the proposed
+project.
+References Cited
+
+Davis, George B., Leslie J. Perry, and Joseph W. Kirkley
+    1983      The Official Military Atlas of the Civil War. The Fairfax Press, New York.
+
+Miller, E.N.
+    1971       Soil Survey of Charleston County, South Carolina. US Department of Agriculture,
+        Soil Conservation Service. Washington, DC.
+Map To Print                                   http://archsite.cas.sc.edu/ArchSite/(ddplct2doab3apfojhhxbg3y)/LandLayo...
+
+
+
+
+                                                   Half Mile Buffer
+
+
+
+
+                                Project Area
+
+
+
+
+               BatteryWilkes NR Property
+
+
+
+
+1 of 1                                                                                              6/26/2015 11:26 AM
+Project Area
+
+
+
+
+Battery Wilkes NR Property
+                          SAVANNAH
+                                           HIGHWAY
+
+CHERO
+     KEE HA
+            L L L ANE
+
+
+
+
+                          IVE
+ L ANTER
+
+
+
+
+                          DR
+        N STRE
+                ET
+                                   SITE
+
+
+
+
+                       AL
+                     TU
+TWO O
+
+
+
+
+                     MU
+     AK DRI
+            VE
+                           EAVES
+                                   L ANE
+
+
+
+
+                                                         LEGION POST CHARLESTON, SC 08.07.15
+                                                     AERIAL
+                                 DEVELOPMENT PLAN
+
+Property Address:      0 Mutual Drive, Charleston, South Carolina
+                       TMS# 310-06-00-106
+
+Site Area:             5.226 AC +/-
+
+Existing Zoning:       SR-6 – Single Family Residential; 8.7 DU/AC or 45 Units
+
+Existing Conditions:   Undeveloped residential parcel.
+
+Proposed Use:          A planned unit development combining detached single-family residential live/work
+                       office spaces, detached single-family homes, single family attached fee-simple
+                       townhouse units and connected Green Spaces.
+
+Maximum Density:       8.7 DU/AC or 45 Units
+
+Proposed Density:      6.5 DU/AC or 34 Units
+
+Maximum Office:        2,000 GSF
+
+Site Development:      Building Setbacks – Live/Work Residences
+                       Front: 20 feet
+                       Side: 5 feet
+                       Rear: 15 feet
+                       Min. Lot Width: 40 feet
+                       Min. Lot Size: 6,000 SF
+                       Max. Lot Occupancy: 50%
+
+                       Building Setbacks – Townhomes
+                       Front: 20 feet
+                       Side (Between Buildings): 20 feet
+                       Side (End of Buildings): 5 feet
+                       Rear: 15 feet
+                       Min. Lot Width: 18 feet
+                       Min. Lot Size: 1,000 SF
+                       Max. Lot Occupancy: 80%
+
+Open Space:            A minimum 20% (1.05 AC) of the property is provided as Open Space. Per the
+                       current Concept Plan, 36.3% (1.90 AC +/-) of the property is scheduled to be
+                       preserved as Open Space.
+
+
+
+
+                                                   8
+                                            LEGEND                                                       DEVELOPMENT SUMMARY
+
+
+
+
+                                                                                                                                                                             PLAYGROUND
+                4.88 AC +/-          SINGLE FAMILY RESIDENTIAL                                     TMS#           310-06-00-106
+
+                                                                                                   PUD
+               0.35 AC +/-           RESIDENTIAL OFFICE                                                           PROPOSED ZONING
+
+                                                                                                   5.226 AC +/-   TOTAL SITE AREA
+
+
+
+
+                                                                                                                                                                                                      L-1
+                                                                                                   34             TOTAL RESIDENTIAL UNITS
+                                                                                                   2              R.O. LIVE/WORK
+
+
+
+
+                                                                                                                                                                                                      SHEET NUMBER:
+                                                                                                   2              SINGLE FAMILY DETACHED
+
+
+
+
+                                                                                                                                                                             SHEET NAME:
+                                                                                                   30             TOWNHOUSE
+
+
+                                                                                                   2,000 SF       RESIDENTIAL OFFICE
+                                                                                                   2,000 SF       LIVE / WORK
+
+
+                                                                                                   8.7 DU/AC      MAXIMUM DENSITY
+
+
+                                                                                                   6.5 DU/AC      PROPOSED DENSITY
+
+
+                                                                                                   70             PROPOSED PARKING
+
+
+
+                                                     RESIDENTIAL                                   50'
+
+                                                                                                   LIVE/WORK
+                                                                                                                  MAX. BLDG. HEIGHT
+
+                                                                                                                  BUILDING SETBACKS
+
+                                                       OFFICE                                      20'            FRONT SETBACK
+
+
+
+
+                                                                                                                                                                                           THE AMENITY GROUNDS AT
+                                                                                                   25'            REAR SETBACK
+                                                                                                   5'             SIDE SETBACK
+                                                                                                   40'            MIN. LOT WIDTH
+                                                                                                   6,000 SF       MIN. LOT AREA
+
+
+
+
+                                                                                                                                                                                                            BRIGADE HALL
+                                                                                                   50%            MAX. LOT OCCUPANCY
+                                                                                                   25' TYPE "D"   REAR LANDSCAPE BUFFER
+
+                                                                                                   TOWNHOME       BUILDING SETBACKS
+                                                                                                   20'            FRONT SETBACK
+                                                                                                   15'            REAR SETBACK
+                                                                                                   20'            SIDE (BETWEEN BUILDINGS)
+                                                                                                   5'             SIDE (END OF BUILDINGS)
+                                                                                                   18'            MIN. LOT WIDTH
+                                                                                                   1,000 SF       MIN. LOT AREA
+                                                                                                   80%            MAX. LOT OCCUPANCY
+
+
+                                                                       SINGLE FAMILY RESIDENTIAL
+
+
+
+
+                                                                                                                                                                                       08.07.15
+                                                                                                                                                                                        CHARLESTON, SC
+                                                                                                                                                                              BYERS DESIGN GROUP, LLC
+
+                                                                                                                                                                               CHARLESTON, SC 29403
+                                                                                                                                                                                   721 KING STREET
+
+
+                                                                                                                                                                                                                      843.577.5703
+                                                                                                                                                                                    LEGION POST
+        60'         30'         0'                  60'
+
+
+
+NORTH    SCALE : 1:60
+                          60'         30'      0'                60'                               LAND USE PLAN             DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                                                 AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                                                 NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                     PERMITTED. VIOLATIONS SUBJECT TO FULL
+                                                                                                                            PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+
+              NORTH
+                                                                                                                                OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+                           SCALE : 1:60                                                                                  WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.
+                                                                                                   DEVELOPMENT SUMMARY
+                              LEGEND
+
+
+
+
+                                                                                                                                                                       PLAYGROUND
+                                                                                             TMS#           310-06-00-106
+         TOTAL OPEN SPACE : 1.90 ACRES +/- OR 36.36%
+
+
+
+
+                                                                                                                                                                                                                                             DATE: NOVEMBER 10, 2014
+                                                                                             PUD            PROPOSED ZONING
+
+          1.90 AC             OPEN SPACE (36.36% / SITE)                                     5.226 AC +/-   TOTAL SITE AREA
+
+
+
+
+                                                                                                                                                                                                              DRAWN BY: TODD R.
+                                                                                                                                                                                              L-1
+                              GRAND TREE                                                     34             TOTAL RESIDENTIAL UNITS
+                                                                                             2              R.O. LIVE/WORK
+
+
+
+
+                                                                                                                                                                                             SHEET NUMBER:
+                                                                                             2              SINGLE FAMILY DETACHED
+
+
+
+
+                                                                                                                                                                       SHEET NAME:
+                                                                                             30             TOWNHOUSE
+
+
+                                                                                             2,000 SF       RESIDENTIAL OFFICE
+                                                                                             2,000 SF       LIVE / WORK
+
+
+                                                                                             8.7 DU/AC      MAXIMUM DENSITY
+
+
+                                                                                             6.5 DU/AC      PROPOSED DENSITY
+
+
+                                                                                             70             PROPOSED PARKING
+
+                                                               0.13 AC                       50'            MAX. BLDG. HEIGHT
+
+                                                                                             LIVE/WORK      BUILDING SETBACKS
+                                                                                             20'            FRONT SETBACK
+
+
+
+
+                                                                                                                                                                                 THE AMENITY GROUNDS AT
+                                                                                             25'            REAR SETBACK
+                                                                         27" RED
+
+
+
+
+                                                                                                                                                                                                                     MOUNT PLEASANT, SC
+                                                                                             5'             SIDE SETBACK
+                                                                          OAK                40'            MIN. LOT WIDTH
+                                                                                             6,000 SF       MIN. LOT AREA
+
+
+
+
+                                                                                                                                                                                                   BRIGADE HALL
+                                                                                             50%            MAX. LOT OCCUPANCY
+                                                                                             25' TYPE "D"   REAR LANDSCAPE BUFFER
+
+                                                                                             TOWNHOME       BUILDING SETBACKS
+                                                                                             20'            FRONT SETBACK
+                                                                                             15'            REAR SETBACK
+                                                                                             20'            SIDE (BETWEEN BUILDINGS)
+                                                                                             5'             SIDE (END OF BUILDINGS)
+                                                                                             18'            MIN. LOT WIDTH
+                                                                                             1,000 SF       MIN. LOT AREA
+                                                                                             80%            MAX. LOT OCCUPANCY
+
+
+
+
+                                                           0.08 AC
+
+                                                                                   0.11 AC
+
+
+
+
+                                                                                                                                                                                                                                                                SC 08.07.15
+                                                                                                                                                                        BYERS DESIGN GROUP, LLC
+
+                                                                                                                                                                         CHARLESTON, SC 29403
+
+
+
+                                                                                                                                                                                                                                                www.byersdesign.com
+                                                                                                                                                                             721 KING STREET
+
+
+                                                                                                                                                                                                             843.577.5703
+
+                                                                                                                                                                                                                                  LEGION POST CHARLESTON,
+                               0.16 AC
+
+
+
+
+        60'             30'       0'               60'                                                                 DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                                           AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                                           NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                               PERMITTED. VIOLATIONS SUBJECT TO FULL
+
+
+
+
+                                                                                                   OPEN SPACE PLAN
+        60'          30'         0'                60'                                                                PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+
+NORTH
+                                                                                                                          OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+          SCALE : 1:60                                                                                             WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.
+
+
+
+
+NORTH    SCALE : 1:60
+                                     DRAINAGE ANALYSIS
+
+         The parcel totals 5.226 acres. As necessary, the project Civil Engineer (along with the Developer)
+will provide stormwater management meeting the SC Stormwater Management and Sediment Reduction Act
+and the SC Coastal Zone Management Program requirements. The City of Charleston Stormwater Program
+requirements will be met as well.
+
+        The storm drainage for this project shall overland flow and/or piped to pond for treatment. Prior to
+discharge both quality and quantity required all approving agencies shall be met.
+
+         Site drainage will be captured in the pond on the western corner of the property and will be directed
+to the pond in the eastern corner via underground pipe where it will outfall into the property’s natural wetland.
+
+
+
+
+                                                       18
+To:           Todd Richardson, RLA, Byers Design Group, LLC
+
+From:         Jennifer T. Bihl, PE, PTOE
+
+Date:         August 12, 2015
+
+Re:           Legion Post Project Transportation Review - Update
+
+The following memo provides a review of the transportation related aspects of the Legion Post project. The
+proposed development includes the new construction of 30 residential townhomes, two single family
+homes, and two live/work units.
+
+The project site is located on Mutual Drive with full access to the parcel proposed across from Lantern
+Street. The West Ashley Greenway bounds the site to the south. Mutual Drive is a state roadway. The
+project driveway on Mutual Drive will require a South Caroline Department of Transportation (SCDOT)
+encroachment permit and meet SCDOT driveway standards. The project site is bounded by residential,
+commercial, and recreational uses.
+
+Projected Traffic Generation
+Trip generation was developed for the proposed project using trip generation information published in
+Institute of Transportation Engineers (ITE) Trip Generation Manual, Ninth Edition. Table 1 shows the
+existing and projected future trip generation for the project. A 10% credit was applied to the live-work
+units.
+
+                                              Table 1: Trip Generation
+
+                                           ITE Land               AM Peak Hour             PM Peak Hour
+                 Land Use                           Weekday
+                                           Use Code              In      Out   Total   In      Out   Total
+              30 Townhomes                   230       226       3       17     20     15       7     22
+           2 Single Family Homes             210        19       1       1      2      1        1      2
+
+  Live –         2 live/work units           230        21       0       2      2      1        1      2
+  Work       2,000 square feet of office     710        22       7       1      8      1        2      3
+                      (10% reduction for live-work)    (2)       (1)     0      (1)    0       (1)    (1)
+                       New Trips                       286       10      21     31     18      10     28
+
+The new trip generation for the project was determined by generating the total trips for the proposed
+development. The project is projected to generate 286 daily trips, 31 of which occur during the AM peak
+hour (10 entering and 21 exiting) and 28 of which occur during the PM peak hour (18 entering and 10
+exiting).
+
+Conclusion
+Based on the projected trip generation, the impacts to the outside transportation network are expected to be
+limited.
+
+304 Meeting St., Suite D, Charleston, SC 29401 Mail: PO Box 31318 (29417)                     P: 843‐637‐9187
+                                                   1
+                               GENERAL GUIDELINES
+
+A. Parking
+   Parking will be located throughout the development in driveways & garage spaces as per: two (2)
+   parking spaces per residential unit and one (1) parking space per 1,000 GSF of residential office
+   space. RO parking spaces will be in addition to residential requirements (min. total = 3) and will be
+   provided behind the primary structure; where RO uses are enacted. All parking spaces will be
+   compliant with current City Standards (Sec. 54-318), per below.
+             Standard parking space: 9’ x 18’6” or 9’ x 17’ with provided vehicle overhang
+             Aisle widths will be a minimum 13’6” for 45° parking with one-way flow
+             Garage space: 8’6” x 18’6”; 7’6” wide for compact spaces (40% max. total parking)
+
+B. Residential Units
+   Single-family attached & detached fee-simple residential dwelling units will exist throughout the
+   development; comprising the majority of building space use. Addressing for all units will be clearly
+   visible along Mutual Drive & Lantern Street and the Legion Post R.O.W. Residential units will have
+   the ability to be sold as fee-simple. Townhouses may have up to eight (8) units connected.
+
+C. Residential Office Units
+   RO – Residential Office live/work units will have the opportunity to exist within two (2) of the
+   single-family detached lots, currently slated as lots 1 & 2; fronting along Mutual Drive. Residential
+   office uses will be limited to Professional Office. A maximum of 1,000 GSF of residential office
+   space will be allowed per home structure, per lot.
+
+D. Building Heights & Massing
+   Structure heights are permitted to a maximum fifty feet (50’) measured from the average adjacent
+   R.O.W./Front Property Line back-of-curb elevation to the top of roof and three (3) stories. Newly
+   constructed homes will range from two and one half (2 ½) to three (3) stories. Heights will be
+   distributed appropriately according to adjacent land uses and contextually appropriate massing.
+
+E. Flood Zone
+   The site is located within Flood Zones X and (AE-11); FIRM Map # 45019C0491J.
+
+F. Property Owners Association
+   The Developer will establish a Property Owners Association (POA) for the development. The POA
+   will be managed by the Developer (or his appointed representative) until all units are sold and duties
+   will be transferred to the POA.
+
+G. Utilities
+   Charleston Water Service will provide water and sewer via existing adjacent infrastructure. Power
+   and natural gas will be provided by South Carolina Electric & Gas. Garbage collection will be provided
+   by City of Charleston Garbage & Recycling services.
+
+
+                                                  20
+H. Signage
+   Entry signage identifying the project will be placed in a future location, to be determined, near the
+   intersection of the Entry Road and Mutual Drive. Signage will comply with Section 54-410 of the
+   City Zoning Code. Signage will not be allowed for the Residential Office units.
+
+I.   Landscape
+     Decorative and supplemental landscaping may be provided throughout the development and adjacent
+     to the Mutual Drive & Lantern Street and the Legion Post Rights-of-Way. Supporting irrigation may
+     be provided as well.
+
+J. Lighting
+   The Developer will prepare a lighting plan for street lights (in conjunction with SCE&G) and may also
+   provide decorative building, landscape, site & tree lighting throughout the development and adjacent
+   to the Mutual Drive & Lantern Street and the Legion Post Rights-of-Way. Buildings and entry
+   signage may be illuminated for the purposes of safety and wayfinding.
+
+K. Streets & Sidewalks
+   The Developer will construct a two-way (to-be named) 40’ Public Right-of-Way from Mutual Drive,
+   aligning with the intersection of Lantern Street; comprising of 10’ travel lanes, 1.5’ curb & gutter, a
+   4.5’ planting verge, and 5’ sidewalks. The Right-of-Way will be extended to include public parallel
+   parking spaces for Greenway access. No parking will be allowed in the street otherwise. The street
+   will be dedicated to the City of Charleston upon completion. Coordination for the Legion Post
+   intersection with Mutual Drive & Lantern Street will be coordinated with the (SCDOT).
+
+     Through coordination with the City of Charleston’s Department of Traffic & Transportation and the
+     SCDOT, the developer of Legion Post will provide a five foot (5’) linking sidewalk from the project’s
+     northeast corner along Mutual Drive to the boundary line of the West Ashley Greenway once the
+     City and SCDOT and modified the road cross section, piped drainage, graded the resulting shoulder
+     and protected existing trees, development conditions will then be appropriate for Legion Post’s
+     Developer to install this generous sidewalk addition.
+
+     Sight distance visibility at all exits and/or intersections will be maintained in accordance with
+     SCDOT’s Access and Roadside Management Standards Manual.
+
+     All public Rights-of-Way and all public Amenities will be ADA & Fair Housing compliant.
+
+     Residences along Mutual Drive will have individual mail boxes while the internal townhouse
+     neighborhood will have access to a centralized Mail Kiosk.
+
+L. Trees
+   Tree protection, removal, replacement & mitigation for the development will be governed by the
+   City’s Tree Protection Requirements. Currently, 8 grand trees exist that are considered in “Good”
+   (B) health. The goal will be to preserve as many trees as possible, per their health prognoses.
+
+
+                                                    21
+M. West Ashley Greenway
+   The project will connect, via trail system, to the West Ashley Greenway.
+
+N. Public Benefit
+   The Legion Post PUD Project will offer several elements of public benefit:
+
+    The City & its Citizenry will receive a new 42’ Public Right-of-Way.
+
+    The project will protect nearly 0.5 acres of wetlands, while also incorporating previous drainage areas
+    into attractive natural ponds and community open space features.
+
+    The project will provide needed housing in the West Ashley District which will be both
+    complementary to the area as well as conveniently located to local commercial, transit and green
+    space opportunities.
+
+    The project will provide an external sidewalk link (see item “K”) and internal connection to the West
+    Ashley Greenway via the new Public Right-of-Way, with 5 publicly accessible parking spaces. These
+    provisions will aid to promote healthy lifestyles and green interconnectivity.
+
+    The project will be a beautiful neighborhood, creating new housing opportunities for Charleston’s
+    working class citizens.
+
+
+
+
+                                                  22
+                                                                                                                                                   PLAYGROUND
+
+
+
+
+                                                                                                                                                                                                              DATE: NOVEMBER 10, 2014
+                                                                                                                                                                                          DRAWN BY: TODD R.
+                                                                                                                                                                         L-1
+                                                     LEGEND
+
+
+
+
+                                                                                                                                                                        SHEET NUMBER:
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   DEVELOPMENT SUMMARY
+
+
+
+
+                                                                                                                                                   SHEET NAME:
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             PLAYGROUND
+                4.88 AC +/-                 SINGLE FAMILY RESIDENTIAL                                                                                                                                                                                                                                                                                                                                                                                                                        TMS#           310-06-00-106
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             PUD
+                0.35 AC +/-                 RESIDENTIAL OFFICE                                                                                                                                                                                                                                                                                                                                                                                                                                              PROPOSED ZONING
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             5.226 AC +/-   TOTAL SITE AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    DRAWN BY: TODD R.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    L-1
+                                                                                                                                                            THE AMENITY GROUNDS AT
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             34             TOTAL RESIDENTIAL UNITS
+
+
+
+
+                                                                                                                                                                                                 MOUNT PLEASANT, SC
+                                                                                                                                                                                                                                                                                                                                                                                                                                        22                                                   2              R.O. LIVE/WORK
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   SHEET NUMBER:
+                                                                                                                                                                                                                                                                                                                                                                                                                             20
+
+
+
+
+                                                                                                                                                                              BRIGADE HALL
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             2              SINGLE FAMILY DETACHED
+                                                                                                                                                                                                                                                                                                                         17                                                                                                        21
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             SHEET NAME:
+                                                                                                                                                                                                                                                                                            16                                                                            18                                            19                                                                   30             TOWNHOUSE
+
+                                                                                                                                                                                                                                               13                      15                                                                                                                                                                              POND
+                                                                                               1                                                                                                                                                    14                                                                                                                                                                                                                                       2,000 SF
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             2,000 SF
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            RESIDENTIAL OFFICE
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            LIVE / WORK
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             8.7 DU/AC      MAXIMUM DENSITY
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             6.5 DU/AC      PROPOSED DENSITY
+
+
+LOCATION MAP                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 70             PROPOSED PARKING
+                                                                                     2
+                                                                                                                                                                                                                                        12                                                                                                                                                                                                                                                   50'            MAX. BLDG. HEIGHT
+
+
+
+
+                                                                                                                                                   BYERS DESIGN GROUP, LLC
+
+                                                                                                                                                    CHARLESTON, SC 29403
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            BUILDING SETBACKS
+                                                                                                                                                                                                                           11
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             LIVE/WORK
+
+
+
+
+                                                                                                                                                                                                              www.byersdesign.com
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             20'            FRONT SETBACK
+
+
+
+
+                                                                                                                                                       721 KING STREET
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       THE AMENITY GROUNDS AT
+                                                                                                                                                                                         843.577.5703
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             25'            REAR SETBACK
+
+                                                                                                                                                                                                          10                                                                                                                                                                                                                                                                                 5'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             40'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            SIDE SETBACK
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            MIN. LOT WIDTH
+
+                                                                           3                                                                                                                                                                                                                                                                                                                                                                                                                 6,000 SF       MIN. LOT AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         BRIGADE HALL
+                                                                                                                                                                                              9                                                                                                                                                                                                                                                                                              50%            MAX. LOT OCCUPANCY
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             25' TYPE "D"   REAR LANDSCAPE BUFFER
+                                                                                                                                                                                                                                                                                               28                                                                                                                       24    23
+                                                                                                                                                                                                                                                                      29                                                      27                                                         25                                                                                                  TOWNHOME
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             20'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            BUILDING SETBACKS
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            FRONT SETBACK
+
+                                                                                                                                                                                                                                                                                                                                          26                                                                                                                                                 15'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             20'
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            REAR SETBACK
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            SIDE (BETWEEN BUILDINGS)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             5'             SIDE (END OF BUILDINGS)
+                                                                       4                           DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                       AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                       NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                           PERMITTED. VIOLATIONS SUBJECT TO FULL
+                                                                                                  PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             18'            MIN. LOT WIDTH
+                                                                                                     OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+                                                                                               WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.                                                                                                                                                                                                                                                                                                                                              1,000 SF       MIN. LOT AREA
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             80%            MAX. LOT OCCUPANCY
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             TYPICAL ROADWAY SECTION
+                      RIVE
+
+
+
+
+                                                                                                                                              5
+                      D
+
+
+
+
+                          LEGEND                                                                                                                                                                                                                          DEVELOPMENT SUMMARY
+                  UAL
+
+
+
+
+                                                                                                                                                                                                                                                          30                                                                                                                                                                                                                                                         CL
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                   PLAYGROUND
+  4.55 AC +/-     SINGLE FAMILY RESIDENTIAL
+                                                                                                                                                   6                                                                                                TMS#           310-06-00-106
+
+
+                                                                                                                                                                                                                                                                                 31                       32
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                              DATE: NOVEMBER 10, 2014
+                                                                                                                                                                                                                                                    PUD
+  0.68 AC +/-     RESIDENTIAL OFFICE                                                                                                                                                                                                                               PROPOSED ZONING
+
+
+
+
+                                                                                                                                                                                                                                                                                                                               33 34
+                MUT
+
+
+
+
+                                                                                                                                                                                     7                                           8
+                                                                                                                                                                                                                                                    5.226 AC +/-   TOTAL SITE AREA
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                          DRAWN BY: TODD R.
+                                                                                                                                                                                                                                                                                                                                                          L-1
+                                                                                                                                                                                                                                                    34             TOTAL RESIDENTIAL UNITS
+                                                                                                                                                                                                                                                    4              R.O. LIVE/WORK
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                         SHEET NUMBER:
+                                                                                                                                                                                                                                                    30             TOWNHOUSE
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                   SHEET NAME:
+                                                                                                                                                                                                                                                    4,000 SF       RESIDENTIAL OFFICE
+                                                                                                                                                                                                                                                    4,000 SF
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  SC 08.07.15
+                                                                                                                                                                                                                                                                   LIVE / WORK
+
+
+                                                                                                                                                                                                                                                    8.7 DU/AC      MAXIMUM DENSITY
+
+
+                                                                                                                                                                                                                                                    6.5 DU/AC      PROPOSED DENSITY
+
+
+                                                                                                                                                                                                                                                    72             PROPOSED PARKING
+
+                                                                                                                                                                                                                                                    50'            MAX. BLDG. HEIGHT
+
+                                                                                                                                                                                                                                                    LIVE/WORK      BUILDING SETBACKS
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              BYERS DESIGN GROUP, LLC
+                                                                                                                                                                                                                                                    20'            FRONT SETBACK
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             SC 29403
+                                                                                                                                                                                                                                                    25'            REAR SETBACK
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                             THE AMENITY GROUNDS AT
+                                                          POND
+                                                                                                                                                                                                                                                    5'             SIDE SETBACK
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        18” ROLL CURB
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                 MOUNT PLEASANT, SC
+                                                                                                                                                                                                                                                    40'            MIN. LOT WIDTH
+                                                                                                                                                                                                                                                    6,000 SF       MIN. LOT AREA
+                                                                                                                                                                                                                                                    50%            MAX. LOT OCCUPANCY
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   721 KING STREET
+                                                                                                                                                                                                                                                                                                                                                               BRIGADE HALL
+                                                                                                                                                                                                                                                                                                                                                                                                                                                       FRENCH DRAIN
+                                                                                                                                                                                                                                                    25' TYPE "D"   LANDSCAPE BUFFER
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                CHARLESTON,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   843.577.5703
+                                                                                                                                                                                                                                                                   BUILDING SETBACKS
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                               (TYP.)
+                                                                                                                                                                                                                                                    TOWNHOME
+                                                                                                                                                                                                                                                    20'            FRONT SETBACK
+                                                                                                                                                                                                                                                    15'            REAR SETBACK
+                                                                                                                                                                                                                                                    20'            SIDE (BETWEEN BUILDINGS)
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               CHARLESTON,
+                                                                                                                                                                                                                                                                                                                                                                                                                                                       SIDEWALK (TYP.)
+                                                                                                                                                                                                                                                    5'             SIDE (END OF BUILDINGS)
+                                                                                                                                                                                                                                                    18'            MIN. LOT WIDTH
+                                                                                                                                                                                                                                                    1,000 SF       MIN. LOT AREA
+                                                                                                                                                                                                                                                    80%            MAX. LOT OCCUPANCY
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           LEGION POST
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                          5’   4.5’              10’                          10’                                      11’
+                                                                                                                                                                                                                                                                                                                                    BYERS DESIGN GROUP, LLC
+                                                                                                                                                                                                                                                                                                                                                                                                                                                  PLANTING STRIP (TYP.)               1.5’   TRAVEL LANE                  TRAVEL LANE
+                                                                                                                                                                                                                                                                                                                                     CHARLESTON, SC 29403
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                              www.byersdesign.com
+                                                                                                                                                                                                                                                                                                                                         721 KING STREET
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      TYPICAL 42’ PUBLIC R/W
+                                                                WEST ASHLEY GREENWAY                                                                                                                                                                                                                                                                                     843.577.5703
+                                                                                                                                                                                                                                                                                                                                                                                                                                             WETLAND
+                                                                                                                                                                                                                                                                                                                                                                                                                                         10’ WALKING PATH: CONNECTION
+                                                    5’ WALKING PATH: CONNECTION                                                                                                                                                              DRIVEWAY (TYP.)                                                                       PROPOSED ROAD
+                                                                                                                                                                                                                                                                                                                                                                                                                                         TO WEST ASHLEY GREENWAY
+                                                    TO WEST ASHLEY GREENWAY
+                                                                                                                                                                                                                                             SIDEWALK (TYP.)                                                                       PARALLEL PARKING
+                    30'     15'60'     0'     30'   30'    0'    60'           90'       60'                                                                                                                                                                                                                                                                                                                                                                                                                           DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              CONCEPT PLAN
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               PERMITTED. VIOLATIONS SUBJECT TO FULL
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+
+     NORTH
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+         SCALE : 1:30
+                 SCALE@ 22"  X 34"
+                        : 1:60                                                                                                                                                                                                                                                DRAWINGS AND SPECIFICATIONS ARE PROPRIETARY
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.
+  NORTH SCALE : 1:60 @ 11" X 17"
+                                                                                                                                                                                                                                                                                  AND PROPERTY OF BYERS DESIGN GROUP, LLC.
+                                                                                                                                                                                                                                                                                  NO USAGE ON ANY OTHER PROJECT OR DESIGN
+                                                                                                                                                                                                                                                                                      PERMITTED. VIOLATIONS SUBJECT TO FULL
+                                                                                                                                                                                                                                                                             PROSECUTION UNDER LAW. USAGE FOR ANY REASON
+                                                                                                                                                                                                                                                                                 OUTSIDE OF THIS SPECIFIC PROJECT MUST HAVE
+                                                                                                                                                                                                                                                                          WRITTEN PERMISSION FROM BYERS DESIGN GROUP, LLC.
+                                                                                    TMS#           310-06-00-106
+
+                                                                                    PUD            PROPOSED ZONING
+
+                                                                                    5.226 AC +/-   TOTAL SITE AREA
+
+
+
+                                                                                    4              R.O. LIVE/WORK
+                                                                                    31             TOWNHOUSE
+
+
+
+                                                                                    4,000 SF       RESIDENTIAL OFFICE (R.O.)
+
+
+
+
+                                                                                                   FRONT SETBACK
+                                                                                    15'
+                                                                                    5'
+                                                                                    40'
+                                                                                    6,000 SF
+                                                                                    50%
+
+
+
+                                                                                                   FRONT SETBACK
+                                                                                    15'
+                                                                                    20'
+                                                                                    5'
+                                                                                    18'
+                                                                                    1,000 SF
+                                                                                    80%
+S:\1257\1257-Dwg\1257-Base_Drain Concept Plan2.dwg, bYERS, 7/27/2015 11:34:15 AM,
+
+
+
+
+                                                                                                                                1257
+jfinch, PDF Complete
+
+
+
+
+                                                                                                                               C100
+                                                                                                                                         TYPICAL R.O. LOT SCENARIO
+                                                                                                                                               ADDITIONAL
+                                                                                                                                               R.O. PARKING
+
+                                                                      15' SETBACK
+
+                                                                                                                                                R.O. PARKING
+                                                ADDITIONAL
+                                                R.O. PARKING
+
+
+
+
+                                                                                                                        5' SETBACK
+                                                R.O. PARKING
+
+                                                                                                                                     AVAILABLE GARAGE AR
+                                                                                                                                            ~ 22' x 24'
+                             5' SETBACK
+
+
+
+
+                                                                                    5' SETBACK
+                                          AVAILABLE GARAGE AREA
+                                                 ~ 22' x 24'
+
+
+
+
+                                                                                                                                             AVAILABLE HOM
+                                                                                                                                                   ~ 37' x 41
+
+
+
+
+                                                AVAILABLE HOME AREA
+                                                      ~ 37' x 41'
+
+
+
+
+                                                                        20' SETBACK
+
+
+
+
+                                                                           10'-0"
+
+
+                                                                                                                                                        MUT
+
+                                                   MUTUAL DRIVE
+
+
+                                                                                                   0'             20'
+
+
+
+                                                                                           NORTH   SCALE : 1:20
+
+
+
+
+        0'             20'
+
+
+
+NORTH   SCALE : 1:20
+                                                                          http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+
+                          Charleston County, South Carolina
+                          Copyright 2004
+                          Charleston County GIS
+                          4045 Bridge View Drive
+                          North Charleston, SC 29405‐7464
+
+
+
+
+         PARCEL NUMBER : 3100600106
+         PARCEL ID:                   3100600106
+         STREET NUMBER:               0
+         STREET NAME:                 MUTUAL DR
+         PROP UNIT:
+         PROP CITY:
+         PROP ZIP:                    29414
+         SITE NAME:
+         GENERAL USE:                 VCC
+         MOBILE HOMES:                0
+         SUBDIVISION:
+         LEGAL DESCRIPTION:           TR NO X PT CHEROKEE
+         LGL HI ACRES:                5.15
+         LGL MAR ACRES:               0
+         LGL WATER ACRES:             0
+         LGL SWAMP ACRES:             0
+         LGL TOTAL ACRES:             5.15
+         TAX DISTRICT:                63
+         JURISDICTION:                EXM
+         PLAT BOOK:                   H-77
+         OWNER ON 1ST:                WILLIAMS AMERICAN LEGION POST 179
+         OWNER2 ON 1ST:               DEPARTMENT OF SC, C.Q.
+         CURRENT OWNER1:
+
+
+
+
+1 of 2                                                                                                                          6/29/2015 9:17 AM
+                                              http://ccgisweb.charlestoncounty.org/servlet/com.esri.esrimap.Esrimap?S...
+
+
+         CURRENT OWNER2:
+         SALE DATE:            10/6/1999
+         DEED BOOK:            W335-284
+         WILL CODE:
+         WILL DATE:
+         C O NAME:
+         MAIL STREET NUMBER:   0
+         MAIL STREET NAME:     PO BOX 31476
+         MAIL UNIT:
+         MAIL CITY:            CHARLESTON
+         MAIL STATE:           SC
+         MAIL ZIP:             29417-1476
+         MAIL COUNTRY:
+         MAIL POSTAL CODE:
+         SALE PRICE:           140000
+         MULT LOT:             0
+         SPLIT CODE:
+         MLOD GROUP:
+         FINAL VALUE:          0
+         BUILD COUNT:          0
+         AG USE VAL:           0
+         AG MARKET TOT:        0
+         LR APPROVE:           N
+         YEAR BUILT:           0
+         BEDROOMS:             0
+         FULL BATHS:           0
+         THREE QTR BATHS:      0
+         HALF BATHS:           0
+         TOTAL FINISH AREA:    0
+         LIVING AREA:          0
+         CONDO-BEDROOM:        0
+         CONDO FULL BATH:      0
+         CONDO H-BATH:         0
+         CAP LR VAL:           0
+         CAP ASSESSED VALUE:   0
+         CAP OTHER VALUE:      0
+
+
+
+
+2 of 2                                                                                              6/29/2015 9:17 AM
+                                                                                                                 G
+                                                                                                                 !
+                                                                                                                 .
+
+
+
+
+                                                                                                                                                           
+                                                                                                                                                           
+                                                                                                                                                     #
+                                     
+                                      ,0&+           
+
+
+
+
+                                                                                                                                                    
+                                                           
+                                                             
+                                                                 
+
+
+
+
+                                                                                                                                              !
+                                                                                 
+                                                                                 ,0&
+                                                                             G
+                                                                             !
+                                                                             .      +
+
+
+
+
+                                                                        
+                                                                        
+                                                                      
+                         
+                              ,0&+
+
+
+
+
+                                                                  
+                 
+                   
+
+
+
+
+                                                                  
+                                                                                                                                                                                                                                                                                                G
+                                                                                                                                                                                                                                                                                                !
+                                                                                                                                                                                                                                                                                                .
+
+
+
+
+                                                                                                                                                                                                                  ,0& "
+                                                                                                                                                                                                                      !
+                                                                                                                                                                                                                    
+
+                                                                                                                                                                                                                     +
+                                                                                                                                                                                                                 
+                                                                                                                                                                                                                 
+                                                                                                                                                                                                               
+                                                                                                                                                                                                             
+                                                   ,0&+
+                                                   
+
+
+
+
+    !
+             
+                 ,0&+
+           
+           
+                                                                                                                                   +(
+                                                                                                                                   14
+                                                                                                                                       '$6$ :17
+                                                                                                                                      *7$4$06((
+                                                                                                                                                  4(37(56('
+                                                                                                                                                 6+($& &74$&
+                                                                                                                                                              $0'
+                                                                                                                                                               : 
+                                                                                                                                                                    5+190
+                                                                                                                                                                 $0' 14
+                                                                                                                                                                            +(4(,0
+                                                                                                                                                                          6+(&
+                                                                                                                                                                                   ,56$-(0
+                                                                                                                                                                               1/ 2.(6(0(55
+                                                                                                                                                                                             )41/ 
+                                                                                                                                                                                               1)
+                                                                                                                                                                                                
+                                                                                                                                                                                                   6+,4'
+                                                                                                                                                                                                 6+( ,0)
+                                                                                                                                                                                                         2$46:'4$9,0*5
+                                                                                                                                                                                                        14/ $6,10
+                                                                                                                                                                                                                   =
+                                                                                                                                                                                                                         $0' 4(5174&
+                                                                                                                                                                                                                    +$4.(5610
+                                                                                                                                                                                                                                     (5
+                                                                                                                                                                                                                                 !$6(4
+                                                                                                                                                                                                                                         $0'
+                                                                                                                                                                                                                                        :
+                                                                                                                                                                                                                                             6+(
+                                                                                                                                                                                                                                          56(/ 
+                                                                                                                                                                                                                                                 +$4.(5610
+                                                                                                                                                                                                                                                $&37,4(5 
+                                                                                                                                                                                                                                                             !$6(4
+                                                                                                                                                                                                                                                          '(8(.125
+                                                                                                                                                                                                                                                                    :
+                                                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                       56(/ '1(5
+                                                                                                                                                                                                                                                                     / $,06$,05
+                                                                                                                                                                                                                                                                                  016
+                                                                                                                                                                                                                                                                                $0'
+                                                                                                                                                                                                                                                                                      9$44$06
+                                                                                                                                                                                                                                                                                    75(5
+                                                                                                                                   '$6$5(65,05722146 1),65,06(40$. %75,0(55 )70&6,105 $0' 27%.,&5(48,& (5
+                                                                                                                                                                                                                    ..
+                                                                                                                                                                                                                          '$6$5(65$4(2418,'(';$5,5<
+                                                                                                                                                                                                                                                          9,6+
+                                                                                                                                                                                                                                                               01 9$44$06: 
+                                                                                                                                   ..
+                                                                                                                                      4(&14' '4$9,0* ,0)14/ $6,10  $0'  ,0)14/ $6,10 5+17.'  %(8(4,)
+                                                                                                                                                                                                              ,(',06+(),(.'
+                                                                                                                                                                                                                               6
+                                                                                                                                                                                                                                  ,5:1744(52105,%,.,6:
+                                                                                                                                                                                                                                                       618(4,)
+                                                                                                                                                                                                                                                               :$..
+                                                                                                                                                                                                                                                                    ,0)14/ $6,10'(4,8('
+                                                                                                                                                                                                                                                                                        )41/
+                                                                                                                                   6+('$6$ %()14( / $- ,0* '(& ,5,105146$-,0*$& 6,10%$5('  10$0: 4(&14''4$9,0*5  $0'14'$6$
+
+
+
+
+                                               G
+                                               !
+                                               .
+                                                               
+                                                                   
+                                                                                                                        ®
+                                                                                         ,0&+
+
+
+
+
+                                                                                                                          Legend
+                                                                                        
+
+
+
+
+                                                                                                
+                                                                                                ,0&+
+                                                                                        
+                                                                                     !"
+
+
+
+
+                               
+                                        ((6                                               G
+                                                                                           !
+                                                                                           .
+                                                                                 
+
+
+
+
+                                                                                                G
+                                                                                                !
+                                                                                                .      :'4$06              :'4$06($'                                                    0-0190
+                                                                                                       ,564,%76,10$,0     4$05/ ,55,10$,0                                                                                             
+                                                                                                                                                                                                                                          ,0&+
+                                                                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                                                                   ,0&+
+                                                                                                                                                                                                                                               
+                                                                                                                                                                                                                                                
+
+
+                                                                                                                                                                                                                                                                        G
+                                                                                                                                                                                                                                                                        !
+                                                                                                                                                                                                                                                                        .
+7/28/2015
+
+Mr. Todd Richardson
+Byers Design Group
+125 1/2 Spring St.
+Charleston, SC 29403
+
+Re: Water Availability to TMS #310-06-00-106 to serve 34 multi family residential units & 4 office units
+
+Dear Mr. Richardson,
+
+This letter is to certify our willingness and ability to provide water to the above referenced site in Charleston
+County, South Carolina. We currently have an eight inch water main in the right-of-way of Mutual Dr. that
+your property may be served from. This review does not supplant any other review as required by governing
+authorities and municipalities. It will of course be a developer responsibility to ensure there are adequate
+pressures and quantities on this line to serve this site with domestic water/fire flow and not negatively impact
+the existing developments. Please be advised any extensions or modification to the infrastructure as well as
+any additional fire protection will be a developer expense. All fees and costs associated with providing water
+service to this site will be a developer expense. This letter does not reserve capacity in the Charleston Water
+System infrastructure and it is incumbent upon the developer or his agent to confirm the availability herein
+granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+
+
+
+
+                             This is an "uncontrolled" copy of a controlled document.
+                                                                                                                                                                                                                                                                                                                     4
+                                                                                                                                                                                                                                                                                                                     !
+                                                                                                                                                                                                                                                          4
+                                                                                                                                                                                                                                                          !
+                                                                                                                                                                                                                                                                                                                     4
+                                                                                                                                                                                                                                                                                                                     !
+
+
+
+
+                                                                                                                                                                                                                                               4
+                                                                                                                                                                                                                                               !
+
+
+
+
+                                                                                                                                                                       
+                                                                                                                                                                       
+                                                                                                                                                                 "
+
+
+
+
+                                                                                                                                                                                                                             h
+                                                                                                                                                                                                                          8 inc
+                                                       
+
+
+
+
+                                                                                                                                                                 
+                                   4                         
+                                                                
+                                   !                               
+
+
+
+
+                                                                                                                                                               
+                                                                                 4
+                                                                                 !
+                                                                                                                                                                                                                           4
+                                                                                                                                                                                                                           !
+
+
+
+
+                                                                            
+                                                                           
+                                                                           
+                 
+                     
+                       
+
+
+
+
+                                                                         
+                         4
+                         !
+
+                                                                     4
+                                                                     !                                                                                                                                                                                                                          4
+                                                                                                                                                                                                                                                                                                !
+
+                                                                                                                                                                                                                                                         4
+                                                                                                                                                                                                                                                         !
+
+
+
+
+                                                                                                                                                                                                                                               !
+                                                                                                                                                                                                                                       
+                20 inc
+                         h
+
+
+
+
+                                                                                                                                                                                                                                     
+                                                                                                                                                                                                                                   
+                                                                                                                                                                                                                                 
+                                                        10 inc
+                                                        4        h
+
+
+
+
+                                                                                                                                                                                                                               h
+                                                        !
+
+
+
+
+                                                                                                                                                                                                                            8 inc
+                                                                                                                                                                                                                                   4
+                                                                                                                                                                                                                                   !
+                                                                                                  6 inch
+
+
+     
+           
+              
+                                                                                                                                                   *'
+                                                                                                                                                   03
+                                                                                                                                                       &#5# 906
+                                                                                                                                                      )6#3#/ 5''
+                                                                                                                                                                  3'26'45'&
+                                                                                                                                                                 5*' #%%63#%
+                                                                                                                                                                              #/ &
+                                                                                                                                                                               9
+                                                                                                                                                                                    4*08 / 
+                                                                                                                                                                                 #/ & 03
+                                                                                                                                                                                            *'3'+
+                                                                                                                                                                                          5*' %
+                                                                                                                                                                                                   /+
+                                                                                                                                                                                                 0. 1-
+                                                                                                                                                                                                      4 5#, '/ 
+                                                                                                                                                                                                       '5'/ '44
+                                                                                                                                                                                                                (30. 
+                                                                                                                                                                                                                  0(
+                                                                                                                                                                                                                   
+                                                                                                                                                                                                                      5*+
+                                                                                                                                                                                                                    5*'
+                                                                                                                                                                                                                        3&
+                                                                                                                                                                                                                        +
+                                                                                                                                                                                                                        /(
+                                                                                                                                                                                                                           1#359
+                                                                                                                                                                                                                          03. #5+
+                                                                                                                                                                                                                                  &3#8 +
+                                                                                                                                                                                                                                  0/ 
+                                                                                                                                                                                                                                     
+                                                                                                                                                                                                                                      <
+                                                                                                                                                                                                                                       / )4
+                                                                                                                                                                                                                                       *#3-
+                                                                                                                                                                                                                                            #/ &3'4063% '4
+                                                                                                                                                                                                                                             '450/  #5'3
+                                                                                                                                                                                                                                                            #/ &
+                                                                                                                                                                                                                                                           9
+                                                                                                                                                                                                                                                                5*'
+                                                                                                                                                                                                                                                             45'. 
+                                                                                                                                                                                                                                                                    *#3-
+                                                                                                                                                                                                                                                                   #%26+
+                                                                                                                                                                                                                                                                         '450/  #5'3
+                                                                                                                                                                                                                                                                        3'4
+                                                                                                                                                                                                                                                                            &'7'- 014
+                                                                                                                                                                                                                                                                                      9
+                                                                                                                                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                         45'. 
+                                                                                                                                                                                                                                                                                       . #+
+                                                                                                                                                                                                                                                                                               &0'4
+                                                                                                                                                                                                                                                                                           / 5#+
+                                                                                                                                                                                                                                                                                               / 4
+                                                                                                                                                                                                                                                                                                     / 05
+                                                                                                                                                                                                                                                                                                  #/ &
+                                                                                                                                                                                                                                                                                                         8 #33#/ 5
+                                                                                                                                                                                                                                                                                                        64'4 
+                                                                                                                                                   &#5#4'54+/4611035 0(+
+                                                                                                                                                                           54+/ 5'3/ #-$64+ / '44 (6/ %5+0/ 4#/ &16$-+%4'37+ %'4
+                                                                                                                                                                                                                                       - -
+                                                                                                                                                                                                                                             &#5#4'54#3'1307+&'&
+                                                                                                                                                                                                                                                                      :#4+4;
+                                                                                                                                                                                                                                                                            8+5*
+                                                                                                                                                                                                                                                                                 / 08 #33#/ 59
+                                                                                                                                                     -
+                                                                                                                                                     -
+                                                                                                                                                      3'%03& &3#8 +/ )+
+                                                                                                                                                                        /(03. #5+ 0/ #/ &   +/(03. #5+ 0/ 4*06- &$'7'3+ (
+                                                                                                                                                                                                                                 +'&+/5*'(+
+                                                                                                                                                                                                                                             '- &
+                                                                                                                                                                                                                                                   5
+                                                                                                                                                                                                                                                     +490633'410/ 4+
+                                                                                                                                                                                                                                                                     $+-
+                                                                                                                                                                                                                                                                       +59
+                                                                                                                                                                                                                                                                          507'3+(
+                                                                                                                                                                                                                                                                                 9 
+                                                                                                                                                                                                                                                                                   #--+
+                                                                                                                                                                                                                                                                                       /(03. #5+0/ 
+                                                                                                                                                                                                                                                                                                   &'3+ 7'&(30.
+                                                                                                                                                   5*'&#5# $'( 03'. #, +
+                                                                                                                                                                              / ) &'% +4+0/ 4 035#, +
+                                                                                                                                                                                                       / )#%  5+
+                                                                                                                                                                                                                0/ 
+                                                                                                                                                                                                                   $#4'& 0/ #/ 93'%03&&3#8 +/ )4#/ &
+                                                                                                                                                                                                                                                         03 
+                                                                                                                                                                                                                                                                &#5#
+                        4
+                                                                                                                                     ®
+                        !
+                                                   4
+                                                   !
+
+                                                                                         
+                                                                                            
+                                                                                             
+                                                                                   
+
+
+
+
+                                                                                 4
+                                                                                                                                                 Legend
+                                                                                 !
+                                                                                  !
+
+
+
+
+                                                                                                                          4
+                                                                                                                          !
+                                   
+                                            ''5                                                     4
+                                                                                                     !
+                                                                                  
+
+
+
+
+                                                                                                           4 '#&/ &#/ *0-'           4!
+                                                                                                                                        !4 '%'+7+/)8301#  / *0-
+                                                                                                                                                                   '     4 5#/ &#3&#/ *0-'                                                                                   3#7+
+                                                                                                                                                                                                                                                                                   59#+
+                                                                                                                                                                                                                                                                                       /
+                                                                                                                                                        inch
+                                                                                                           !                                                             !
+                                                                                                           4
+                                                                                                           !   301#/ *0-
+                                                                                                                         '               4
+                                                                                                                                         ! '%'+7+/ )5#/ &#3& #/ *0-
+                                                                                                                                                                       ' 4! / , / 08 /                                                                                        6/ / '-
+                                                                                                           4 '%'+7+/)'#&/ &#/ *0-' )
+                                                                                                           !                             4 1-+5#/ *0-'                                                               03%'#+
+                                                                                                                                                                                                                              /                                                / , / 08 /
+            4
+            !                          4                                                                                                                                                                                                                        
+                                                                                                                                                                                                                                                                    
+                                                                                                                                                                                                                                                                     
+                                       !
+                                                                                                                                                                                                                                                                        4
+                                                                                                                                                                                                                                                                        !
+7/28/2015
+
+Mr. Todd Richardson
+Byers Design Group
+125 1/2 Spring St.
+Charleston, SC 29403
+
+Re: Sewer Availability to TMS #310-06-00-106 to serve 34 multi family residential units & 4 office units
+
+Dear Mr. Richardson,
+
+This letter is to certify our willingness and ability to provide wastewater collection service to the above
+referenced site in Charleston County, South Carolina. Wastewater collection service to this site may be made
+available via the existing eight inch gravity main in the right of way of Mutual Dr. Any subdividing of the
+property subsequent to this correspondence will require a review process of the civil engineering plans to
+ensure compliance with the Charleston Water System minimum standards. Any extensions and/or
+modifications to the infrastructure to serve this site will be a developer expense. Please be advised that
+wastewater impact fees, wastewater tap fees, change-in-use fees, and/or cost to extend fees will be due prior
+to connection of any Charleston Water System’s sewer system. This letter does not reserve capacity in the
+Charleston Water System infrastructure and it is incumbent upon the developer or his agent to confirm the
+availability herein granted past 12 months of this correspondence.
+
+The Charleston Water System certifies the availability of service only insofar as its rights allow. Should
+access to our existing sewer main/mains be denied by appropriate governing authorities, the Charleston Water
+System will have no other option than to deny service.
+
+This letter is not to be construed as a letter of acceptance for operation and maintenance from the Department
+of Health and Environmental Control.
+
+If there are any questions pertaining to this letter, please do not hesitate to call on me at (843) 727-6870.
+
+Sincerely,
+
+
+
+Cheryl L. Boyle
+Engineering Assistant
+Charleston Water System
+
+cc: file
+
+
+
+
+                             This is an "uncontrolled" copy of a controlled document.
+
