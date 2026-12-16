@@ -225,6 +225,10 @@ upcoming agendas, alerts, neighborhood pages, property pages.
   the city's settings (map centre, the City's zoning layers, no Follow), and the map page and a
   short home page get the city's text.
 
+## Growth and traffic
+
+`/mount-pleasant/growth/` puts public numbers next to the zoning record: new housing units permitted each year (US Census Bureau Building Permits Survey, 1990 on), average daily traffic at ten SCDOT count stations (2006 on), mean travel time to work (American Community Survey 1-year), and this site's own zoning approvals by year. `tools/growth.py fetch` refreshes `data/growth.json` in the weekly rebuild and keeps the previous numbers when a source fails; `tools/growth.py page` writes the page at deploy. No forecasts or scores.
+
 ## What's here
 
 | Path | What |

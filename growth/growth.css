@@ -1,0 +1,47 @@
+/* Growth and traffic page: charts drawn by growth.js, numbers in tables under each chart */
+.growth {
+  --g-s1: #2f7a4b;   /* single-family, and the one-series charts */
+  --g-s2: #c98a2b;   /* 2+ units (low contrast: legend + table carry it) */
+  --g-grid: #e2dccd;
+  --g-axis: #74776f;
+  --g-text: #191b18;
+  --g-surface: #f5f2ea;
+  max-width: 980px;
+}
+.growth h1 { font-size: 48px; }
+.g-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin: 32px 0 8px; }
+.g-tile { border-top: 3px solid var(--ink); padding-top: 12px; }
+.g-k { font: 500 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; }
+.g-n { font: 500 44px/1.05 var(--serif); margin: 0 0 4px; }
+.g-s { font-size: 14px; color: var(--ink-2); margin: 0; }
+.g-sec { margin-top: 48px; }
+.growth .g-sec h2 { font: 500 30px/1.15 var(--serif); margin: 0 0 8px; }
+.g-chart { position: relative; margin: 20px 0 8px; min-height: 120px; }
+.g-chart svg { display: block; overflow: visible; }
+.g-chart text { font: 12px var(--sans); fill: var(--g-axis); }
+.g-chart .g-lab { fill: var(--g-text); font-weight: 600; }
+.g-legend { display: flex; gap: 18px; font-size: 14px; color: var(--ink-2); margin: 0 0 6px; }
+.g-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; }
+.g-multi { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 32px; }
+.g-panel h3 { font: 600 15px var(--sans); margin: 0; }
+.g-panel p { font-size: 13px; color: var(--ink-3); margin: 0 0 4px; }
+.g-panel .g-delta { color: var(--ink); font-weight: 600; }
+.g-tip { position: absolute; pointer-events: none; background: var(--g-text); color: var(--g-surface); font-size: 13px; line-height: 1.4;
+  padding: 6px 9px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, calc(-100% - 10px)); z-index: 5; }
+.g-tip b { font-weight: 600; }
+.g-table summary { cursor: pointer; font-size: 14px; color: var(--marsh); padding: 6px 0; }
+.g-scroll { overflow-x: auto; }
+.g-table table { border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+.g-table th, .g-table td { text-align: right; padding: 4px 12px 4px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+.g-table th:first-child, .g-table td:first-child { text-align: left; }
+.g-src { font-size: 13px; color: var(--ink-3); margin: 8px 0 0; }
+.g-stations { font-size: 13px; color: var(--ink-3); columns: 2; margin: 8px 0 0; padding-left: 18px; }
+@media (max-width: 760px) {
+  .growth h1 { font-size: 32px; }
+  .g-tiles { grid-template-columns: 1fr; gap: 16px; }
+  .g-n { font-size: 36px; }
+  .growth .g-sec h2 { font-size: 24px; }
+  .g-multi { grid-template-columns: 1fr; }
+  .g-stations { columns: 1; }
+  .g-table summary { padding: 12px 0; }
+}

@@ -164,7 +164,7 @@ def shell(base, title, desc, url, body, ld=None, crumbs=None):
 <body>
 <header class="mast"><div class="wrap">
   <a class="logo" href="./"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><path d="M8 8H56V56H8Z"/><path d="M8 30H56M30 8V56"/></g><path class="lot" d="M32 32H54V54H32Z" fill="#2e5b3f"/></svg><span>The Zoning Record</span><i>Mount Pleasant</i></a>
-  <nav aria-label="Main"><a href="map/">Map</a><a href="n/">Neighborhoods</a><a href="p/">Properties</a><a href="m/">Meetings</a><a href="g/">Guides</a><a href="plan.html">Plan a request</a></nav>
+  <nav aria-label="Main"><a href="map/">Map</a><a href="n/">Neighborhoods</a><a href="p/">Properties</a><a href="m/">Meetings</a><a href="g/">Guides</a><a href="growth/">Growth</a><a href="plan.html">Plan a request</a></nav>
 </div></header>
 <main class="wrap doc">
 {crumb_html}
@@ -172,7 +172,7 @@ def shell(base, title, desc, url, body, ld=None, crumbs=None):
 </main>
 <footer class="foot"><div class="wrap">
   <span>The Zoning Record · Mount Pleasant. Independent; not affiliated with the Town. Not legal advice. The Town's minutes are authoritative.</span>
-  <span><a href="p/">Properties</a> · <a href="m/">Meetings</a> · <a href="g/">Guides</a> · <a href="feeds/meetings.ics">Calendar</a> · <a href="https://github.com/fbrocca/boza">Method and data</a></span>
+  <span><a href="p/">Properties</a> · <a href="m/">Meetings</a> · <a href="g/">Guides</a> · <a href="growth/">Growth and traffic</a> · <a href="feeds/meetings.ics">Calendar</a> · <a href="https://github.com/fbrocca/boza">Method and data</a></span>
 </div></footer>
 {'<script src="follow.js" defer></script>' if 'follow-inline' in body else ''}
 <script>window.goatcounter = {{ path: function () {{ return location.pathname; }} }};</script>
@@ -488,7 +488,7 @@ def main(site, root):
     hoods = {h["slug"]: h for h in nb["hoods"]}
     faq = load("faq.json", {})
     links, meet_of = Links(), collections.defaultdict(list)
-    urls = [(SITE, TODAY), (SITE + "map/", TODAY), (SITE + "plan.html", TODAY), (SITE + "n/", TODAY)]
+    urls = [(SITE, TODAY), (SITE + "map/", TODAY), (SITE + "plan.html", TODAY), (SITE + "n/", TODAY), (SITE + "growth/", TODAY)]
     urls += [(f"{SITE}n/{h['slug']}/", TODAY) for h in nb["hoods"] if h.get("page")]
     SALES["auditor"] = load("auditor-sales.json", {})
     SALES["market"] = load("market.json", {}).get("parcels", {})
