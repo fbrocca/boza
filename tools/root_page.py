@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CITIES = [
     {"slug": "mount-pleasant", "name": "Mount Pleasant", "gov": "Town of Mount Pleasant",
      "data": "data/properties.json", "example": "e.g. 210 Klink Ln",
+     "extra": '<a href="mount-pleasant/growth/">Growth and traffic</a>',
      "boards": "Board of Zoning Appeals, Planning Commission, Town Council, Design Review Board, "
                "Historic District Preservation Commission"},
     {"slug": "charleston", "name": "Charleston", "gov": "City of Charleston",
@@ -43,7 +44,7 @@ def card(c):
         <label class="label" for="q-{s}">Look up an address or case in {c['name']}</label>
         <div class="field"><input id="q-{s}" name="q" type="search" placeholder="{c['example']}" autocomplete="off"><button type="submit">Find</button></div>
       </form>
-      <p class="go"><a href="{s}/map/">Open the map</a><a href="{s}/">{c['name']} home</a></p>
+      <p class="go"><a href="{s}/map/">Open the map</a><a href="{s}/">{c['name']} home</a>{c.get('extra', '')}</p>
     </article>"""
 
 
@@ -81,7 +82,7 @@ def page():
 .facts {{ font-size: 16px; color: var(--ink-2); margin: 0 0 6px; }}
 .facts b {{ color: var(--ink); font-weight: 600; }}
 .boards {{ font-size: 14px; color: var(--ink-3); margin: 0 0 24px; }}
-.go {{ display: flex; gap: 24px; margin: 20px 0 0; font-weight: 500; }}
+.go {{ display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 20px 0 0; font-weight: 500; }}
 .go a {{ color: var(--marsh); }}
 @media (max-width: 760px) {{
   .intro {{ padding: 36px 0 24px; }}

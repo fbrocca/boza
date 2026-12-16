@@ -44,6 +44,7 @@ jobs:
           python3 tools/neighborhoods.py
           python3 tools/faq_build.py
           python3 tools/addresses.py || echo "address list fetch failed; keeping data/addresses.json"
+          python3 tools/growth.py fetch || echo "growth fetch failed; keeping data/growth.json"
       - name: Charleston weekly rebuild
         if: (github.event_name == 'workflow_dispatch' && inputs.rebuild) || github.event.schedule == '17 11 * * 4'
         timeout-minutes: 60   # the City asks for 10 s between requests; new files only, so normally a few minutes
@@ -118,6 +119,7 @@ jobs:
           python3 tools/split_data.py $M   # per-property minutes text and records, slim case lists for the map and neighborhood pages
           python3 tools/static_pages.py $M _site   # property, meeting and guide pages; sitemap, robots.txt, llms.txt
           python3 tools/city_site.py _site charleston   # same map for the City of Charleston, from data/charleston/
+          python3 tools/growth.py page $M && cp growth/growth.css growth/growth.js $M/growth/   # permits, traffic counts, commute, approvals
           python3 tools/root_page.py _site   # zoningrecord.com/: pick a city
           # ship only the data files the pages read (the generators above read data/ from the repo)
           find $M/data -type f ! -path "$M/data/minutes/*" ! -path "$M/data/prop/*" ! \( -name properties.json -o -name props-lite.json -o -name cases-lite.json -o -name neighborhoods.json -o -name neighborhood-shapes.json -o -name upcoming.json -o -name market-summary.json -o -name videos.json -o -name video-moments.json -o -name faq.json -o -name code-standards.json -o -name summary.json -o -name addresses.json \) -delete

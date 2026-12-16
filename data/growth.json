@@ -1,0 +1,1423 @@
+{
+ "permits": [
+  {
+   "year": 1990,
+   "single": 518,
+   "multi": 0,
+   "value": 52799481
+  },
+  {
+   "year": 1991,
+   "single": 480,
+   "multi": 0,
+   "value": 51207283
+  },
+  {
+   "year": 1992,
+   "single": 518,
+   "multi": 4,
+   "value": 64180766
+  },
+  {
+   "year": 1993,
+   "single": 597,
+   "multi": 0,
+   "value": 66463966
+  },
+  {
+   "year": 1994,
+   "single": 696,
+   "multi": 0,
+   "value": 79008220
+  },
+  {
+   "year": 1995,
+   "single": 643,
+   "multi": 0,
+   "value": 75046863
+  },
+  {
+   "year": 1996,
+   "single": 715,
+   "multi": 3,
+   "value": 83340391
+  },
+  {
+   "year": 1997,
+   "single": 819,
+   "multi": 7,
+   "value": 94798155
+  },
+  {
+   "year": 1998,
+   "single": 915,
+   "multi": 684,
+   "value": 143672736
+  },
+  {
+   "year": 1999,
+   "single": 1553,
+   "multi": 142,
+   "value": 187441126
+  },
+  {
+   "year": 2000,
+   "single": 1109,
+   "multi": 448,
+   "value": 259993125
+  },
+  {
+   "year": 2001,
+   "single": 790,
+   "multi": 401,
+   "value": 179476605
+  },
+  {
+   "year": 2002,
+   "single": 885,
+   "multi": 121,
+   "value": 171140097
+  },
+  {
+   "year": 2003,
+   "single": 930,
+   "multi": 8,
+   "value": 157405627
+  },
+  {
+   "year": 2004,
+   "single": 960,
+   "multi": 56,
+   "value": 203121000
+  },
+  {
+   "year": 2005,
+   "single": 845,
+   "multi": 469,
+   "value": 267702359
+  },
+  {
+   "year": 2006,
+   "single": 829,
+   "multi": 253,
+   "value": 235395355
+  },
+  {
+   "year": 2007,
+   "single": 361,
+   "multi": 0,
+   "value": 114665284
+  },
+  {
+   "year": 2008,
+   "single": 230,
+   "multi": 287,
+   "value": 110625190
+  },
+  {
+   "year": 2009,
+   "single": 161,
+   "multi": 5,
+   "value": 51470212
+  },
+  {
+   "year": 2010,
+   "single": 226,
+   "multi": 0,
+   "value": 73558508
+  },
+  {
+   "year": 2011,
+   "single": 269,
+   "multi": 553,
+   "value": 119477237
+  },
+  {
+   "year": 2012,
+   "single": 492,
+   "multi": 595,
+   "value": 194809398
+  },
+  {
+   "year": 2013,
+   "single": 796,
+   "multi": 415,
+   "value": 288343556
+  },
+  {
+   "year": 2014,
+   "single": 739,
+   "multi": 593,
+   "value": 326540060
+  },
+  {
+   "year": 2015,
+   "single": 940,
+   "multi": 401,
+   "value": 370205242
+  },
+  {
+   "year": 2016,
+   "single": 959,
+   "multi": 591,
+   "value": 383922274
+  },
+  {
+   "year": 2017,
+   "single": 776,
+   "multi": 899,
+   "value": 487879190
+  },
+  {
+   "year": 2018,
+   "single": 781,
+   "multi": 280,
+   "value": 365095304
+  },
+  {
+   "year": 2019,
+   "single": 547,
+   "multi": 0,
+   "value": 216213786
+  },
+  {
+   "year": 2020,
+   "single": 660,
+   "multi": 476,
+   "value": 309272637
+  },
+  {
+   "year": 2021,
+   "single": 698,
+   "multi": 316,
+   "value": 308082640
+  },
+  {
+   "year": 2022,
+   "single": 478,
+   "multi": 98,
+   "value": 261324583
+  },
+  {
+   "year": 2023,
+   "single": 309,
+   "multi": 8,
+   "value": 186192000
+  },
+  {
+   "year": 2024,
+   "single": 210,
+   "multi": 0,
+   "value": 183637425
+  },
+  {
+   "year": 2025,
+   "single": 240,
+   "multi": 0,
+   "value": 172377000
+  }
+ ],
+ "traffic": [
+  {
+   "station": 127,
+   "road": "US-17 on the Ravenel Bridge",
+   "where": "I-26 to Coleman Blvd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 75500,
+     "segment": "U.S. 78 TO S.C. 703"
+    },
+    {
+     "year": 2007,
+     "aadt": 78100,
+     "segment": "U.S. 78 TO S.C. 703"
+    },
+    {
+     "year": 2008,
+     "aadt": 74900,
+     "segment": "U.S. 78 TO S.C. 703"
+    },
+    {
+     "year": 2009,
+     "aadt": 75500,
+     "segment": "U.S. 78 TO S.C. 703"
+    },
+    {
+     "year": 2010,
+     "aadt": 76455,
+     "segment": "I-26 TO SC-703"
+    },
+    {
+     "year": 2011,
+     "aadt": 77500,
+     "segment": "I- 26 TO SC 703"
+    },
+    {
+     "year": 2012,
+     "aadt": 75500,
+     "segment": "I- 26 TO SC 703"
+    },
+    {
+     "year": 2013,
+     "aadt": 82600,
+     "segment": "I- 26 TO SC 703"
+    },
+    {
+     "year": 2014,
+     "aadt": 83800,
+     "segment": "I- 26 TO SC 703"
+    },
+    {
+     "year": 2015,
+     "aadt": 92700,
+     "segment": "I- 26 TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2016,
+     "aadt": 94300,
+     "segment": "I- 26 TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2017,
+     "aadt": 96800,
+     "segment": "I- 26 TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2018,
+     "aadt": 96300,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 97900,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 77200,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 90900,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 94400,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2023,
+     "aadt": 94100,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2024,
+     "aadt": 95300,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    },
+    {
+     "year": 2025,
+     "aadt": 98900,
+     "segment": "I- 26 (INTERSTATE 26) TO SC 703 (W COLEMAN BLVD)"
+    }
+   ]
+  },
+  {
+   "station": 131,
+   "road": "US-17 (Johnnie Dodds Blvd)",
+   "where": "Houston Northcutt Blvd to I-526",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 45300,
+     "segment": "S-56 TO I-526"
+    },
+    {
+     "year": 2007,
+     "aadt": 44000,
+     "segment": "S-56 TO I-526"
+    },
+    {
+     "year": 2008,
+     "aadt": 42300,
+     "segment": "S-56 TO I-526"
+    },
+    {
+     "year": 2009,
+     "aadt": 42300,
+     "segment": "S-56 TO I-526"
+    },
+    {
+     "year": 2010,
+     "aadt": 46100,
+     "segment": "S-56 TO I-526"
+    },
+    {
+     "year": 2011,
+     "aadt": 46100,
+     "segment": "S- 56 TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2012,
+     "aadt": 46100,
+     "segment": "S- 56 TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2013,
+     "aadt": 47400,
+     "segment": "S- 56 TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2014,
+     "aadt": 41800,
+     "segment": "S- 56 TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2015,
+     "aadt": 46700,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2016,
+     "aadt": 45800,
+     "segment": "S- 56 (MATHIS FERRY RD) TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2017,
+     "aadt": 51100,
+     "segment": "S- 56 (MATHIS FERRY RD) TO I- 526, SC 526 SPR"
+    },
+    {
+     "year": 2018,
+     "aadt": 50900,
+     "segment": "S- 56 (MATHIS FERRY RD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2019,
+     "aadt": 57300,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2020,
+     "aadt": 56000,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2021,
+     "aadt": 68500,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2022,
+     "aadt": 76200,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2023,
+     "aadt": 74100,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2024,
+     "aadt": 81200,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526), SC 526 SPR"
+    },
+    {
+     "year": 2025,
+     "aadt": 81300,
+     "segment": "S- 56 (HOUSTON NORTHCUTT BLVD) TO I- 526 (INTERSTATE 526)"
+    }
+   ]
+  },
+  {
+   "station": 133,
+   "road": "US-17 north",
+   "where": "Isle of Palms Connector to SC-41",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 38300,
+     "segment": "Mt. Pleasant C/L To SC 41"
+    },
+    {
+     "year": 2007,
+     "aadt": 38000,
+     "segment": "Mt. Pleasant C/L To SC 41"
+    },
+    {
+     "year": 2008,
+     "aadt": 37100,
+     "segment": "SC-517 To SC-41"
+    },
+    {
+     "year": 2009,
+     "aadt": 36800,
+     "segment": "SC-517 To SC-41"
+    },
+    {
+     "year": 2010,
+     "aadt": 35400,
+     "segment": "SC-517 to SC-41"
+    },
+    {
+     "year": 2011,
+     "aadt": 35400,
+     "segment": "SC 517 TO SC 41"
+    },
+    {
+     "year": 2012,
+     "aadt": 35400,
+     "segment": "SC 517 TO SC 41"
+    },
+    {
+     "year": 2013,
+     "aadt": 36200,
+     "segment": "SC 517 TO SC 41"
+    },
+    {
+     "year": 2014,
+     "aadt": 32500,
+     "segment": "SC 517 TO SC 41"
+    },
+    {
+     "year": 2015,
+     "aadt": 44500,
+     "segment": "SC 517 TO SC 41 (HIGHWAY 41)"
+    },
+    {
+     "year": 2016,
+     "aadt": 55900,
+     "segment": "SC 517 TO SC 41 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2017,
+     "aadt": 50900,
+     "segment": "SC 517 TO SC 41 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2018,
+     "aadt": 52900,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR) TO SC 41 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2019,
+     "aadt": 52800,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2020,
+     "aadt": 48900,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2021,
+     "aadt": 58500,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2022,
+     "aadt": 61000,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2023,
+     "aadt": 64100,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2024,
+     "aadt": 63500,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    },
+    {
+     "year": 2025,
+     "aadt": 66200,
+     "segment": "SC 517 (ISLE OF PALMS CONNECTOR), L- 8185 TO SC 41 (N HIGHWAY 17), S- 2431"
+    }
+   ]
+  },
+  {
+   "station": 135,
+   "road": "US-17 north of SC-41",
+   "where": "SC-41 to Fifteen Mile Landing Rd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 31700,
+     "segment": "S.C. 41 TO S-584"
+    },
+    {
+     "year": 2007,
+     "aadt": 30600,
+     "segment": "S.C. 41 TO S-584"
+    },
+    {
+     "year": 2008,
+     "aadt": 28300,
+     "segment": "S.C. 41 TO S-584"
+    },
+    {
+     "year": 2009,
+     "aadt": 30700,
+     "segment": "S.C. 41 TO S-584"
+    },
+    {
+     "year": 2010,
+     "aadt": 31800,
+     "segment": "SC-41 tO S-584"
+    },
+    {
+     "year": 2011,
+     "aadt": 28900,
+     "segment": "SC 41 TO S- 584"
+    },
+    {
+     "year": 2012,
+     "aadt": 28900,
+     "segment": "SC 41 TO S- 584"
+    },
+    {
+     "year": 2013,
+     "aadt": 29600,
+     "segment": "SC 41 TO S- 584"
+    },
+    {
+     "year": 2014,
+     "aadt": 26300,
+     "segment": "SC 41 TO S- 584"
+    },
+    {
+     "year": 2015,
+     "aadt": 37300,
+     "segment": "SC 41 (HIGHWAY 41) TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2016,
+     "aadt": 38600,
+     "segment": "SC 41 (N HIGHWAY 17) TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2017,
+     "aadt": 39700,
+     "segment": "SC 41 (N HIGHWAY 17) TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2018,
+     "aadt": 41200,
+     "segment": "SC 41 (N HIGHWAY 17) TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 41500,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 38400,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 50400,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 52600,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2023,
+     "aadt": 55300,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2024,
+     "aadt": 54700,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    },
+    {
+     "year": 2025,
+     "aadt": 57100,
+     "segment": "SC 41 (N HIGHWAY 17), S- 2431 TO S- 584 (FIFTEEN MILE LANDING RD)"
+    }
+   ]
+  },
+  {
+   "station": 193,
+   "road": "SC-41",
+   "where": "US-17 to Joe Rouse Rd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 19100,
+     "segment": "U.S. 17/701 TO S-2057"
+    },
+    {
+     "year": 2007,
+     "aadt": 20400,
+     "segment": "U.S. 17/701 TO S-2057"
+    },
+    {
+     "year": 2008,
+     "aadt": 20400,
+     "segment": "U.S. 17/701 TO S-2057"
+    },
+    {
+     "year": 2009,
+     "aadt": 18500,
+     "segment": "U.S. 17/701 TO S-2057"
+    },
+    {
+     "year": 2010,
+     "aadt": 18300,
+     "segment": "U.S. 17 to S-2057"
+    },
+    {
+     "year": 2011,
+     "aadt": 18300,
+     "segment": "US 17 TO L- 2057"
+    },
+    {
+     "year": 2012,
+     "aadt": 19300,
+     "segment": "US 17 TO L- 2057"
+    },
+    {
+     "year": 2013,
+     "aadt": 19700,
+     "segment": "US 17 TO L- 2057"
+    },
+    {
+     "year": 2014,
+     "aadt": 19400,
+     "segment": "US 17 TO L- 2057"
+    },
+    {
+     "year": 2015,
+     "aadt": 22400,
+     "segment": "US 17 (N HIGHWAY 17) TO L- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2016,
+     "aadt": 23400,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 2057"
+    },
+    {
+     "year": 2017,
+     "aadt": 24800,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 2057"
+    },
+    {
+     "year": 2018,
+     "aadt": 25800,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 27400,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 25400,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 23500,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 24500,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2023,
+     "aadt": 25000,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2024,
+     "aadt": 24800,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    },
+    {
+     "year": 2025,
+     "aadt": 26200,
+     "segment": "US 17 (N HIGHWAY 17), S- 2431 TO S- 2057 (JOE ROUSE RD)"
+    }
+   ]
+  },
+  {
+   "station": 2519,
+   "road": "I-526",
+   "where": "Long Point Rd to Mathis Ferry Rd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 44400,
+     "segment": "S-97 To S-56"
+    },
+    {
+     "year": 2007,
+     "aadt": 45300,
+     "segment": "S-97 To S-56"
+    },
+    {
+     "year": 2008,
+     "aadt": 45200,
+     "segment": "S-97 To S-56"
+    },
+    {
+     "year": 2009,
+     "aadt": 44700,
+     "segment": "S-97 To S-56"
+    },
+    {
+     "year": 2010,
+     "aadt": 45600,
+     "segment": "S-97 to S-56"
+    },
+    {
+     "year": 2011,
+     "aadt": 44600,
+     "segment": "S- 97 TO S- 56"
+    },
+    {
+     "year": 2012,
+     "aadt": 44600,
+     "segment": "S- 97 TO S- 56"
+    },
+    {
+     "year": 2013,
+     "aadt": 48800,
+     "segment": "S- 97 TO S- 56"
+    },
+    {
+     "year": 2014,
+     "aadt": 51500,
+     "segment": "S- 97 TO S- 56"
+    },
+    {
+     "year": 2015,
+     "aadt": 52500,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2016,
+     "aadt": 57300,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2017,
+     "aadt": 58500,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2018,
+     "aadt": 57100,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 59000,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 49000,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 57700,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 59700,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2023,
+     "aadt": 61800,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2024,
+     "aadt": 61300,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    },
+    {
+     "year": 2025,
+     "aadt": 61900,
+     "segment": "S- 97 (LONG POINT RD) TO S- 56 (MATHIS FERRY RD)"
+    }
+   ]
+  },
+  {
+   "station": 339,
+   "road": "Long Point Rd",
+   "where": "I-526 to Whipple Rd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 23800,
+     "segment": "I-526 To S-72"
+    },
+    {
+     "year": 2007,
+     "aadt": 23300,
+     "segment": "I-526 To S-72"
+    },
+    {
+     "year": 2008,
+     "aadt": 22000,
+     "segment": "I-526 To S-72"
+    },
+    {
+     "year": 2009,
+     "aadt": 23700,
+     "segment": "I-526 To S-72"
+    },
+    {
+     "year": 2010,
+     "aadt": 22900,
+     "segment": "I-526 To S-72"
+    },
+    {
+     "year": 2011,
+     "aadt": 23900,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2012,
+     "aadt": 24900,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2013,
+     "aadt": 25300,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2014,
+     "aadt": 24900,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2015,
+     "aadt": 23400,
+     "segment": "I- 526 (I 526) TO S- 72"
+    },
+    {
+     "year": 2016,
+     "aadt": 25400,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2017,
+     "aadt": 24900,
+     "segment": "I- 526 TO S- 72"
+    },
+    {
+     "year": 2018,
+     "aadt": 25900,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 27100,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 25100,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 25300,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 26400,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2023,
+     "aadt": 27700,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2024,
+     "aadt": 27400,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    },
+    {
+     "year": 2025,
+     "aadt": 28600,
+     "segment": "I- 526 (INTERSTATE 526) TO S- 72 (WHIPPLE RD)"
+    }
+   ]
+  },
+  {
+   "station": 691,
+   "road": "Isle of Palms Connector",
+   "where": "Rifle Range Rd to US-17",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 23900,
+     "segment": "S-51 to US 17"
+    },
+    {
+     "year": 2007,
+     "aadt": 23600,
+     "segment": "S-51 to US 17"
+    },
+    {
+     "year": 2008,
+     "aadt": 23600,
+     "segment": "S-51 to US 17"
+    },
+    {
+     "year": 2009,
+     "aadt": 23600,
+     "segment": "S-51 to US 17"
+    },
+    {
+     "year": 2010,
+     "aadt": 19200,
+     "segment": "S-51 to US 17"
+    },
+    {
+     "year": 2011,
+     "aadt": 17300,
+     "segment": "S- 51 TO US 17"
+    },
+    {
+     "year": 2012,
+     "aadt": 16600,
+     "segment": "S- 51 TO US 17"
+    },
+    {
+     "year": 2013,
+     "aadt": 17100,
+     "segment": "S- 51 TO US 17"
+    },
+    {
+     "year": 2014,
+     "aadt": 15500,
+     "segment": "S- 51 TO US 17"
+    },
+    {
+     "year": 2015,
+     "aadt": 18900,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2016,
+     "aadt": 21000,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2017,
+     "aadt": 21300,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2018,
+     "aadt": 21200,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17)"
+    },
+    {
+     "year": 2019,
+     "aadt": 24000,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2020,
+     "aadt": 22200,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2021,
+     "aadt": 26900,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2022,
+     "aadt": 28100,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2023,
+     "aadt": 29500,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2024,
+     "aadt": 29200,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    },
+    {
+     "year": 2025,
+     "aadt": 22200,
+     "segment": "S- 51 (RIFLE RANGE RD) TO US 17 (N HIGHWAY 17), L- 8185"
+    }
+   ]
+  },
+  {
+   "station": 141,
+   "road": "Coleman Blvd",
+   "where": "US-17 to Vincent Dr",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 31100,
+     "segment": "U.S. 17 TO S-269"
+    },
+    {
+     "year": 2007,
+     "aadt": 33800,
+     "segment": "U.S. 17 TO S-269"
+    },
+    {
+     "year": 2008,
+     "aadt": 31100,
+     "segment": "U.S. 17 TO S-269"
+    },
+    {
+     "year": 2009,
+     "aadt": 31200,
+     "segment": "U.S. 17 TO S-269"
+    },
+    {
+     "year": 2010,
+     "aadt": 30100,
+     "segment": "US-17 to S-269"
+    },
+    {
+     "year": 2011,
+     "aadt": 32800,
+     "segment": "US 17 TO S- 269"
+    },
+    {
+     "year": 2012,
+     "aadt": 31400,
+     "segment": "US 17 TO S- 269"
+    },
+    {
+     "year": 2013,
+     "aadt": 32100,
+     "segment": "US 17 TO S- 269"
+    },
+    {
+     "year": 2014,
+     "aadt": 28800,
+     "segment": "US 17 TO S- 269"
+    },
+    {
+     "year": 2015,
+     "aadt": 26700,
+     "segment": "US 17 (SAVANNAH HWY) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2016,
+     "aadt": 34400,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2017,
+     "aadt": 35200,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2018,
+     "aadt": 36600,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2019,
+     "aadt": 37300,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2020,
+     "aadt": 34500,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2021,
+     "aadt": 34200,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2022,
+     "aadt": 35700,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2023,
+     "aadt": 37500,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2024,
+     "aadt": 37100,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    },
+    {
+     "year": 2025,
+     "aadt": 38300,
+     "segment": "US 17 (N HIGHWAY 17) TO S- 269 (VINCENT DR)"
+    }
+   ]
+  },
+  {
+   "station": 309,
+   "road": "Rifle Range Rd",
+   "where": "Ben Sawyer Blvd to Bowman Rd",
+   "counts": [
+    {
+     "year": 2006,
+     "aadt": 14100,
+     "segment": "S.C. 703 TO S-1326"
+    },
+    {
+     "year": 2007,
+     "aadt": 13100,
+     "segment": "S.C. 703 TO S-1326"
+    },
+    {
+     "year": 2008,
+     "aadt": 14100,
+     "segment": "S.C. 703 TO S-1326"
+    },
+    {
+     "year": 2009,
+     "aadt": 14100,
+     "segment": "S.C. 703 TO S-1326"
+    },
+    {
+     "year": 2010,
+     "aadt": 13200,
+     "segment": "S.C. 703 TO S-1326"
+    },
+    {
+     "year": 2011,
+     "aadt": 13500,
+     "segment": "SC 703 TO S- 1326"
+    },
+    {
+     "year": 2012,
+     "aadt": 15500,
+     "segment": "SC 703 TO S- 1326"
+    },
+    {
+     "year": 2013,
+     "aadt": 15800,
+     "segment": "SC 703 TO S- 1326"
+    },
+    {
+     "year": 2014,
+     "aadt": 14200,
+     "segment": "SC 703 TO S- 1326"
+    },
+    {
+     "year": 2015,
+     "aadt": 12000,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326"
+    },
+    {
+     "year": 2016,
+     "aadt": 12300,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326"
+    },
+    {
+     "year": 2017,
+     "aadt": 13100,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326"
+    },
+    {
+     "year": 2018,
+     "aadt": 14100,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD)"
+    },
+    {
+     "year": 2019,
+     "aadt": 13300,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD)"
+    },
+    {
+     "year": 2020,
+     "aadt": 12700,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD)"
+    },
+    {
+     "year": 2021,
+     "aadt": 13100,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD)"
+    },
+    {
+     "year": 2022,
+     "aadt": 15200,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD), L- 6670"
+    },
+    {
+     "year": 2023,
+     "aadt": 13100,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD), L- 6670"
+    },
+    {
+     "year": 2024,
+     "aadt": 14300,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD), L- 6670"
+    },
+    {
+     "year": 2025,
+     "aadt": 16200,
+     "segment": "SC 703 (BEN SAWYER BLVD) TO S- 1326 (BOWMAN RD), L- 6670"
+    }
+   ]
+  }
+ ],
+ "commute": [
+  {
+   "year": 2010,
+   "minutes": 20.8
+  },
+  {
+   "year": 2011,
+   "minutes": 22.8
+  },
+  {
+   "year": 2012,
+   "minutes": 22.8
+  },
+  {
+   "year": 2013,
+   "minutes": 21.6
+  },
+  {
+   "year": 2014,
+   "minutes": 22.8
+  },
+  {
+   "year": 2015,
+   "minutes": 21.0
+  },
+  {
+   "year": 2016,
+   "minutes": 21.6
+  },
+  {
+   "year": 2017,
+   "minutes": 22.8
+  },
+  {
+   "year": 2018,
+   "minutes": 24.9
+  },
+  {
+   "year": 2019,
+   "minutes": 25.0
+  },
+  {
+   "year": 2021,
+   "minutes": 25.0
+  },
+  {
+   "year": 2022,
+   "minutes": 24.0
+  },
+  {
+   "year": 2023,
+   "minutes": 24.5
+  },
+  {
+   "year": 2024,
+   "minutes": 24.9
+  },
+  {
+   "year": 2025,
+   "minutes": 22.2
+  }
+ ],
+ "approvals": [
+  {
+   "year": 2017,
+   "rezonings": 3,
+   "subdivisions": 10,
+   "commercial_design": 19
+  },
+  {
+   "year": 2018,
+   "rezonings": 16,
+   "subdivisions": 11,
+   "commercial_design": 35
+  },
+  {
+   "year": 2019,
+   "rezonings": 20,
+   "subdivisions": 9,
+   "commercial_design": 35
+  },
+  {
+   "year": 2020,
+   "rezonings": 14,
+   "subdivisions": 4,
+   "commercial_design": 22
+  },
+  {
+   "year": 2021,
+   "rezonings": 5,
+   "subdivisions": 6,
+   "commercial_design": 14
+  },
+  {
+   "year": 2022,
+   "rezonings": 15,
+   "subdivisions": 5,
+   "commercial_design": 27
+  },
+  {
+   "year": 2023,
+   "rezonings": 11,
+   "subdivisions": 9,
+   "commercial_design": 24
+  },
+  {
+   "year": 2024,
+   "rezonings": 7,
+   "subdivisions": 6,
+   "commercial_design": 24
+  },
+  {
+   "year": 2025,
+   "rezonings": 16,
+   "subdivisions": 3,
+   "commercial_design": 29
+  },
+  {
+   "year": 2026,
+   "rezonings": 16,
+   "subdivisions": 7,
+   "commercial_design": 19
+  }
+ ],
+ "approvals_through": "2026-11-10",
+ "sources": {
+  "permits": "https://www.census.gov/construction/bps/",
+  "traffic": "https://www.scdot.org/travel/travel-trafficdata.aspx",
+  "commute": "https://data.census.gov/table/ACSDT1Y2024.B08013?g=160XX00US4548535"
+ },
+ "updated": "2026-12-16"
+}
