@@ -304,6 +304,11 @@
 "s": 200,
 "w": "requested"
 },
+"http://www.tompsc.com/DocumentCenter/View/24332": {
+"d": "2026-12-17",
+"s": 200,
+"w": "requested"
+},
 "http://www.tompsc.com/DocumentCenter/View/24333": {
 "d": "2026-12-07",
 "s": 200,
@@ -2389,6 +2394,10 @@
 "d": "2026-12-07",
 "s": 200
 },
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_10282026-2284": {
+"d": "2026-12-17",
+"s": 200
+},
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_10292018-357": {
 "d": "2026-12-07",
 "s": 200
@@ -2469,12 +2478,20 @@
 "d": "2026-12-07",
 "s": 200
 },
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11092026-2285": {
+"d": "2026-12-17",
+"s": 200
+},
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102020-861": {
 "d": "2026-12-07",
 "s": 200
 },
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102025-2051": {
 "d": "2026-12-07",
+"s": 200
+},
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102026-2295": {
+"d": "2026-12-17",
 "s": 200
 },
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11112019-637": {
@@ -2791,6 +2808,10 @@
 },
 "https://www.tompsc.com/DocumentCenter/View/22487": {
 "d": "2026-12-07",
+"s": 404
+},
+"https://www.tompsc.com/DocumentCenter/View/22488": {
+"d": "2026-12-17",
 "s": 404
 },
 "https://www.tompsc.com/DocumentCenter/View/22490": {
@@ -3165,6 +3186,11 @@
 "d": "2026-12-07",
 "s": 200
 },
+"https://www.tompsc.com/DocumentCenter/View/24973": {
+"d": "2026-12-17",
+"s": 200,
+"w": "requested"
+},
 "https://www.tompsc.com/DocumentCenter/View/24974": {
 "d": "2026-12-07",
 "s": 200
@@ -3229,9 +3255,19 @@
 "d": "2026-12-07",
 "s": 200
 },
+"https://www.tompsc.com/DocumentCenter/View/25416": {
+"d": "2026-12-17",
+"s": 200,
+"w": "requested"
+},
 "https://www.tompsc.com/DocumentCenter/View/25417": {
 "d": "2026-12-07",
 "s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/25418": {
+"d": "2026-12-17",
+"s": 200,
+"w": "requested"
 },
 "https://www.tompsc.com/DocumentCenter/View/25455": {
 "d": "2026-12-07",
@@ -3292,6 +3328,11 @@
 "https://www.tompsc.com/DocumentCenter/View/25717": {
 "d": "2026-12-07",
 "s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/25718": {
+"d": "2026-12-17",
+"s": 200,
+"w": "requested"
 },
 "https://www.tompsc.com/DocumentCenter/View/25719": {
 "d": "2026-12-07",
@@ -4443,6 +4484,3890 @@
 },
 "https://www.tompsc.com/DocumentCenter/View/29079/212-King-Street---6122": {
 "d": "2026-12-07",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29086/213-King-Street---6119": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172258/https://www.tompsc.com/DocumentCenter/View/29086/213-King-Street---6119"
+},
+"https://www.tompsc.com/DocumentCenter/View/29091/215-King-Street---6118": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172321/https://www.tompsc.com/DocumentCenter/View/29091/215-King-Street---6118"
+},
+"https://www.tompsc.com/DocumentCenter/View/29094/216-Bennett-Street---615001": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172346/https://www.tompsc.com/DocumentCenter/View/29094/216-Bennett-Street---615001"
+},
+"https://www.tompsc.com/DocumentCenter/View/29096/216-Live-Oak-Drive---6232": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172409/https://www.tompsc.com/DocumentCenter/View/29096/216-Live-Oak-Drive---6232"
+},
+"https://www.tompsc.com/DocumentCenter/View/29097/217-Bennett-Street---6140": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172432/https://www.tompsc.com/DocumentCenter/View/29097/217-Bennett-Street---6140"
+},
+"https://www.tompsc.com/DocumentCenter/View/29098/217-Church-Street---6198": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172457/https://www.tompsc.com/DocumentCenter/View/29098/217-Church-Street---6198"
+},
+"https://www.tompsc.com/DocumentCenter/View/29099/217-King-Street---6117": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172520/https://www.tompsc.com/DocumentCenter/View/29099/217-King-Street---6117"
+},
+"https://www.tompsc.com/DocumentCenter/View/29100/218-Center-Street---6049": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172543/https://www.tompsc.com/DocumentCenter/View/29100/218-Center-Street---6049"
+},
+"https://www.tompsc.com/DocumentCenter/View/29101/218-King-Street---612301": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172607/https://www.tompsc.com/DocumentCenter/View/29101/218-King-Street---612301"
+},
+"https://www.tompsc.com/DocumentCenter/View/29105/219-Pitt-Street---592401": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172630/https://www.tompsc.com/DocumentCenter/View/29105/219-Pitt-Street---592401"
+},
+"https://www.tompsc.com/DocumentCenter/View/29108/220-Queen-Street---609301": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172653/https://www.tompsc.com/DocumentCenter/View/29108/220-Queen-Street---609301"
+},
+"https://www.tompsc.com/DocumentCenter/View/29109/220-Queen-Street---6093": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172715/https://www.tompsc.com/DocumentCenter/View/29109/220-Queen-Street---6093"
+},
+"https://www.tompsc.com/DocumentCenter/View/29111/221-Queen-Street---6097": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172739/https://www.tompsc.com/DocumentCenter/View/29111/221-Queen-Street---6097"
+},
+"https://www.tompsc.com/DocumentCenter/View/29111/221-Queen-Street---6097?bidId=": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172803/https://www.tompsc.com/DocumentCenter/View/29111/221-Queen-Street---6097?bidId="
+},
+"https://www.tompsc.com/DocumentCenter/View/29112/222-Center-Street---6050": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172857/https://www.tompsc.com/DocumentCenter/View/29112/222-Center-Street---6050"
+},
+"https://www.tompsc.com/DocumentCenter/View/29113/223-Bennett-Street---6139": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172918/https://www.tompsc.com/DocumentCenter/View/29113/223-Bennett-Street---6139"
+},
+"https://www.tompsc.com/DocumentCenter/View/29113/223-Bennett-Street---6139?bidId=": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217172941/https://www.tompsc.com/DocumentCenter/View/29113/223-Bennett-Street---6139?bidId="
+},
+"https://www.tompsc.com/DocumentCenter/View/29114/223-Center-Street---6056": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217173040/https://www.tompsc.com/DocumentCenter/View/29114/223-Center-Street---6056"
+},
+"https://www.tompsc.com/DocumentCenter/View/29115/223-Pitt-Street---592301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29117/223-Pitt-Street---5923": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29118/224-Queen-Street---6094": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217173124/https://www.tompsc.com/DocumentCenter/View/29118/224-Queen-Street---6094"
+},
+"https://www.tompsc.com/DocumentCenter/View/29122/226-Middle-Street---6012?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29124/231-Bennett-Street---6137": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29124/231-Bennett-Street---6137?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29125/234-Middle-Street---6011": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29126/235-Bennett-Street---613601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29127/235-Bennett-Street---6136": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29131/237-Bennett-Street---613501": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29132/237-Bennett-Street---6135": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29132/237-Bennett-Street---6135?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29133/237-Middle-Street---6045": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29136/241-Middle-Street---602501": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29139/242-Bennett-Street---6153": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29141/242-Middle-Street---6010": {
+"d": "2026-12-17",
+"s": 200,
+"w": "https://web.archive.org/web/20261217173201/https://www.tompsc.com/DocumentCenter/View/29141/242-Middle-Street---6010"
+},
+"https://www.tompsc.com/DocumentCenter/View/29142/245-Bennett-Street---6133": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29143/251-Bennett-Street---6132": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29145/256-Magwood-Lane---6231": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29152/301-Center-Street---6055": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29153/301-McCants-Drive---6082": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29155/301-Morrison-Street---6166": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29158/302-Bank-Street---627001": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29159/302-Bank-Street---6270": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29160/302-Bennett-Street---615401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29161/302-Bennett-Street---6154": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29162/302-King-Street---6134": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29163/303-Hibben-Street---6230": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29165/333-Bennett-Street---616402": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29167/303-Venning-Street---6263": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29168/304-Bank-Street---611401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29169/304-Bank-Street---6114": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29172/304-Morrison-Street---616201": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29173/304-Morrison-Street---6162": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29175/305-Church-Street---424601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29176/305-Church-Street---4246": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29177/305-McCants-Drive---6083": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29178/305-McCormick-Street---4216": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29179/305-Pitt-Street---592101": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29181/307-Morrison-Street----4235": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29182/307-Queen-Street---6275": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29186/307-Venning-Street---6188": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29189/308-Center-Street---605201": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29192/308-McCormick-Street---6078": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29195/309-Bennett-Street---423801": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29197/309-Hibben-Street---4247": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29198/309-McCants-Drive---6084": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29200/310-Bank-Street---611301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29201/310-Bank-Street---6113": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29202/310-Bennett-Street---615501": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29203/310-Bennett-Street---6155": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29208/310-McCormick-Street---6079": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29219/312-Pitt-Street---594301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29220/312-Pitt-Street---5943": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29224/313-King-Street---611601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29225/313-King-Street---6116": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29226/313-Queen-Street---6096": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29227/314-Hibben-Street---621401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29228/314-Hibben-Street---6214": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29230/315-Bennett-Street---613001": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29234/317-Bennett-Street---6129": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29235/317-Middle-Street---6027": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29236/317-Queen-Street---6095": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29242/318-Morrison-Street---6160": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29243/319-Pitt-Street---591901": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29244/319-Pitt-Street---5919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29246/319-Venning-Street---6186": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29246/319-Venning-Street---6186?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29247/320-Bennett-Street---6156": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29248/320-McCants-Drive---6085": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29248/320-McCants-Drive---6085?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29250/320-Venning-Street---6185": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29250/320-Venning-Street---6185?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29254/323-Bennett-Street---6288": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29255/324-Pitt-Street---5944": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29256/327-Bennett-Street---612701": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29259/328-Bennett-Street---6157": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29263/322-Middle-Street---6007": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29264/333-Bennett-Street---6164": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29265/340-Middle-Street---6004": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29265/340-Middle-Street---6004?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29273/370-Schweers-Lane---6038": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29275/376-Schweers-Lane---6039": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29278/402-Patjens-Lane---6212": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29283/404-Church-Street---6196?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29284/404-Patjens-Lane---6001": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29286/407-Pitt-Street---5917": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29287/409-Church-Street---6201": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29289/410-Church-Street---6195": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29290/413-Pitt-Street---5916": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29292/415-Church-Street---6202": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29294/416-Church-Street---6194": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29294/416-Church-Street---6194?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29295/419-Whilden-Street---6174": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29297/420-Church-Street---4250": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29300/425-Whilden-Street---617301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29303/427-Church-Street---6204": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29304/429-Whilden-Street---6172": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29305/430-Church-Street---6192": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29308/435-Whilden-Street---6171": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29309/436-Church-Street---6191": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29311/440-Whilden-Street---617601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29312/440-Whilden-Street---617602": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29313/440-Whilden-Street---6176": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29314/443-Church-Street---6207": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29315/448-Church-Street---6190": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29316/500-Pitt-Street---6272": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29317/503-Pitt-Street---5915": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29320/506-Pitt-Street---5945": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29321/507-Whilden-Street---6169": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29322/510-Pitt-Street---4231": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29323/517-Royall-Avenue---599601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29325/603-Royall-Avenue---5995": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29328/609-Pitt-Street---5914?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29329/609-Royall-Avenue---5994": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29331/611-Pitt-Street---5913": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29333/615-Pitt-Street---5912": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29340/625-Royall-Avenue---599301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29341/625-Royall-Avenue---5993": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29342/627-Pitt-Street---4225": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29342/627-Pitt-Street---4225?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29343/631-Pitt-Street---591001": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29344/631-Pitt-Street---5910": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29345/633-Royall-Avenue---5992": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29346/637-Pitt-Street---4224": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29347/640-Pitt-Street---594901": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29348/640-Pitt-Street---5949": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29348/640-Pitt-Street---5949?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29354/701-Pitt-Street---5909": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29355/704-Pitt-Street---4222": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29356/706-Pitt-Street---5950": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29357/707-Pitt-Street---5908": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29359/707-Royall-Avenue---6279": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29362/711-Pitt-Street---6277": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29363/713-Royall-Avenue---5989": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29364/716-Pitt-Street---5953": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29365/717-Royall-Avenue-5988": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29367/721-Royall-Avenue-5987": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29368/724-Pitt-Street---5955": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29369/728-Pitt-Street---5956": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29370/731-Pitt-Street---5906": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29371/734-Pitt-Street---5957": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29376/740-Pitt-Street---5958": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29377/741-Pitt-Street---590401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29378/741-Pitt-Street---5904": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29379/744-Pitt-Street---5959": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29380/747-Pitt-Street---590301": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29381/747-Pitt-Street---5903": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29382/753-Pitt-Street---5902": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29383/754-Pitt-Street---596001": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29384/754-Pitt-Street---5960": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29388/806-Pitt-Street---5961": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29389/809-Pitt-Street---5901": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29391/813-Pitt-Street---5900": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29391/813-Pitt-Street---5900?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29394/817-Pitt-Street---5899": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29397/826-Pitt-Street---5964": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29398/827-Pitt-Street---589701": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29399/827-Pitt-Street---5897": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29400/833-Pitt-Street---4219": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29401/834-Pitt-Street---5965": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29402/835-Pitt-Street---4220": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29405/840-Pitt-Street---596601": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29406/840-Pitt-Street---5966": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29407/846-Pitt-Street---5967": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29408/903-Royall-Avenue---6289": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29410/907-Royall-Avenue---5984": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29415/915-Royall-Avenue---5982": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29415/915-Royall-Avenue---5982?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29416/916-Pitt-Street---628401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29417/916-Pitt-Street---6284": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29419/918-Pitt-Street---5971": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29420/921-Pitt-Street---589401": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29421/921-Pitt-Street---5894": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29422/922-Pitt-Street---5972": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29424/926-Pitt-Street---5973": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29425/926-Richter-Way---6040": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29426/928-Pitt-Street---6266": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29428/930-Richter-Way---604201": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29429/930-Richter-Way---6042": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29430/931-Pitt-Street---6281": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29430/931-Pitt-Street---6282?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29432/932-Richter-Way---6043": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29433/934-Richter-Way---6044": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29436/948-Pitt-Street---5975": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29440/957-Pitt-Street---589101": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29441/957-Pitt-Street---5891": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29460/724-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29461/107-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29489/A-2-19-404-410-412-Hibben-St-5320100138-22519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29490/S-2-19-1935-N-Smokerise-Way-5830700133-22519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29491/S-3-19-440-Venning-St-5320100182-22519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29492/V-7-19-738-Sinlea-Ave-5321000149-22519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29674/BOZA-Staff-Report-22519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29730/237-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29731/370-Schweers-Lane-Submittal1": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29732/908-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29734/101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29735/107-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29736/107-Bennett-Street---6144": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29737/237-Middle-Street---6045": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29737/237-Middle-Street---6045?bidId=": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29738/908-Pitt-Street---5969": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29739/370-Schweers-Lane---6038": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29740/101-Pitt-Street---5934": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29876/V-9-19-1232-Melvin-Bennett-5600200060-32519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29877/V-10-19-600-Seacoast-Pkwy-6000000614619-32519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29878/V-11-19-825-Armsway-5320300065-32519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29879/V-10-19-600-Seacoast-Pkwy-6000000614619-32519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29935/Starling-Chevrolet-Submittal-wo-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29936/eGroup-Expansion-Submittal-wo-PD-and-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29937/1558-Ben-Sawyer-Cell-Tower-FINAL-DRB-REVISED-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29938/Aloft-Submittal-wo-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29942/Brookgreen-Outparcel-Submittal-wo-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29943/Home-Depot-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/29944/Midtown-Community-Park-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30000/Atlantic-Beach-House-Submittal-wo-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30001/Professional-Dental-Office-Market-at-Mill-Creek-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30002/Hyatt-Place-Towne-Centre-Resubmittal-wo-checklist-32719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30005/Shem-Drive-Mixed-Use-Office-Building-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30008/BOZA-Staff-Report-32519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30139/127-Chicco-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30140/201-Haddrell-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30141/203-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30143/402-Patjens-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30145/101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30146/102-Live-Oak-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30312/309-Bennett-Street----4238": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30331/King-Street-Cookies-405-Coleman-Submittal--41719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30333/Home-Depot-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30336/Scott-Street-Residences-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30353/714-Cherry-Street-5320600236-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30354/299-Bampfield-Drive-51408001299-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30355/1473-Indian-Street-5321000055-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30356/114-Pitt-Street-5320100087-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30357/3033-Caspian-Court-5830300313-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30358/V-19-19-1503-Mathis-Ferry-5590000072-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30359/V-21-19-1489-Hindman-5321000182-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30360/V-22-19-855-Von-Kolnitz-5590000064-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30363/1219--1215-Schirmer-Avenue-5320700271272-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30364/V-20-19-1153-Six-Mile-Rd-5580000926-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30378/V-16-19-1473-Indian-Correspondence-41619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30405/V-13-19-440-Venning-Street-5320100182-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30437/V-19-19-Correspondence-Gates": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30485/BOZA-Staff-Report-42919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30549/237-Middle-Street-Combined": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30616/S-4-19-1321-Bellview-Avenue-5320600158-52019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30617/S-5-19-2035-Hwy-41-5400000229-52019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30618/V-23-19-1933-Telfair-Way-5320900245-52019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30694/Lucy-Beckham-Press-Box-SUB-52919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30695/Moultrie-Plaza-SUB-wo-Checklist-52919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30698/BOZA-Staff-Report-52019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30707/S-5-19-Correspondence-Combined-51719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30781/VIb-301-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30782/VIc-101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30784/VIe-131-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30854/S-6-19-1491-Simmons-5320900109-BnB-62419": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30856/551-Klein-St-5320900254-62419": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30860/Correspondence-for-101-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30868/422-Shannon-Drive-Rehearing-Request-62419": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30939/Gas-Canopy--SUB-wo-checklist-61319": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30940/Midtown-DRB-SUB-wo-checklist": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30941/Pet-Paradise-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30943/AAA-Carwash-Revision-SUB-62619-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/30973/BOZA-Staff-Report-62419": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31037/Kids-R-Kids-SUB2-62619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31048/304-Morrison-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31050/320-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31051/734-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31052/753-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31089/Correspondence-for-304-Morrison-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31107/Publix-Endcap-Final-7519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31108/Aiden-Fabrics-Revision-7519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31206/V-33-19-1513-Mathis-Ferry-5590000073-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31207/V-32-19-440-Whilden-5320100120-179--72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31208/V-31-19-2945-River-Vista-Way-5940300237-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31209/V-29-19-549-Marshgrass-5350200059-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31210/V-28-19-1325-Fairmont-Ave-5320600202-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31211/V-27-19-901-Randall-Dr-5321100033-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31212/V-26-19-52-Montrose-Rd-5350600737--72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31213/A-6-19-721-Nomad-5590200160-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31214/A-5-19-549-Marshgrass-5350200059-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31215/A-7-19-1119-Cotton-Pt-5571300091-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31271/Paisanos-Revisions-SUB-71819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31272/Gas-Canpy-Revison-SUB-71819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31273/Pet-Paradise-SUB-71119pdf---Copy": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31274/Revision-Building-A--SUB-71819-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31275/Chase-Bank-West--Houston-Northcutt-SUB-71819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31276/Chase-Bank-East--Town-Centre-SUB-71819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31277/Oak-Court-SUB-71819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31291/BOZA-Staff-Report-72919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31346/747-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31347/Correspondence-for-301-Center-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31351/129-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31352/200-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31353/301-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31354/302-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31356/404-Patjens-Lane-Submittal1": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31462/Correspondence-for-129-Live-Oak-Drive": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31463/Continuance-Request--304-Morrison-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31469/V-31-19-2945-River-Vista-Way-5940300237-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31470/V-34-19-101-Haddrell-5171500044-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31471/A-9-19-1045-Tupelo-Forest-6150000173-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31472/A-8-19-Earls-Court-Town-Admin-Appeal-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31519/A-8-19-Earls-Court-Town-Admin-Appeal-Deferral-Request-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31520/V-31-19-2945-River-Vista-Way-5940300237-Deferral-Req-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31547/Revision-Building-A--SUB-71819-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31550/LBHS-Softball-Press-Box-SUB-wo-Checklist-81519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31551/First-National-Bank-SUB-81519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31577/BOZA-Staff-Report-82619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31595/304-Morrison-Variance-Request--Withdrawl": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31602/128-Chicco-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31603/101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31604/753-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31605/916-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31606/975-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31607/440-Whilden-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31608/716-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31609/728-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31731/Chick-Fil-A--Johnnie-Dodds--SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31732/Building-A-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31733/Midtown-Community-Park-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31734/Moultrie-Plaza-SUB-wo-checklist-91219": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31735/Chase-Bank-west-SUB3-wo-checklist-91219": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31736/Chase-Bank-East-SUB3-wo-checklist-91219": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31742/S-7-19-684-Atlantic-5320600110--93019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31743/V-35-19-28-Edenton-Rd-5350600756-93019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31744/V-36-19-580-Center-5320900224-93019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31834/BOZA-Staff-Report-93019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31848/V-23-19-754-Pitt-5320900245-Rehearing-Request-82919": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31899/S-8-19-661-Ferry-St-5320600213-102819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31918/237-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31919/304-Morrison-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31920/320-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31922/103-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31923/128-Chicco-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31924/916-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31925/510-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31926/716-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/31952/S-9-19-655-King-5320600184-102819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32061/Chase-Bank-West-Northcutt-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32062/Chase-Bank-East-Towne-Center-SUB-101719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32064/BiLo-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32065/Spring-Hill-Suites-SUB101719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32110/BOZA-Staff-Report-102819": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32153/1799-Hwy-17-SUB2": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32155/325-Coleman-Blvd-SUB-3": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32231/320-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32232/625-Royall-Avenue-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32233/931-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32235/101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32236/106-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32237/111-Hibben-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32239/205-Morrison-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32386/S-10-19-1458-Seminole-5321000096-112519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32387/V-38-19-424-McCants-5320500188-112519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32388/BOZA-Staff-Report-112519": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32429/Legacy-Patriots-Point-Revision-112019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32433/322-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32434/734-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32436/128-Chicco-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32437/131-Middle-Street---Alhambra-Hall": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32438/237-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32441/1458-Seminole-Corr-Montgomery-112019": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32449/A-10-19-Digital-Sign-Appeal-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32454/V-39-19-Coleman-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32455/V-40-19-Rav-Bridge-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32456/V-41-19-SEngals-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32457/V-42-19-Wando-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32458/V-43-19-SEng-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32459/V-44-19-McKnight-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32460/A-15-19-McKnight-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32461/971-Fowler-Ct-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32504/A-16-19-3584-Crosstree-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32505/V-46-19-720-Royall-Ave-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32506/V-47-19-204-Live-Oak-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32508/SpringHillSuites-at-Oakland--SUB-Final-112719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32509/1081-Johnnie-Dodds-SUB-wo-checklist-112719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32510/Garden-Flats-at-Southbay-SUB-wo-checklist-112719": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32511/Opies-Grocery-Station-SUB-12219": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32558/Waters-edge-solar-panels-SUB-12619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32585/BOZA-Staff-Report-121619": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32652/202-McCants-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32653/627-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32654/734-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32655/744-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32656/101-Haddrell-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32657/109-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32698/221-Church-Street---6199": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32733/Withdrawal-of-Demolition-Request-for-744-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32832/803-McCants-5321000130-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32833/1056-Wharf-Indigo-Place-5170400336-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32865/BOZA-Staff-Report-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32897/1081-Johnnie-Dodds-Prelim-11520-wo-checklist": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32900/Broadway-Self-Storage-SUB-11520-wo-checklist": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32902/Coralberry-Cottage-SUB-11520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32903/Southbay-Correspondence-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32910/754-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32911/110-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32912/204-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32913/208-McCormick-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32914/224-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32915/333-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/32916/916-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33032/1093-Washrich-Street-REzoning-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33042/White-Flat-Road-REzoning-Applications": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33100/V-4-2020-110-Longitude-Lane-5350600179-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33102/V-5-2020-1992-Presidio-5581600103-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33103/V-6-2020-1109-Charlotte-Ln-5351500029-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33104/V-7-2020-313-Hobcaw-5140800048-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33105/V-8-2020-1319-Theater-Dr-5580000100-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33106/V-9-2020-1127-Daffodil-Ln-5620800161-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33108/V-11-2020-422-Shannnon-5170300046-2242020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33110/V-4-2020-110-Longitude-Lane-5350600179-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33149/Gregorie-Ferry-ATM-Addition-SUB-21320-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33150/Candlewood-SUB-21320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33152/Opies-SUB-21320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33153/Garden-Flats-SUB-wo-checklist-21320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33154/FCA-Site-Plan-SUB-Combined-21320-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33181/Correspondence--V-11-2020-422-Shannon-Anderson": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33210/Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33229/975-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33230/114-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33231/127-Chicco-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33232/234-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33234/903-Royall-Avenue-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33235/957-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33236/968-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33239/108-Carr-Street-Vested-Rights-Staff-Update": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33420/V-12-12020-30-Isle-of-Hope-5530600276-3302020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33421/S-1-2020-520-King-Street-5320100227-3302020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33422/V-13-20-115-Elizabeth-5320100149-3302020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33474/Tys-Roadside-SUB-31120": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33475/Bull-and-Finch-SUB-complete": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33476/Baker-Collection-SUB-31220": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33478/Palmeto-Grande-Theater-SUB-31220": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33594/01-710-Sparks-Street-Sketch-Plan-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33706/FCA-Master-site-plan-SUB-41620": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33707/Broadway-Self-Storage-SUB-wo-41620": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33708/Springhill-SUB-41620": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33709/Harris-Teeter-Fuel-SUB2-41620": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33758/A-1-2020-Tupelo-Dealership-6250000044-5182020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33759/V-14-2020-1135-Snapdragon-5620800122-5182020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33764/BOZA-Staff-Report-5182020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33768/A-1-2020-Tupelo-Appeal-Request-for-Continuance-542020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33834/1081-Johnnie-Dodds-SUB-wo-cl-51420": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33852/Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33853/Ivybrook-Academy-SUB2-wo-complete-51420": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33901/02-915-McCants-Drive-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33905/04-1435-Six-Mile-Road-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33910/105-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33911/103-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33912/237-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33913/129-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33914/134-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33915/202-McCants-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33916/204-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33917/208-McCormick-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33918/231-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33919/436-Church-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33921/627-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33922/724-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33923/741-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33924/829-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33929/01-Long-Point-PD_Cell-Tower_Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33933/Queens-Court-Rezoning-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33935/958-Key-Colony-Court-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33940/S-2-2020-Bowman-at-Hospital-Dr-5590000070-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33941/V-10-2020-115-Friend-5320500069-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33942/V-15-2020-1210-Clonmel-Place-5411200189-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33943/V-16-2020-302-Bank-Street-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33944/V-17-2020-1054-Phillips-Park-5320700250-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33946/V-10-20-115-Friend-Corr": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33959/S-1-2020-520-King-MPW-Tower-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33962/BOZA-Staff-Report-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/33974/Ivybrook-Academy-SUB-61120": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34009/HT-Fuel-Station-Rivertowne": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34034/Correspondence-for-105-Middle-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34035/Correspondence-for-129-Live-Oak-Drive-Combined": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34036/Correspondence-for-237-Middle-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34037/Correspondence-for-829-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34049/V-16-2020-302-Bank-Street-corr-combined-6292020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34087/9-Pierates-Cruz-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34088/10-Pierates-Cruz-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34089/11-Pierates-Cruz-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34090/104-Mary-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34091/201-McCants-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34093/430-Church-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34094/217-Church-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34095/234-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34096/304-Bank-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34097/309-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34099/410-Church-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34102/840-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34103/744-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34104/754-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34105/827-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34106/975-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34107/932-Richters-Way-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34108/967-Royall-Avenue-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34169/V-16-2020-302-Bank-Street-7272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34170/V-18-2020-514-Deer-St-5320900127-7272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34182/A-2-2020-620-Coral-St-5320600145-7272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34183/Record-of-the-Zoning-Administrator-Case-A-2-2020-7272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34218/104-Mary-Street-Combined-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34219/217-Church-Street-Combined-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34334/Coralberry-Cottage-SUB-71720": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34408/915-Royall-Avenue-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34409/231-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34410/320-McCants-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34411/754-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34459/R-30-20-Speedway-Annex-and-zone-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34460/R-31-20-Village-Dentistry-904-OGT-Road-Overlay-Change-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34475/Combined-231-Bennett-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34503/V-23-2020-324-Pitt-St-5320500050-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34504/V-22-2020-344-Shelmore-3530600415-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34505/V-21-2020-1478-Barbara-Street-5321100049-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34506/V-20-2020-11-Pierates-Cruz-5320900015-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34507/V-19-2020-675-Adluh-5320600032-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34568/910-Johnnie-Dodds-SUB-81320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34569/Bowman-Place-Final-Phase-SUB-81320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34571/Long-Grove-Office--SUB-wo-cl-81320": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34618/126-Hibben-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34619/135-Hibben-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34620/203-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34621/734-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34634/V-20-2020-11-Pierates-Cruz-5320900015-WITHDRAWAL-8312020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34635/V-22-2020-Correspondence-8262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34636/V-23-2020-324-Pitt-Correspondence-8262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34684/R-33-20-North-Hwy-17-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34685/R-34-20-Gregorie-Ferry-Landing-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34686/SP-06-20-1170-RRR-Sketch-Plan-and-LDR-Waiver": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34687/SP-07-20-915-McCants-Sketch-Plan-and-LDR-Waiver": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34741/V-24-2020-647-Fox-Pond-9282020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34742/V-25-2020-3705-Tower-Dr-6140100099-9282020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34743/V-26-2020-1312-Penshell-Pl-5600600223-9282020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34744/V-27-2020-100-Ann-Edwards-Lights-5170000010-9282020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34773/Combined-Correspondence-for-734-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34774/Combined-Correspondence-for-126-Hibben-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34776/Combined-Correspondence-for-203-Center-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34832/Long-Grove-SUB-91720": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34833/910-Johnnie-Dodds-SUB-91720": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34866/957-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34867/224-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34868/301-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34869/324-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34870/BOZA-Case-V-27-2020-Ackerman-Corr": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34889/223-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34941/V-27-2020-100-Ann-Edwards-Lights-5170000010-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34942/V-28-2020-127-Rose-Lane-5320100154-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34943/103-Rose-Lane-5320100169-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34944/V-30-2020-640-Atlantic-St-5320600120-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34945/V-31-2020-750-Atlantic-St-5320600098-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34946/V-32-2020-2361-Chadbury-Lane-5580000514-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34947/V-33-2020-3-William-St-5321300133-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34948/S-3-2020-922-McCants-5320700036-10262020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/34981/R-35-20-PW-Amendment-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35022/826-Pitt-Street-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35024/102-Pitt-Street-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35025/203-Center-Street-Combined-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35026/324-Pitt-Street-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35098/First-Capital-SUB-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35106/Old-Georgetown-Road-Final-DRB-wo-SUB-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35107/GFWFH-SUB-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35108/Coralberry-Cottage-SUB-wo-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35110/910-Johnnie-Doddds-SUB-wo-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35115": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35129/Correspondence-for-206-Ferry-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35131/127-Rose-Lane-Combined-10192020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35240/747-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35241/125-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35242/221-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35243/301-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35244/744-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35429/Correspondence-for-125-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35509/Correspondence-for-10-Pierates-Cruz": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35510/Correspondence-for-305-Church-Street-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35511/Correspondence-for-826-Pitt-Street": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35512/Correspondencce-For-9-Pierates-Cruz": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35541/S-4-2020-Hwy-17N-Old-Course-Lane-Gas-6140000337-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35542/V-34-2020-3637-Marginal-Rd-6140100125-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35543/V-35-2020-360-Hobcaw-5140700030-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35544/V-36-2020-1506-Checker-Ct-5830300366-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35550/V-37-2020-3705-Tower-Rd-6140100099-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35551/V-38-2020-262-Commonwealth-Rd-5960800260-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35552/V-39-2020-1581-Porcher-Bluff-Rd-5990000018-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35559/BOZA-Staff-Report-1272020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35586/111-Hyer-Street-Submittal-12142020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35600/235-Bennett-Street-submittal-121420": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35601/957-Pitt-St-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35602/218-Center-St-Submittal-12142020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35611/S-4-2020-Correspondence-Combined-11302020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35612/V-36-2020-Correspondence-Combined-11302020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35628/Gregorie-Ferry-WFH-SUB-WO-checklist-113020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35629/910-Johnnie-Dodds-SUB-wo-ch-113020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/35630/Town-Hall-Track-SUB-113020": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36064/204-Live-Oak-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36065/304-Morrison-Complete-Submittal-1421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36074/1051-Theodore-road": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36075/1277-Chuck-Dawley-Blvd-Rezoning-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36081/237-Middle-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36136/A-1-21-32-Montrose-5350600732-12521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36137/A-2-2021-520-Whilden-5320100271-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36138/A-3-2021-3-William-Street-5321300133-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36139/V-1-2021-1896-N-James-Gregarie-5491200163-12521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36145/V-4-2021-1458-Fiddlers-Marsh-5321600003-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36146/V-3-2021-32-Montrose-5350600732-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36177/LiDL-SUB-11421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36178/Regions-Bank-SUB-wo-cl-11421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36179/Baker-Collection-SUB-wo-cl-11421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36180/Town-Hall-Track-SUB-12114": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36181/512-Johnnie-Dodds-Master-Plan-SUB-wo-cl-11421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36182/Tommy-Car-wash-SUB-11421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36208/A-1-2021-Record-of-Zoning-Official-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36209/A-2-2021-Zoning-Official-Corr-Combined-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36210/Record-of-Zoning-Official-A-3-2021-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36211/V-2-2021-Correspondence-Combined-1182021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36227/V-36-2020-1506-Checker-Ct-WITHDRAWAL-1252021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36239/123-Mary-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36240/105-Middle-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36253/94---928-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36271/Tys-Roadside-SUB-12521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36272/LiDL-DRB-support-letter-002": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36279/237-BENNETT-ST-SUBMITAL": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36327/2821-Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36348/V-6-2021-991-Scottland-5351400016-22221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36349/V-5-2021-1121-Harborgate-5170600052-22221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36415/V-5-2021-1121-Harborgate-Corr-Combined-22221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36432/Regions-Bank-Final-DRB-without-checklist-SUB-21121": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36436/LiDL-SUB-21121": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36439/BOZA-Staff-Report-2-22221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36485/Case-V-6-2021-991-Scottland-535-14-00-016-Corr": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36515/FastSigns-SUB-21821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36637/125-Pitt-St-Submittal-Package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36638/135-Toomer-Lane-submittal-package-COA-Stamped-Plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36640/640-Pitt-Street-Submital-COA-stamped": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36647/202-Bennett-Street-Submittal-Package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36648/221-Queen-Strret-Submittal-package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36650/320-Venning-St-Submittal-package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36652/627-Pitt-Street-submittal-package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36653/744-Pitt-Street-Submittal-Package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36654/915-Royall-Ave-Submittal-Package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36830/V-7-2021-648-McCants-5320600018-32921": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36831/V-8-2021-706-Adluh-5320600056-32921": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/36866/BOZA-Staff-Report-32921": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37027/Continuance-Request": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37031/307-Morrison-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37032/609-Pitt-Street-submittal-package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37033/206-Live-Oak-Dr-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37034/302-Bank-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37035/108-Beach-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37036/924-928-Pitt-St-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37037/131-Midde-St-Alhambra-Hall-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37038/202-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37039/915-Royall-Ave-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37041/3-Williams-St-COA-Stamped-plans-for-removal-of-fence-and-lighting": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37042/223-Bennett-Street-complete-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37043/100-Haddrell-Complete-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37044/813-Pitt-St-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37046/926-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37047/107-Middle-Street-complete-submittal-windows-and-stairs": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37048/4-Williams-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37188/V-9-2021-953-Lansing-5170300025-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37189/V-10-2021-153-Pondsbury-5350600156-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37190/V-11-21-1620-Recreation-Way-5980300107-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37191/V-12-2021-Scott-Lucas-5171600034355758-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37192/V-13-21-1678-Nantahala-5580100048-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37243/Town-Hall-Track-SUB-wo-cl-41521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37244/512-Johnnie-Dodds--Master-plan--SUB-wo-cl": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37245/Tommy-Car-Wash-SUB-wo-cl-41521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37261/BOZA-Staff-Report-42621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37367/118-Middle-Street-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37368/206-Bank-St-submittal-2": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37369/221-Queen-St-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37370/320-McCants-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37371/402-Patjens-COA-extension-stamped-4921": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37372/404-Church-St-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37373/407-Royall-Ave-COA-stamped-Plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37374/416-Church-Street-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37375/615-Pitt-Street-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37377/11-Pierates-Cruze-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37379/102-Mary-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37380/205-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37381/307-Morrison-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37382/319-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37383/926-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37449/Staff-Report-51021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37484/V-14-2021-899-Whipple-Tennis-Complex-5590400103-52421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37485/V-15-2021-403-King-St-5320500085-52421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37486/V-16-2021520-King-5320100227-52421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37487/V-17-2021-Phillips-Drainage-5830300291190-52421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37626/BOZA-Staff-Report-52421": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37660/Long-Point-Office-SUB-51321": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37750/117-Hyer-Street-Submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37751/111-Hyer-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37752/155-Live-Oak-Drive-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37755/231-Bennett-Street-Sumittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37756/931-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37757/114-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37758/203-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37759/102-Mary-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37760/813-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37761/205-Queen-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37762/206-Bank-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37954/V-18-21-1060-Deleisseline-Blvd-5620200001-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37955/A-5-21-234-Middle-St-5320900025-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37956/V-19-21-234-Middle-St-5320900025-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37957/V-20-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37958/V-21-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37959/V-22-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37960/V-23-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37961/V-24-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37962/V-25-21-Coleman-5171500099-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37964/V-26-21-1417-Appling-5600600093-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37976/426-Egypt-Rd--SP": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37977/DW-PH-3--1572-Joe-Rouse-Rd": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/37978/N-HWY-17-McKnight--Rezoning": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38049/Zoning-determination--234-Middle-St": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38094/062021-PLCmsn-Presentation-McKnight--Copy": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38096/426-Egypt-Road-Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38127/234-Middle-St-Correspondence": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38231/107-New-Street-Submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38232/123-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38233/202-McCants-COA-stamped-plans-pdf": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38234/205-McCants-Drive-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38235/300-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38236/319-Venning-St-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38237/340-Middle-Street-Submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38238/640-Pitt-St-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38239/724-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38240/922-Pitt-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38241/931-Pitt-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38265/A-4-2021-123-Pitt-5320100083-62821": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38266/A-6-21-411-Wando-Park-Blvd-OffP-Sign-5370000095-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38267/A-7-21-512-JDodds--OffP-Sign-sub-5370000095-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38268/A-8-21-51662-Hwy-17N--OffP-Sign-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38270/A-4-21-Zoning-Admin-Determination-123-Pitt-42121": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38287/R-9-21-MPW-PS15": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38351/V-20-21-1569-Landings-Run-5590900057-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38352/V-21-21-103-Rose-Ln-5320100069-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38373/R-9-21-Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38382/RESPONSE-LETTER-TO-210-LUCAS-REZONE-REQUEST": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38388/BOZA-Staff-Report-72621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38421/108-Beach-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38422/114-Hibben-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38423/126-Hibben-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38424/213-King-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38425/215-King-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38426/237-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38427/319-Venning-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38428/609-Royall-Ave-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38429/827-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38430/907-Royall-Ave-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38443/A-4-21-Zoning-Admin-Memorandum-123-Pitt-72221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38518/R-13-21-OPPDIA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38580/V-38-21-851-Woodgreen-Circle-5620100112-83021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38581/V-39-21-214-Haddrell-Street-5171500127-83021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38622/R-13-21-Oyster-Park-PD--IA-Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38657/Shem-Creek-Boutique-Hotel-SUB-wo-c-81221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38658/515-Coleman-Blvd-Preliminary-DRB-SUB-81221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38659/Town-Hall-Track-SUB-wo-c-81221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38660/Old-Georgetown-Road-Medical-Office-SUB-wo-c--81221-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38724/BOZA-Staff-Report-83021": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38747/108-Beach-St": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38748/108-Carr-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38749/214-Middle-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38750/304-Bank-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38753/918-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38754/924-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38768/300-Center-Street-COA-STAMPED-PLANSl": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38774/101-Middle-Street-Submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38776/125-Pitt-Street-Submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38805/Shem-Creek-Boutique-Hotel-82521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38854/A-10-21-Mill-Street-Boutique-Hotel--5171600058057034035-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38855/V-40-21-Faison-Road-5961500700-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38856/V-41-21-336-Coinbow-Drive-5140300062-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38857/V-42-21-806-Milldenhall-Road-559030026-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38858/V-43-21-520-King-Street-5320100227-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38859/V-44-21-114-Freeman-Street-5320500171-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38993/Liberty-Hills-App": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/38994/Staff-Report--SP-08-21-759-Muirhead-Road_Sketch-Plan": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39003/Beacon-Community-Bank-SUB-wo-checklist-91621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39005/Northcut-Plaza-SUB-91621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39014/The-Now-1421-Shucker-Circle-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39039/BOZA-Staff-Report-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39058/A-10-21-Zoning-Record-Combined-92721": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39061/A-10-21-Mill-Street-Corr-092321": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39071/4-William-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39072/10-Pierates-Cruz-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39073/102-Mary-St-Oct-2021-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39074/130-Middle-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39075/205-McCant-Drive-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39079/907-royall-Ave-submitall": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39128/211-Bennett-St-submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39129/227-Haddrell-Street-COA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39130/975-Pitt-Steet-bulkhead-replacement-COA-stamped": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39131/237-Middle-Street-October-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39132/123-Pitt-Street-Submittal-Updated-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39203/V-45-21-130-Middle-Street-5320900033-102521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39204/V-46-21-704-Remley-Lane-5140500058": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39205/V-47-21-203-Coleman-BlvdMill-Street-5170000099-100-102521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39206/V-48-21-720-Shelmore-Blvd-5140000271-102521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39207/V-49-21-276-Bayview-Drive-5170500083-102521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39306/515-Coleman-Sub-DRB-Final-101521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39307/Old-Georgetown-Road-Final-DRB-SUB-101520": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39333/130-Middle-Street_variance-request_100421_1": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39334/FW_-Case-V-49-2021-276-Bayview-Drive--October-25th-hearing": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39335/BOZA-Staff-Report-102521-3": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39356/Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39362/123-HIbben-Complete-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39363/108-Carr-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39364/108-Beach-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39365/206-Bank-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39366/213-King-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39367/215-King-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39368/304-Bank-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39369/436-Church-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39373/975-Pitt-Street-Complete-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39702/515-Coleman-Sub-DRB-Final-101521": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39703/Final-DRB-Sub-112221": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39705/2019-11-17-FW-Grafton-FDRB-Package": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39708/Staff-Report": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39711/835-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39712/826-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39713/443-Church-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39714/402-Patjens-Lane-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39715/319-Venning-Street-pool-and-solar-panel-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39716/237-Middle-Street-minor-work-for-roof-and-paint-color": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39717/222-Center-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39718/210-Bank-Street-Roof-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39719/130-Middle-Street-December-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39720/118-Pitt-Street-fence-submittal-COA-stamped-plans": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39721/107-Bennett-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39722/101-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39723/100-Haddrell-St-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39724/11-Pierates-Cruz-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39736/V-50-21-114-Sea-Dog-Circle-5350700079-120621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39737/V-51-21-929-Whipple-Road-5590000095-120621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39738/V-52-21-292-North-Hobcaw-Drive-5140300020-120621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39739/V-53-21-1047-Wharf-Indigo-5170400333-120621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39740/R-15-21-MPW": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39741/SP-10-21-Coral": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39742/SP-11-21-CP-Ph-K": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39750/BOZA-Staff-Report-120621": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39831/SP_10_21-Staff": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39832/SP-11-21-Staffpdf": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39938/110-Bennett-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39939/304-Bank-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39940/753-Pitt-parking-spots-12-20-21": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39941/809-Pitt-St-Pool-Application-with-impervious-surface-coverage": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39942/918-Pitt-Street-Final-Submittal-with-stair-dimension": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/39943/957-Pitt-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40046/R-1-22-1131-Louise-Terrace-SUB": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40047/R_02_22-CP": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40048/R-03-22-1214-Chuck-Dawley": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40113/S-01-22-1000-Warrior-Way-5400000097-013122": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40114/V-01-22-90-Jane-Jacobs-Street-5350600872-013122": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40115/V-02-22-33-Duany-Road-5350600831-013122": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40116/V-03-22-1221-Fairmont-Avenue-5600600094-013122": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40117/V-04-22-1421-Appling-Drive-5600600094-013122": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40151/R-01-22-Louise-Terrace-PCmmission-Presentation-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40153/Beacon-Final-Sub-12622": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40154/MSC-Preliminary-Sub-12622": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40155/AGB-Final-Sub-12622": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40260/BOZA-Staff-Report-1312022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40291/609-Royall-Avenue-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40295/235-Bennett-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40296/237-Bennett-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40297/231-Bennett-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40298/3-William-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40299/640-Pitt-Street-submit": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40300/734-Pitt-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40301/826-Pitt-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40302/234-Middle-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40303/827-Pitt-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40304/125-Pitt-Street-Updated-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40305/754-Pitt-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40308/107-Bennett-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40309/11-Pierates-Cruz-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40310/206-Hibben-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40311/200-Bank-Street-Final-Submittal-COA-STAMPED-PLANS": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40312/957-Pitt-Street-Hardscape-complete-submittal-COA-11822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40313/128-Chicco-Lane-Final-Submittal-COA-11922": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40377/R-04-22-1137-Louise-Terrace-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40378/R-05-22-Moores-Landing-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40380/SP-01-22-Darrell-Creek-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40381/SP-02-22-14811473Simmons-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40444/V-05-22-Tract-A5-Park-Avenue-Blvd-5961500449-22822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40554/R-04-22-1137-Louise-Terrace-PCmmission-Presentation-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40582/Circle-K-1402-Ben-Sawyer-Sub": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40583/On-the-Water-Final-Sub--22322": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40586/Yorktown-Final-Sub-22322": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40707/BOZA-Staff-Report-2282022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40707/BOZA-Staff-Report-3282022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40707/BOZA-Staff-Report-4252022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40751/234-Middle-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40757/319-Venning-St-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40758/917-Royall-Ave-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40759/201-Bank-St-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40760/235-Haddrell-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40761/753-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40762/110-Bennet-St-Submittal-22822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40763/4-Pierates-Cruz-COA-minor-work": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40764/109-Friend-Street-COA-minor-workl": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40765/6-Pierates-Cruz-Minor-Work-COA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40843/205-Queen-Street-Submital-3422": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40852/V-06-22-1454-Seminole-St-5321000097-32822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40853/V-07-22-753-McCants-Dr-5321000159-32822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40854/V-08-22-1108-Graddick-Rd-5590000176-32822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40860/R-06-22": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40861/SP-03-22-Barquentine-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40869/840-Pitt-Street-COA-roof-replacement": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40870/809-Pitt-Street-Fence-COA-3822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40871/301-Pitt-Street-COA-roof-replacement": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40944/Staff-Report-1543-Barquentine-_DrSketch-Plan": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40946/R-06-22-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40958/MSC-Final-Sub-33022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40959/Beacon-Bank-Sub-33022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40981/Moultrie-Plaza-Upfit-Resubmittal-33022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/40988/Carolina-Cataract-Sub-Revised-33022": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41054/R-07-22-653-Bank-Street-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41055/R-08-22-1498-Old-Rosebud-Trail-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41057/SP-04-22-Hale-Road-Sketch-Plan-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41058/SP-05-22-Pine-Hollow-Road-Sketch-Plan-Application": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41071/110-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41072/124-Mary-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41073/130-Middle-Street-Final-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41117/430-Church-Street-submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41118/926-Pitt-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41122/317-Bennet-Street-Submittal": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41129/111-Live-Oak-Drive-Minor-Work-Submittal-COA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41130/205-Queen-Street-submittal-with-scdot-app-COA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41131/303-Morrison-Street-Submittal-COA": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41208/318-Morrison-COA-staff-level": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41224/V-09-22-400-Tidal-Reef-Circle-5370000147-42522": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41225/V-10-22-768-3rd-St-5141000086-42522": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41226/V-11-22-111-Hyer-St-5320900059-42522": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41227/S-02-22-558-Johnnie-Dodds-Blvd-5140000006-42522": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41298/Horton-Response_-V-10-2022-Correspondence-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41314/653-Bank-St-Presentation-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41321/Gather-MTP-SUB-42722": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41322/Circle-K-1402-Ben-Sawyer-SUB-42722": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41324/Shelmore-Village-SUB-42722": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41325/Sunrise-Terrace-SUB-42722": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41461/319-Venning-St-41822-": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41462/319-Venning-Street-COA-41822": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41463/403-CHURCH-ST-SUBMITTAL": {
+"d": "2026-12-17",
+"s": 200
+},
+"https://www.tompsc.com/DocumentCenter/View/41464/404-Church-Street-Minor-Work-Submittal": {
+"d": "2026-12-17",
 "s": 200
 }
 }

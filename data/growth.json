@@ -1305,50 +1305,6 @@
   {
    "year": 2013,
    "minutes": 21.6
-  },
-  {
-   "year": 2014,
-   "minutes": 22.8
-  },
-  {
-   "year": 2015,
-   "minutes": 21.0
-  },
-  {
-   "year": 2016,
-   "minutes": 21.6
-  },
-  {
-   "year": 2017,
-   "minutes": 22.8
-  },
-  {
-   "year": 2018,
-   "minutes": 24.9
-  },
-  {
-   "year": 2019,
-   "minutes": 25.0
-  },
-  {
-   "year": 2021,
-   "minutes": 25.0
-  },
-  {
-   "year": 2022,
-   "minutes": 24.0
-  },
-  {
-   "year": 2023,
-   "minutes": 24.5
-  },
-  {
-   "year": 2024,
-   "minutes": 24.9
-  },
-  {
-   "year": 2025,
-   "minutes": 22.2
   }
  ],
  "approvals": [
@@ -1419,5 +1375,5 @@
   "traffic": "https://www.scdot.org/travel/travel-trafficdata.aspx",
   "commute": "https://data.census.gov/table/ACSDT1Y2024.B08013?g=160XX00US4548535"
  },
- "updated": "2026-12-16"
+ "updated": "2026-12-17"
 }
