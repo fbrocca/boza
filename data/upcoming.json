@@ -1,4 +1,138 @@
 {
- "updated": "2026-12-15",
- "meetings": []
+ "updated": "2026-12-28",
+ "meetings": [
+  {
+   "body": "hdpc",
+   "label": "Historic District Preservation Commission",
+   "date": "2027-01-11",
+   "time": "5:00pm",
+   "agenda": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_01112027-2316",
+   "title": "Historic District Preservation Commission January 11, 2027, Meeting Agenda",
+   "deadline": null,
+   "email": null,
+   "public_comment": true,
+   "items": [
+    {
+     "case": null,
+     "tms": "532-13-00-011",
+     "title": "362 Schweers Ln.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the modifications to previously approved hardscapes.",
+     "status": null,
+     "property": "tms-532-13-00-011",
+     "lat": 32.775975,
+     "lng": -79.865403
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-053",
+     "title": "835 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the construction of new additions and a fireplace.",
+     "status": null,
+     "property": "tms-532-09-00-053",
+     "lat": 32.779036,
+     "lng": -79.867608
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-100",
+     "title": "303 Hibben St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the construction of a new front yard fence.",
+     "status": null,
+     "property": "tms-532-01-00-100",
+     "lat": 32.789215,
+     "lng": -79.877979
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-024",
+     "title": "242 Middle St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for alterations to the primary structure and garage, and hardscapes alterations.",
+     "status": null,
+     "property": "tms-532-09-00-024",
+     "lat": 32.778405,
+     "lng": -79.867894
+    },
+    {
+     "case": null,
+     "tms": "532-01-00-088",
+     "title": "110 Pitt St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the demolition of the existing front fencing and installation of new live fencing.",
+     "status": null,
+     "property": "tms-532-01-00-088",
+     "lat": 32.786909,
+     "lng": -79.876091
+    },
+    {
+     "case": null,
+     "tms": "517-15-00-131",
+     "title": "108 Beach St.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the construction of a new primary structure, 2nd story detached garage, cabana and pool.",
+     "status": null,
+     "property": "tms-517-15-00-131",
+     "lat": 32.788247,
+     "lng": -79.884835
+    },
+    {
+     "case": null,
+     "tms": "517-15-00-057",
+     "title": "102 Live Oak Dr.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for the alteration of a previously approved COA.",
+     "status": null,
+     "property": "tms-517-15-00-057",
+     "lat": 32.788988,
+     "lng": -79.882887
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-082",
+     "title": "609 Royall Ave.",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Preliminary Review for the construction of a new accessory structure, pool and pool patio.",
+     "status": null,
+     "property": "tms-532-09-00-082",
+     "lat": 32.782386,
+     "lng": -79.869453
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-007",
+     "title": "2 Pierates Cruze",
+     "address": null,
+     "kind": "Historic review",
+     "request": "Final Review for alterations and repairs to the existing primary structure and construction of a new pool house.",
+     "status": null,
+     "property": "tms-532-09-00-007",
+     "lat": 32.77895,
+     "lng": -79.869756
+    },
+    {
+     "case": null,
+     "tms": "532-09-00-023",
+     "title": "206 Center St.",
+     "address": null,
+     "kind": "Staff approval",
+     "request": "Approved for the construction of new paver hardscapes and fencing.",
+     "status": "Approved by staff",
+     "property": "tms-532-09-00-023",
+     "lat": 32.778147,
+     "lng": -79.867812
+    }
+   ]
+  }
+ ]
 }
