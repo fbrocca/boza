@@ -272,7 +272,10 @@ def committee_items(src):
         for header, body, page in segments(text):
             m = CASE_ID.search(header[:80])
             tms = all_tms(header)
-            if not m and not tms:
+            # Deferred items often come back citing only the ordinance and the PD or place name.
+            cited_ord = (ORD_NO.search(header) and not is_code_text(header)
+                         and re.search(r"\b(re)?zon|annex|planned development|\bPD\b|development agreement", header, re.I))
+            if not m and not tms and not cited_ord:
                 continue
             items.append({"date": date, "town": url, "page": page,
                           "case": norm_case(m) if m else None, "tms": tms,
@@ -320,12 +323,13 @@ def council_outcome(chunk):
     if re.search(r"\[?\s*Item was withdrawn|withdrawn by (?:the )?applicant", flat, re.I):
         return "Withdrawn"
     motions = list(re.finditer(
-        r"(?:Motion to (approve|deny|defer|table)|moved (?:for|to) (approv\w*|den\w*|defer\w*))"
+        r"(?:Motion to (approve|deny|defer|table)|moved (?:for|to) (approv\w*|den\w*|defer\w*)"
+        r"|Motion was made by [^.]{0,60}? to (approve|deny|defer|table))"
         r".{0,400}?\b(carried|carries|passed|passes|failed|fails|voted in favor|unanimously)\b", flat, re.I))
     if motions:
         m = motions[-1]
-        verb = (m.group(1) or m.group(2)).lower()
-        ok = m.group(3).lower() not in ("failed", "fails")
+        verb = (m.group(1) or m.group(2) or m.group(3)).lower()
+        ok = m.group(4).lower() not in ("failed", "fails")
         if verb.startswith(("defer", "table")):
             return "Deferred" if ok else None
         if verb.startswith("approv"):
