@@ -43,13 +43,28 @@ def norm_case(m):
     return f"{m.group('id')}-{int(m.group('n')):02d}-{y}"
 
 
+# Draft minutes carry a diagonal "DRAFT" watermark that pdftotext breaks into stray lines
+# ("T", "AF", "R", "D", or "dr", "ft", "a"), often with blank lines around them, which
+# splits item titles in two.
+WATERMARK = re.compile(r"^\s*(?:[DRAFT]|AF|DR|FT|RA|AFT|DRA|dr|ft|a|af|ra)\s*$")
+
+
 def clean_lines(text):
-    """Return (line, page) pairs with page headers/footers removed."""
+    """Return (line, page) pairs with page headers/footers and watermark fragments removed."""
     out = []
     for page_no, page in enumerate(text.split("\f"), start=1):
+        skip_blank = False
         for line in page.splitlines():
             if PAGE_FURNITURE.match(line):
                 continue
+            if WATERMARK.match(line):
+                while out and not out[-1][0].strip():
+                    out.pop()  # blank lines the watermark pushed in above
+                skip_blank = True
+                continue
+            if skip_blank and not line.strip():
+                continue  # and below
+            skip_blank = False
             out.append((line.rstrip(), page_no))
     return out
 
