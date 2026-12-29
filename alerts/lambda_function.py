@@ -129,26 +129,34 @@ def subscribe(evt):
     item = db.get_item(Key={"email": email}).get("Item") or {}
     if now - int(item.get("confirm_sent", 0)) < 600:  # one confirmation email per address per 10 minutes
         return {"statusCode": 200, "body": json.dumps({"ok": True})}
-    tok = secrets.token_urlsafe(24)
+    # Two tokens. ctok goes in the confirmation link and is replaced on every signup. tok goes in the
+    # unsubscribe link of every alert and is set once: replacing it would break the unsubscribe links in
+    # emails already sent (and anyone can submit someone else's address to this form).
+    ctok = secrets.token_urlsafe(24)
     status = "sent"
     try:
-        send_confirm(email, tok, follows)
+        send_confirm(email, ctok, follows)
     except Exception:
         status = "unsent"
     db.update_item(Key={"email": email},
-                   UpdateExpression="SET pending_follows = :p, pending_source = :src, tok = :t, confirm_sent = :n, confirm_status = :s, "
+                   UpdateExpression="SET pending_follows = :p, pending_source = :src, ctok = :t, tok = if_not_exists(tok, :u), confirm_sent = :n, confirm_status = :s, "
                                     "created = if_not_exists(created, :n), confirmed = if_not_exists(confirmed, :f), #src = if_not_exists(#src, :src)",
                    ExpressionAttributeNames={"#src": "source"},
-                   ExpressionAttributeValues={":p": follows, ":src": source, ":t": tok, ":n": now, ":s": status, ":f": False})
+                   ExpressionAttributeValues={":p": follows, ":src": source, ":t": ctok, ":u": secrets.token_urlsafe(24), ":n": now, ":s": status, ":f": False})
     return {"statusCode": 200, "body": json.dumps({"ok": True})}
 
 
-def by_token(t):
+def by_token(t, confirm=False):
+    """The subscriber a link's token belongs to, or None. Unsubscribe links carry tok; confirmation links
+    carry ctok (tok for records signed up before ctok existed)."""
     email, tok = parse_token(t or "")
-    if not email:
+    if not email or not tok:
         return None
     item = db.get_item(Key={"email": email}).get("Item")
-    return item if item and secrets.compare_digest(str(item.get("tok", "")), tok) else None
+    if not item:
+        return None
+    want = str((item.get("ctok") or item.get("tok") or "") if confirm else (item.get("tok") or ""))
+    return item if want and secrets.compare_digest(want.encode(), tok.encode()) else None
 
 
 def lambda_handler(evt, ctx):
@@ -159,8 +167,8 @@ def lambda_handler(evt, ctx):
     # POST without a=confirm/unsub is a signup; one-click unsubscribe (RFC 8058) POSTs to the unsub link.
     if method == "POST" and q.get("a") not in ("unsub", "confirm"):
         return subscribe(evt)
-    item = by_token(q.get("t"))
     if q.get("a") == "confirm":
+        item = by_token(q.get("t"), confirm=True)
         if not item:
             return page("Link expired", "This confirmation link is no longer valid. Sign up again from the map.", 404)
         had = list(item.get("follows") or [])
@@ -171,22 +179,31 @@ def lambda_handler(evt, ctx):
         if not new and item.get("pending_hoods"):
             ph = list(item["pending_hoods"])
             new = ["all"] if "all" in ph else [f"hood:{h}" for h in ph]
-        follows = list(dict.fromkeys(had + (new or ["all"])))[-20:]
+        if not new and not (item.get("confirmed") and had):
+            new = ["all"]  # signed up before follows existed
+        # Opening the link a second time (nothing pending) changes nothing.
+        follows = list(dict.fromkeys(had + new))[-20:]
         db.update_item(Key={"email": item["email"]}, UpdateExpression="SET confirmed = :t, follows = :f, confirmed_at = :n REMOVE pending_follows, pending_hoods",
                        ExpressionAttributeValues={":t": True, ":f": follows, ":n": int(time.time())})
-        return page("You're following", f"You'll get an email when the Town posts an agenda item in {html.escape(describe(new or ['all']))}, "
+        return page("You're following", f"You'll get an email when the Town posts an agenda item in {html.escape(describe(new or had))}, "
                     "and a short brief on Fridays with what's coming up and what was decided. Every email has a one-click unsubscribe link.")
     if q.get("a") == "unsub":
+        item = by_token(q.get("t"))
+        # Only say "unsubscribed" when this link matched a record and it was deleted: a link that doesn't
+        # match may belong to someone who is still subscribed.
+        stale = ("This link no longer works", "This unsubscribe link is not valid, or the address was already removed. "
+                 "If you still get alerts, use the unsubscribe link in the most recent email.", 404)
         # A plain link click (GET) only asks: mail scanners open every link in an email, and must not
         # unsubscribe people. The button POSTs; mail apps' one-click unsubscribe POSTs directly.
         if method != "POST":
             if not item:
-                return page("Already unsubscribed", "This address isn't subscribed to alerts.")
+                return page(*stale)
             action = html.escape(f"{SELF}?a=unsub&t={q.get('t', '')}")
             return page("Unsubscribe from alerts?", f'You will stop getting zoning alerts and your address will be deleted.</p>'
                         f'<form method="post" action="{action}"><button style="background:#191b18;color:#f5f2ea;border:0;'
                         f'padding:10px 18px;font:500 15px sans-serif;cursor:pointer">Unsubscribe</button></form><p>')
-        if item:
-            db.delete_item(Key={"email": item["email"]})
+        if not item:
+            return page(*stale)
+        db.delete_item(Key={"email": item["email"]})
         return page("Unsubscribed", "You won't get any more alerts. Your address has been deleted.")
     return page("The Zoning Record", "Nothing to see here.", 404)
