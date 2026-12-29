@@ -309,7 +309,7 @@ def main():
         try:
             if not s.get("confirmed"):
                 if s.get("confirm_status") == "unsent":
-                    send(email, confirm_email(email, s["tok"], follows_of(s, "pending_follows", "pending_hoods"), names))
+                    send(email, confirm_email(email, s.get("ctok") or s["tok"], follows_of(s, "pending_follows", "pending_hoods"), names))
                     update(email, "SET confirm_status = :s", {":s": {"S": "sent"}})
                     confirms += 1
                 continue

@@ -80,7 +80,9 @@ and what was decided (outcomes added to the record that week, with the vote and 
   hand; code in this repo). Subscribers are stored in DynamoDB `zoningrecord-alerts` (us-east-1), never in this repo.
   Each subscriber has a list of follows and the place they signed up (`source`), to measure which placement works.
   Double opt-in: nothing is sent until the address is confirmed. One confirmation per address per 10 minutes; a
-  hidden honeypot field drops bots. Unsubscribing deletes the record.
+  hidden honeypot field drops bots. Unsubscribing deletes the record. Each subscriber has two tokens: `ctok` for
+  the confirmation link, replaced on every signup, and `tok` for unsubscribe links, set once and never replaced,
+  so the unsubscribe link in any email already sent keeps working.
 - **Sending:** `tools/send_alerts.py` runs in the daily job after the agendas update. One email per subscriber with
   only items they haven't been sent; on Fridays the brief instead. Which outcomes are new is tracked in
   `data/brief-state.json`. Emails go via Amazon SES from `alerts@zoningrecord.com`, with a one-click unsubscribe
