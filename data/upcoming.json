@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "meetings": [
+  {
+   "body": "pcom",
+   "label": "Planning Committee",
+   "date": "2027-01-04",
+   "time": "11:00am",
+   "agenda": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Agenda/_01042027-2322",
+   "title": "View the January 4, 2027 Planning Committee Agenda",
+   "deadline": null,
+   "email": null,
+   "public_comment": true,
+   "items": [
+    {
+     "case": "R-31-26",
+     "tms": null,
+     "title": "R-31-26. 418 Whilden Street, Request to rezone an approximately 0.24-acre parcel located at 418 Whilden Street from R-2, Residential District, to NC-2 Neighborhood Commmercial-2 District",
+     "address": null,
+     "kind": "Rezoning / PD",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": "R-32-26",
+     "tms": null,
+     "title": "R-32-26. 798 Dupre Lane. Request to rezone an approximately 1.0-acre parcel located at 798 Dupre Lane from R-1, Residential District, to OP-1, Office Professional 1 District",
+     "address": null,
+     "kind": "Rezoning / PD",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": "R-33-26",
+     "tms": null,
+     "title": "R-33-26. 1223 Long Point Road. Request to rezone an approximately 1.62-acre portion of a larger parcel located at 1223 Long Point Road from R-1, Residential District, to CC, Community Conservation District",
+     "address": null,
+     "kind": "Rezoning / PD",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Zoning Code Text Amendment, Chapter 156.1662. Proposal to add Chapter 156.1662 to the Zoning Code, of the Mount Pleasant Code of Ordinances, related to the regulation and proximity of smoke and vape shops from certain uses. Further proposed is an amortization date of January 1 2031, for legally existing uses to come into compliance",
+     "address": null,
+     "kind": "Ordinance",
+     "request": "",
+     "status": null
+    },
+    {
+     "case": null,
+     "tms": null,
+     "title": "Discussion of upcoming zoning code text amendments",
+     "address": null,
+     "kind": "Discussion",
+     "request": "",
+     "status": null
+    }
+   ]
+  },
   {
    "body": "hdpc",
    "label": "Historic District Preservation Commission",
