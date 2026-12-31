@@ -33718,5 +33718,91 @@
    "url": "https://www.tompsc.com/DocumentCenter/View/56089/SPRING-HOPE-STAFF-REPORT",
    "label": "SPRING HOPE STAFF REPORT"
   }
+ ],
+ "pc/2026-12-09": [
+  {
+   "case": "R-31-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56774/418-Whilden-App",
+   "label": "418 Whilden App"
+  },
+  {
+   "case": "R-31-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56775/418-Whilden-Staff-Report",
+   "label": "418 Whilden Staff Report"
+  },
+  {
+   "case": "R-32-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56764/Dupre-App",
+   "label": "Dupre App"
+  },
+  {
+   "case": "R-32-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56767/Dupre-Staff-Report",
+   "label": "Dupre Staff Report"
+  },
+  {
+   "case": "R-33-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56776/1223-LP-App",
+   "label": "1223 LP App"
+  },
+  {
+   "case": "R-33-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56777/1223-LP-Staff-Report",
+   "label": "1223 LP Staff Report"
+  },
+  {
+   "case": "SP-16-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56769/Halls-Pond-SP-Final",
+   "label": "Halls Pond SP Final"
+  },
+  {
+   "case": "SP-16-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56761/1748-SP-Staff-Report",
+   "label": "1748 SP Staff Report"
+  },
+  {
+   "case": "SP-17-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56770/Pearl-SP-Final",
+   "label": "Pearl SP Final"
+  },
+  {
+   "case": "SP-17-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56771/Pearl-SP-Staff-Report",
+   "label": "Pearl SP Staff Report"
+  },
+  {
+   "case": "SP-18-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56762/1751-RR-SP-Final",
+   "label": "1751 RR SP Final"
+  },
+  {
+   "case": "SP-17-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56763/1751-RR-SP-Staff-Report",
+   "label": "1751 RR SP Staff Report"
+  },
+  {
+   "case": "SP-19-26",
+   "type": "Application",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56765/Dupre-SP-Final",
+   "label": "Dupre SP Final"
+  },
+  {
+   "case": "SP-17-26",
+   "type": "Staff report",
+   "url": "https://www.tompsc.com/DocumentCenter/View/56766/Dupre-SP-Staff-Report",
+   "label": "Dupre SP Staff Report"
+  }
  ]
 }

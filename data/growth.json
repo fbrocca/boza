@@ -1408,16 +1408,16 @@
   },
   {
    "year": 2026,
-   "rezonings": 16,
-   "subdivisions": 7,
+   "rezonings": 17,
+   "subdivisions": 8,
    "commercial_design": 19
   }
  ],
- "approvals_through": "2026-11-10",
+ "approvals_through": "2026-12-09",
  "sources": {
   "permits": "https://www.census.gov/construction/bps/",
   "traffic": "https://www.scdot.org/travel/travel-trafficdata.aspx",
   "commute": "https://data.census.gov/table/ACSDT1Y2024.B08013?g=160XX00US4548535"
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-31"
 }

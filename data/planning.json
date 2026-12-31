@@ -4454,34 +4454,12 @@
     "text": "Ms. Canon reviewed the request with the Committee.\n\nMs. Whitley moved to recommend to Town Council approval of the zoning request. Mr. O’Rourke seconded the motion. All in favor."
    },
    {
-    "body": "Town Council",
-    "date": "2019-11-12",
-    "decision": "First reading: approved",
-    "outcome": "Approved",
-    "reading": "First",
-    "ord": "19077",
-    "page": 20,
-    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11122019-642",
-    "text": "to zone AB, Areawide Business District, an approximately 14.59 acre (according to Charleston County Tax Records) tract of land comprised of eight parcels. Properties located off Highway 17 North across from Lowes at Oakland. (Ord. No. 19077) Ms. Whitley moved to approve item 8; seconded by Mr. Chapman. All present voted in favor. 9."
-   },
-   {
     "body": "Planning Committee",
     "date": "2019-12-03",
     "decision": "Recommended approval",
     "page": 3,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12032019-663",
     "text": "Mr. Ulma reviewed the request with the Committee.\n\nMs. Corley moved to recommend to Town Council approval of the request. Mr. Chapman seconded the motion. All in favor."
-   },
-   {
-    "body": "Town Council",
-    "date": "2019-12-10",
-    "decision": "Final reading: approved",
-    "outcome": "Approved",
-    "reading": "Final",
-    "ord": "19077",
-    "page": 22,
-    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12102019-664",
-    "text": "to zone AB, Areawide Business District, an approximately 14.59 acre (according to Charleston County Tax Records) tract of land comprised of eight parcels. Properties located off Highway 17 North across from Lowes at Oakland. (Ord. No. 19077)\n\nThis Ordinance SIGNED, SEALED and DELIVERED this date. 9."
    },
    {
     "body": "Town Council",
@@ -9236,34 +9214,6 @@
     "page": 2,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_09052023-1522",
     "text": "Ms. Reed reviewed the request with the Committee.\n\nMr. Chapman moved to recommend to Town Council approval of the request. Ms. Hyatt seconded the motion. Motion passed on a 3 to 1 vote with Ms. Hyatt, Mr. Chapman, and Ms. Whitley in favor; Ms. Corley opposed."
-   }
-  ],
-  "status": "Recommended approval"
- },
- {
-  "case": "R-08-23",
-  "kind": "PD / development agreement amendment",
-  "tms": [],
-  "label": "Proposal to amend the Central Mt",
-  "request": "R-08-23 Proposal to amend the Central Mt. Pleasant PD, Planned Development, specifically assigning Gym/Athletic Club as a permitted Planning Commission",
-  "zone_from": null,
-  "zone_to": null,
-  "events": [
-   {
-    "body": "Planning Commission",
-    "date": "2023-08-23",
-    "decision": "Approved",
-    "page": 2,
-    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_08232023-1512",
-    "text": "use within the Mixed-Use Center boundaries of the Central Mt. Pleasant PD, as exhibited in the Developments adopted Zoning Map. Parking standards associated with this newly proposed use have also been established in this request.\n\nMr. Stone reviewed staff comments with the Commission.\n\nMr. Chamberlin Chestnut reviewed the request with the Commission.\n\nThere being no comments, Ms. Smith closed the public hearing.\n\nMs. Smith moved for approval. Ms. Ireland seconded the motion. All in favor."
-   },
-   {
-    "body": "Planning Committee",
-    "date": "2023-09-05",
-    "decision": "Recommended approval",
-    "page": 2,
-    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_09052023-1522",
-    "text": "Ms. Reed reviewed the request with the Committee. Planning Committee\n\nMs. Hyatt moved to recommend to Town Council approval of the request. Mr. Chapman seconded the motion. All in favor."
    },
    {
     "body": "Town Council",
@@ -9311,6 +9261,34 @@
    }
   ],
   "status": "Adopted by Council"
+ },
+ {
+  "case": "R-08-23",
+  "kind": "PD / development agreement amendment",
+  "tms": [],
+  "label": "Proposal to amend the Central Mt",
+  "request": "R-08-23 Proposal to amend the Central Mt. Pleasant PD, Planned Development, specifically assigning Gym/Athletic Club as a permitted Planning Commission",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2023-08-23",
+    "decision": "Approved",
+    "page": 2,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_08232023-1512",
+    "text": "use within the Mixed-Use Center boundaries of the Central Mt. Pleasant PD, as exhibited in the Developments adopted Zoning Map. Parking standards associated with this newly proposed use have also been established in this request.\n\nMr. Stone reviewed staff comments with the Commission.\n\nMr. Chamberlin Chestnut reviewed the request with the Commission.\n\nThere being no comments, Ms. Smith closed the public hearing.\n\nMs. Smith moved for approval. Ms. Ireland seconded the motion. All in favor."
+   },
+   {
+    "body": "Planning Committee",
+    "date": "2023-09-05",
+    "decision": "Recommended approval",
+    "page": 2,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_09052023-1522",
+    "text": "Ms. Reed reviewed the request with the Committee. Planning Committee\n\nMs. Hyatt moved to recommend to Town Council approval of the request. Mr. Chapman seconded the motion. All in favor."
+   }
+  ],
+  "status": "Recommended approval"
  },
  {
   "case": "R-09-23",
@@ -13921,6 +13899,28 @@
     "page": 22,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102026-2295",
     "text": "to zone R-1, Residential District, two parcels forming an aggregate of 0.99-acre parcels located at 1437 and 1439 Venning Road. (Ord. No. 26043) Ms. Reed stated that the applicant was working with Mount Pleasant Waterworks and expected to be ready for final reading of both items in December. Motion to defer items 8.B. (1) and (2) was made by Council Member Brownstein and seconded by Council Member Hyatt. The motion carried by voice vote."
+   },
+   {
+    "body": "Town Council",
+    "date": "2026-12-08",
+    "decision": "Final reading: approved",
+    "outcome": "Approved",
+    "reading": "Final",
+    "ord": "26042",
+    "page": 19,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12082026-2313",
+    "text": "providing for the annexation of two parcels forming an aggregate of 0.99-acre parcels located at 1437 and 1439 Venning Road, depicted on a plat recorded by the Charleston County ROD Office in Plat Book EB, Page 772. (Ord. No. 26042) Planning Committee recommended approval. The applicant has requested deferral. Ms. Reed reported that the annexation and zoning items had been deferred for six months while the property owners resolved matters with Mount Pleasant Water Works. The owners had resolved them and requested annexation and R-1 zoning, which would apply by default in any case. Town Council Meeting\n\nCommunity Aerial\n\nSeaside Farms Estate MPW Operations Facility\n\nSite Aerial Aerial Community T 1 R 2\n\nD 3 Town Council Meeting\n\nZoning\n\nSeaside Farms PD\n\nCounty R-4\n\nR-1\n\nPI-2\n\nFuture Land Use T AF Conventional Residential\n\nR Neighborhood\n\nD Community Facilities\n\nConventional Residential Neighborhood Consistent Districts:  R-1 Residential District  R-2 Residential District\n\nA motion to approve item B.(1) was made by Council Member Tinkey and seconded by Mayor Pro Tem Chapman. All present voted in favor. This Ordinance SIGNED, SEALED and DELIVERED this date.\n\n(2)"
+   },
+   {
+    "body": "Town Council",
+    "date": "2026-12-08",
+    "decision": "Final reading: approved",
+    "outcome": "Approved",
+    "reading": "Final",
+    "ord": "26043",
+    "page": 21,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12082026-2313",
+    "text": "to zone R-1, Residential District, two parcels forming an aggregate of 0.99-acre parcels located at 1437 and 1439 Venning Road. (Ord. No. 26043) Planning Town Council Meeting\n\nCommission recommended approval. Planning Committee recommended approval. The applicant has requested deferral. Community Aerial\n\nSeaside Farms Estate MPW Operations Facility Site Aerial Aerial Community D 2 1\n\n3 Town Council Meeting\n\nZoning\n\nSeaside Farms PD\n\nCounty R-4\n\nR-1\n\nPI-2\n\nFuture Land Use T AF Conventional\n\nR Residential Neighborhood\n\nD Community Facilities\n\nConventional Residential Neighborhood Consistent Districts:  R-1 Residential District  R-2 Residential District\n\nA motion to approve item B.(2) was made by Council Member Tinkey and seconded by Council Member Iacofano. All present voted in favor. This Ordinance SIGNED, SEALED and DELIVERED this date. (3)"
    }
   ],
   "status": "Adopted by Council"
@@ -14250,9 +14250,20 @@
     "page": 2,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11302026-2306",
     "text": "Ms. Reed stated that there is no new information. Ms. Whitaker stated that she appreciates the work that the developer has done to address Town Council’s concerns. She stated that Town Council continues to hear from the surrounding neighbors that they are supportive of the request. She suggested that the developer is wanting to know if the reduction from 87 units to 70 units is a feasible solution. She suggested that the support from the neighbors is a major consideration for this request, particularly because of the previously approved hotel not coming to fruition and suggested that preserving this property for a future hotel does not make sense. She stated that she is in favor of the request and appreciates the effort from the developer to reduce the number of units and to have them marketed as for-sale units rather than rental units.\n\nMr. Tinkey stated that livability is an important factor as well as the support of the surrounding residents and should be considered. He stated that Town Council should also be consistent with has been approved in other areas of the Town. He suggested that there are some important considerations such as having affordable housing as was done with the Life Park Church property. He suggested that the mixed use aspect is important and having retail at the bottom floor makes sense as well as allowing 4 units at market rate and 4 units of affordable housing. He stated Planning Committee\n\nthat he would like to see an evacuation traffic study that outlines the difference between having all residential units versus having commercial on the bottom floor. He stated that he would like to see more trees preserved on the property, particularly some of the oak trees in the center of the property. He suggested that the Comprehensive Plan recommends a hotel use in this location and suggested that this might come to fruition in the future and should be a consideration. He appreciates the density and number of units being decreased but suggested more should be done. He stated that middle housing should be considered as well as it is needed within the Town. He stated that he is not comfortable of moving forward with the revised request.\n\nMs. Crosby appreciates that most of the residents of the Town do not want additional residents. She suggested that moving from commercial uses to residential uses does not match the Comprehensive Plan recommendation. She stated that she would not want to remove the future opportunity for commercial uses in the area. She stated that she is not in favor of the request. Ms. Whitaker suggested that this was originally planned to be a pedestrian- oriented retail center, and adding the residential units would be a benefit for the surrounding existing commercial by providing more foot traffic. Ms. Whitaker moved for approval with the condition that there is a maximum of 70 residential units, the trees previously identified for preservation are preserved going forward, and there are pedestrian pathways and sidewalks. Motion failed due to the lack of a second.\n\nMs. Hyatt agreed that more information is needed."
+   },
+   {
+    "body": "Town Council",
+    "date": "2026-12-08",
+    "decision": "First reading: denied",
+    "outcome": "Denied",
+    "reading": "First",
+    "ord": "26054",
+    "page": 10,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12082026-2313",
+    "text": "providing for an amendment to the Oakland Plantation Planned Development District Ordinance (Ord. No. 04014, as amended), by amending the PD Zoning Map to incorporate 87 Townhouse Units on a 6-acre tract of land. (Ord. No. 26054) Planning Commission recommended denial. Planning Committee made no recommendation. Town Council Meeting\n\nSeptember 23, 2026 Planning Commission Meeting Minutes November 2, 2026 Planning Committee Meeting Minutes November 30, 2026 Planning Committee Meeting Minutes Community Aerial\n\nOakland PD\n\nT 330+ acres\n\nCommunity Aerial AF Town Council Meeting\n\nNeighborhood Aerial\n\nOakland Plantation\n\nMarket at Oakland\n\n6 acres\n\n2023 Approved Master Plan T AF A\n\nR B Development Summary A. 121 Room Hotel B. 14,000 SF Retail C. 4,000 SF Restaurant D. 20,000 SF Med. Ofﬁce Total SF = 116,088 C PM peak-hour trips = 212 New Town Council Meeting 8.A.1. New Business Town Council Meeting\n\n8.A.1. New Business T Town Council Meeting\n\n8.A.1. New Business\n\n8.A.1. New Business A motion to deny was made by Council Member Rambo and seconded by Council Member Crosby. Mayor Haynie remarked that it was unusual to have residents asking Council to approve new residential units and to delay an animal welfare ordinance. Ms. Reed presented an updated conceptual plan. It showed a reduction from 86 or 87 townhomes to 70, increased open space, retained retail, and preservation of seven live oaks. Town Council Meeting\n\nCouncil Member Rambo stated that he does not vote to increase residential density, saying \"We are full in Mount Pleasant.\" He added that this was not a criticism of the neighbors. Council Member Brownstein corrected a statement made during public comment, noting that he also lives north of the Isle of Palms Connector. He said the proposal was preferable to the approved plan of a 121-room hotel and tens of thousands of square feet of retail and office space. He noted that this was only a first reading and that continuing the conversation might produce a plan more members could support. He doubted that denial would leave the land vacant. Council Member Iacofano said he did not want a hotel on the vacant land and would prefer a mixed-use community with boutique, restaurant, and residential elements. He asked whether any units would be attainable. Staff responded that none were proposed and that the PD amendment would allow whatever Council approved. Council Member Whitaker stated that residential permits had declined from 1,622 in 2016 to 491 in 2023, 259 in 2024, and 220 in 2025. She said Mount Pleasant needed housing options for its children and workforce, noted declining school enrollment, and supported the proposal for its compromises, tree preservation, open space, and sidewalk connectivity improvements. Mayor Haynie asked whether a hotel was actually proposed. Staff responded that none was, though the site is one of the few that still permit a hotel. The Mayor questioned the \"or else\" argument, citing a prior car wash warning at Center Street and Ben Sawyer that did not materialize. He noted that townhomes reported at $800,000 to $1,000,000 would add no attainable housing. He cited Green"
    }
   ],
-  "status": "Recommended denial"
+  "status": "Denied by Council"
  },
  {
   "case": "R-28-26",
@@ -14473,6 +14484,17 @@
     "page": 12,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_11102026-2295",
     "text": "providing for an amendment to the Belle Hall Planned Development District Ordinance by adding Commercial Recreation as an additional permitted use for an approximately 6.86 acre parcel of land located at 496 La Mesa Road. (Ord. No. 26061)\n\nNe ig h b o rho o d Ae ria l\n\nSo uth Ca ro lin a Po rt Auth o rity 526 Zo ning R Be lle Hall PD- LI, Lig ht So uth Ca ro lin a Po rt Auth o rity Ind ustria l De sig nation + O f▒ce\n\n526 TOWN COUNCIL MEETING\n\nFu tu re La nd Use Busine ss a nd Ind ustry\n\nSo uth Ca ro lin a Po rt Auth o rity 526\n\nRe q u e st So uth Ca ro lin a Po rt Auth o rity Ad d Co m me rcia l Re cre a tio n a s a p e rm itte d use\n\n526 TOWN COUNCIL MEETING\n\n199 4 Histo rica l Co nte xt Be lle Ha ll\n\nSo uth Ca ro lin a Po rt Auth o rity 526\n\nPre vio u s Am e nd m e nts T + Fitne ss Fa cility\n\nSo uth Ca ro lin a Po rt Auth o rity AF + Gym na stics + Tra mp o lin e Pa rk + Mini Sto rag e + Bo a t De a le rship\n\n+ K-1 2 Scho o l\n\n526\n\nR + Re tire me nt Co m mu n ity TOWN COUNCIL MEETING\n\nRe vie w Crite ria Cha p te r 15 6.11 61 (3 ) To re co g n ize sub sta n tia l ch a ng e o r ch a ng in g co nd itio ns o r circum sta n ce s in a p a rticu la r lo ca lity.\n\nPro p o se d Ro a d w a y Su b je ct Mo d i▒catio n Pro p e rty\n\n* ^gyq ä~è | i / ñá äkããï ^óÆ  ”Pr sã ö~| k sã kãé^f zsãr ki é~ r kzá gäk^ék ^| k| î sä~| { k| é p~ä r sq r √ â è ^zséó i kî kz~á { k| éã ^z~| q 7√£†§ ^| i é~ k| r ^| gk ér k i kãsäki q ^ékï ^ó s{ ^q kÆ7é sã s| ék| i ki ér ^é i sãéäsf è és~| Ø~АgkãØr ~ékzãØ^| i ãs{ sz^ä è ãkã ï szz f k s| gzè i ki Æ7é ãr ~è zi kñgzè i k ~á k| ãé~ä^q k ^äk^ãØ ^è é~{ ~f szk i k^zkäãØéäè gy i ká ~éãØ^| i ãs{ sz^ä è ãkã ^z~| q ér k ” ≈ M√ü• √ßü  \" zz~ï ki B Аgk è ãk p~ä ér sã á ^ägkz≈ M√° £√ü†  M/ + M/ \" P7B @ \" @- / @P/ MP\" 7@? / @PØ+ B ? ? / M+ 7\" \" | kãé^f zsãr { k| é | ~é { kkés| q ér k i kВ| sés~| ~p r sq r √s{ á ^gé >Æó\n\nD k| ékäé^s| { k| é ~ä r sq r √s{ á ^gé äkgäk^és~| ï r sgr äkgksî kã ^ pkk s| äkéè ä| p~ä á ä~î si s| q ér k q k| kä^z á è f zsg ï sér ^| ^{ è ãs| q ~ä"
+   },
+   {
+    "body": "Town Council",
+    "date": "2026-12-08",
+    "decision": "Final reading: see minutes",
+    "outcome": null,
+    "reading": "Final",
+    "ord": "26061",
+    "page": 23,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12082026-2313",
+    "text": "providing for an amendment to the Belle Hall Planned Development District Ordinance by adding Commercial Recreation as an additional permitted use for an approximately 6.86 acre parcel of land located at 496 La Mesa Town Council Meeting\n\nRoad. (Ord. No. 26061) Planning Commission recommended approval; Planning Committee recommended approval.\n\n8.B.3. Old Business  FLUM - Business and Industry\n\n 2019-2029 Town of Mount Pleasant Comprehensive Plan – Five-Year Review and Update, Business & Industry Recommendations, 6. Oﬃce parks with auxiliary support uses (restaurants, gym, daycare) can also be appropriate in economic development areas. Neighborhood Aerial South Carolina Port Authority 526 Town Council Meeting\n\nZoning Belle Hall PD- LI, Light Industrial Designation + Ofﬁce\n\nSouth Carolina Port Authority 526\n\nFuture Land Use Business and Industry South Carolina Port Authority AF 526 Town Council Meeting\n\nRequest Add Commercial Recreation as a permitted use\n\nSouth Carolina Port Authority 526\n\nHistorical Context T 1994 Belle Hall\n\nSouth Carolina Port Authority AF 526 Town Council Meeting\n\nPrevious Amendments + Fitness Facility + Trampoline Park + Mini Storage + Boat Dealership\n\n+ Gymnastics + K-12 School\n\nSouth Carolina Port Authority 526\n\n+ Retirement Community\n\nReview Criteria Chapter 156.1161"
    }
   ],
   "status": "Passed first reading"
@@ -14561,6 +14583,183 @@
     "page": 12,
     "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_10212026-2281",
     "text": "Ms. Mercer reviewed staff comments with the Commission.\n\nMs. Ireland asked for clarification on the property line. Ms. Mercer showed the location of the easement. Mr. Mitchell clarified that recent changes to the LDRs would mean that the portion of the ingress/egress easement would be incorporated with the property that the easement serves; therefore, the property line would be shifted to the right.\n\nMr. Berry asked if this would create a flag lot. Mr. Mitchell answered that it would have the configuration of a flag lot.\n\nMs. Ireland stated that it makes sense to move the property line to the right, but it would still be a flag lot which is an issue.\n\nThe Commission discussed the issue of having flag lots. Planning Commission\n\nMr. Davis asked what is being proposed, particularly showing the tree survey. Ms. Mercer showed the proposed sketch plan with the protected trees for the Commission.\n\nMr. Davis McNair reviewed the request with the Commission.\n\nMr. Barber asked if the roadway could be moved to the other side. Mr. McNair answered that this would mean the main structure would be located closer to the historic tree. He stated that there would be less impact to the historic tree with the configuration as proposed.\n\nMr. Berry suggested that this is a sensitive plan with fewer lots than was previously proposed.\n\nMr. Barber suggested that the roadway should be configured to accommodate all the lots.\n\nMs. Ireland expressed concern with setting a precedent of allowing a flag lot.\n\nMr. Berry moved for approval. Mr. Bennett seconded the motion. Motion passed on a 6 to 1 vote with Mr. Smyth, Mr. Bennett, Mr. Barber, Ms. Harris, Mr. Davis, and Mr. Berry in favor; Ms. Ireland opposed."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "case": "R-31-26",
+  "kind": "Rezoning",
+  "tms": [
+   "532-01-00-126"
+  ],
+  "label": "418 Whilden Street",
+  "request": "R-31-26, Request to rezone NC-2, Neighborhood Commercial District 2., 418 Whilden Street, TMS No. 532-01-00-126",
+  "zone_from": null,
+  "zone_to": "NC-2",
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Denied",
+    "page": 3,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Ms. Miller reviewed staff comments with the Commission.\n\nMr. Bennett asked the uses for NC-2 zoning. Ms. Miller reviewed the NC-2 zoning uses with the Commission. Mr. Bennett asked why there was not a more recent plat of the property. Ms. Miller answered that there have not been any changes to the property boundaries.\n\nMr. Gilmore asked what is proposed for the site. Ms. Miller answered that she is not sure, but the applicant is present.\n\nMr. Sam Whatley reviewed the request with the Commission.\n\nMs. Ireland asked why NC-2 zoning was requested. Mr. Whatley answered that it was recommended to rezone to NC-2 because of the art gallery use. Ms. Ireland asked what the difference is between NC-1 and NC-2 zonings. Mr. Stone answered that the main difference is the retail sales. Planning Commission\n\nThere being no comments, Mr. Bennett closed public comment.\n\nMs. Ireland expressed concern with departing from the future land use recommendation without a compelling reason. She noted the adjoining residential properties and stated that rezoning would permit the full range of NC-2 uses for future owners, not only the proposed artist studio.\n\nMr. Berry raised concerns Mr. Davis agreed with Ms. Ireland's comments.\n\nMr. Berry agreed with Ms. Ireland about extending commercial zoning across the road, accommodating parking, SCDOT access, and stormwater management on a quarter-acre site. He suggested that if approved, it could set a precedent for other commercial uses.\n\nMr. Davis agreed.\n\nMs. Mansour moved for denial. Ms. Ireland seconded the motion. All in favor."
+   }
+  ],
+  "status": "Recommended denial"
+ },
+ {
+  "case": "R-32-26",
+  "kind": "Rezoning",
+  "tms": [
+   "535-00-00-029"
+  ],
+  "label": "798 Dupre Lane",
+  "request": "R-32-26, 798 Dupre Lane, TMS No. 535-00-00-029, Request to rezone OP-1, Office Professional District 1.",
+  "zone_from": null,
+  "zone_to": "OP-1",
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Denied",
+    "page": 4,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Ms. Miller reviewed staff comments with the Commission.\n\nMr. Davis asked if OP-1 zoning is an office professional zoning. Ms. Miller answered in the affirmative.\n\nMr. John Royall, 617 Dupre Lane, requested retention of the current R-1 zoning rather than commercial offices. He read from the foreword of the town history commissioned in 1960 and discussed preserving the town's residential setting while accommodating growth. He referenced Ordinance §25.051 and concerns about overbuilding on small lots. He stated that the existing zoning allowed three houses and that commercial rezoning would change the rural setting enjoyed by residents. He expressed concern with the growth of the Town and that the Town is continuing to look at livability issues. He suggested that the residential zoning should be maintained that allows 3 units per acre. Planning Commission\n\nMs. Michele Privitt, 657 Dupre Lane, reiterated concerns about additional traffic on the narrow dirt road and at the signalized Mathis Ferry Road and Bowman Road intersection. She stated that two vehicles could not pass on the lane and that professional offices could draw unfamiliar drivers into the residential community. She requested that the area remain residential.\n\nThere being no further comments, Mr. Bennett closed public comment.\n\nMr. Davis agreed that OP-1 zoning is not appropriate for this area.\n\nMs. Ireland stated that Mathis Ferry Road is a scenic highway. She is not in favor of the request.\n\nMr. Berry agreed and suggested that the roadway would not support commercial uses. He suggested that it is not appropriate.\n\nMs. Mansour agreed that this is not an appropriate request.\n\nMr. Bennett agreed that there is no compelling reason to approve the request.\n\nMs. Ireland moved for denial. Mr. Berry seconded the motion. All in favor."
+   }
+  ],
+  "status": "Recommended denial"
+ },
+ {
+  "case": "R-33-26",
+  "kind": "Rezoning",
+  "tms": [
+   "557-00-00-018"
+  ],
+  "label": "1223 Long Point",
+  "request": "R-33-26, 1223 Long Point Road, TMS No. 557-00-00- 018, Request to rezone CC, Community Conservation District a 1.62-acre portion of the subject parcel.",
+  "zone_from": null,
+  "zone_to": "CC",
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Approved",
+    "page": 5,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Mr. Stone reviewed staff comments with the Commission.\n\nMr. Berry asked about density for CC zoning. Mr. Stone answered that the density is the same as residential with the lots required to have a minimum of 12,500 square feet. He also stated that CC zoning allows a rural compound with multiple principal structures on one lot, provided dimensional requirements for a potential future subdivision were met. He stated that three principal structures could potentially be accommodated on the high ground.\n\nMr. Davis asked for clarification on the request. Mr. Stone reviewed this for the Commission. Planning Commission\n\nMr. Wayne Ferry, 472 Rice Hope Drive, stated that he had no objection if the proposal did not introduce commercial use or change dock permitting to allow separate docks for multiple houses on an undivided lot.\n\nMr. Anthony Bryant, 2123 Cortland Ave, expressed concern with changes being proposed without consideration of those that have previously owned property for several years and whether their property rights are being infringed upon.\n\nThere being no further comments, Mr. Bennett closed the public hearing.\n\nMr. Berry suggested that a precedent has been set with the rezoning of the property adjacent to the requested property.\n\nMr. Berry moved for approval. Mr. Bennett seconded the motion. All in favor."
+   }
+  ],
+  "status": "Recommended approval"
+ },
+ {
+  "case": null,
+  "kind": "Extension",
+  "tms": [
+   "517-00-00-050"
+  ],
+  "label": "",
+  "request": "Vested Rights Extension, Extension Request, Request for annual extension of Vested Rights as it pertains to Impact Assessment and Conceptual Plan approval for subject property, 963 Houston Northcutt, TMS No. 517-00-00-050",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Approved",
+    "page": 12,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Mr. Stone reviewed staff comments with the Commission.\n\nMr. Bennett moved for approval of the vested rights extension. Ms. Ireland seconded the motion. All in favor."
+   }
+  ],
+  "status": "Approved"
+ },
+ {
+  "case": "SP-16-26",
+  "kind": "Sketch plan",
+  "tms": [
+   "558-00-00-197"
+  ],
+  "label": "1748 Halls Pond Road",
+  "request": "Sketch Plan, SP-16-26, Request to create 3 lots on 1.17 acres, zoned CC, Community Conservation District. Further requested is an LDR Waiver to subdivide from an access easement., 1748 Halls Pond Road, TMS No. 558- 00-00-197",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Denied",
+    "page": 12,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Mr. Mitchell reviewed staff comments with the Commission.\n\nMr. Berry asked about Halls Pond Road, and if the right-of-way can be used for the subdivision. Mr. Mitchell answered that the subdivision requests are becoming more prevalent from access easements.\n\nMs. Ireland asked if the property could be subdivided into 2 lots and sustain proper detention. Mr. Mitchell answered in the affirmative Planning Commission\n\nMr. Thomas Callum, Callum Engineering, reviewed the request with the Commission. He stated that they retained legal access to subdivide from Halls Pond Road.\n\nMr. Gilmore asked if any of the other lots are subdivided on Halls Pond. Mr. Callum answered that there are several that have been subdivided over the years.\n\nMr. Davis asked about lot 3. Mr. Callum answered that there would be a gravel driveway along the easement.\n\nMr. Berry asked about the drainage. Mr. Callum answered that they have done infiltration tests for the property to ensure proper drainage. He stated that there would be some storage along the gravel driveway. He stated that the wetland indicator was possibly due to Hungryneck Boulevard having so much fill when it was constructed that it was a depressed area and not an actual wetland. He stated that they have checked the property on several occasions after a heavy rainfall and there have not been any standing water issues.\n\nMr. Davis suggested that two lots was more appropriate. Ms. Ireland and Mr. Bennett agreed.\n\nMs. Ireland suggested that it would be easier to address stormwater with two lots.\n\nMs. Mansour moved for denial. Ms. Ireland seconded the motion. All in favor."
+   }
+  ],
+  "status": "Denied"
+ },
+ {
+  "case": "SP-17-26",
+  "kind": "Sketch plan",
+  "tms": [
+   "535-13-00-067",
+   "535-13-00-068"
+  ],
+  "label": "4 & 6 Pearl Avenue",
+  "request": "Sketch Plan. SP-17-26, 4 & 6 Pearl Avenue, TMS Nos. 535-13-00-067, 068, Request to create 3 lots on 0.51 acres, zoned R-3, Residential District.",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Denied",
+    "page": 13,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Ms. Mercer reviewed staff comments with the Commission.\n\nMs. Ireland suggested that this would change the character of the neighborhood. Planning Commission\n\nMr. Ryan Williams, Callum Engineering, reviewed the request with the Commission. He stated that the shared pecan tree is proposed for removal as it is in decline and has surpassed its life cycle.\n\nMr. Bennett asked about the drainage plan. Mr. Williams answered that there would be a drainage easement between the proposed lots for better drainage.\n\nMr. Berry asked if the same impervious surface would remain, but the drainage would be improved for both lots. Mr. Williams answered in the affirmative. Mr. Berry asked if the driveway materials have been determined. Mr. Williams answered in the negative. Mr. Berry asked if the lot would be viable if the pecan tree was preserved.\n\nMr. Bennett asked the dimensions of the lots. Mr. Williams answered that the lot frontages would be 56 feet for one lot, with the two having 52 foot lot frontages.\n\nMr. Davis suggested that these are small lots and asked about §156.039 and if the lots are consistent with the ordinance. Mr. Stone answered that the lots meet the requirements under the ordinance.\n\nMr. Berry stated that they meet the requirements for the subdivision. He suggested that there is some precedence with surrounding property that have been subdivided into smaller lots. He suggested that the drainage improvements would benefit the neighborhood.\n\nMs. Ireland suggested that the size of the lots is of concern even though they are within the ordinance requirements. She expressed concern with the pecan tree being able to be preserved. She suggested that although it meets the dimensions, it is setting a\n\nMr. Davis moved for denial. Ms. Ireland seconded the motion. Motion passed on a 5 to 1 vote with Mr. Bennett, Mr. Davis, Mr. Gilmore, Ms. Mansour, and Ms. Ireland in favor; Mr. Berry opposed. Planning Commission"
+   }
+  ],
+  "status": "Denied"
+ },
+ {
+  "case": "SP-18-26",
+  "kind": "Sketch plan",
+  "tms": [
+   "561-00-00-102"
+  ],
+  "label": "1751 Rifle Range Road",
+  "request": "Sketch Plan, SP-18-26, 1751 Rifle Range Road, TMS No. 561-00-00-102, Request to create 4 lots on 1.8 acres, zoned CC, Community Conservation District. Further requested is an LDR Waiver to subdivide from an access easement.",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Denied",
+    "page": 15,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Mr. Mitchell reviewed staff comments with the Commission.\n\nMr. Davis McNair reviewed the request with the Commission.\n\nMr. Davis asked if this was previously approved for septic. Mr. McNair answered in the affirmative.\n\nMr. Bennett asked if Mount Pleasant Waterworks can feasibly service this property. Mr. Stone answered in the negative. Mr. Mitchell answered that it depends on the proximity of the gravity sewer to the property.\n\nMr. Gilmore asked the difference between this request and the previous one. Mr. McNair answered that because this is considered a large common plan (LCP), it triggered required improvements to the roadway.\n\nMs. Ireland asked what would not trigger an LCP. Mr. McNair answered that the larger common plan designation required road and drainage improvements with any subdivision. Ms. Ireland asked whether retaining two parcels through a lot-line adjustment could avoid those impacts. Mr. McNair answered in the negative and stated that fewer lots would not support the improvement costs and compared the proposed 2.12 units per acre with 2.05 units per acre across Nantuk Lane. He stated that the proposed average lot area of 16,256 square feet, width of 98 feet and depth of 160 feet exceeded CC zoning minimums.\n\nMr. Will Chance, with Parker Poe, stated that the waiver criteria were met because the property was already platted for residential use with existing private access, direct public access was unavailable or discouraged for safety, and the developer would provide road, drainage and turnaround improvements. He stated that those improvements would serve public welfare without adversely affecting reasonable development of adjoining property. Planning Commission\n\nMs. Ireland stated that the Four Mile Community has not shown support and suggested that §155.048(A)(3) has not been met.\n\nMr. Gilmore asked if there is any evidence of support. Mr. McNair suggested that the lack of attendance would point to no opposition. Mr. McNair stated that there are residents from the community in the audience who previously spoke and were not in opposition of the request other than concerns over septic service. He stated that the property is not in a settlement overlay district.\n\nMr. McNair reviewed the lot specifications and how it meets the CC zoning and land development regulation (LDR) waiver requirements.\n\nMs. Ireland suggested that two lots would be more appropriate.\n\nMr. Gilmore asked if all options for other connections other than septic have been explored. Mr. McNair answered in the affirmative and stated that the only other option would be a private force main along Rifle Range Road. He stated that this would still require a LDR waiver similar to what is being requested.\n\nMr. Berry asked how many trees are being requested for removal. Mr. McNair reviewed the tree removals with the Commission. Mr. Berry suggested that reduction of one lot could allow for reconfiguration of the pond to allow more tree preservation.\n\nMr. Bennett suggested that the requirements have been met.\n\nMr. Davis stated that he is not in favor of septic. He suggested that he is in favor of denial.\n\nMs. Ireland suggested that fewer septic is preferred. She suggested that the pond is of concern as well as the number of trees being requested for removal.\n\nMs. Mansour expressed concern with the number of lots in a small area, amount of trees proposed for removal, access from a private road and the impact on the neighbors. Planning Commission\n\nMr. Gilmore asked if moving the detention pond to the front was considered. Mr. Mitchell answered that the natural slope is to the rear of the property.\n\nMr. Davis moved for denial. Ms. Mansour seconded the motion. Motion passed on a 4 to 2 vote with Mr. Davis, Mr. Gilmore, Ms. Mansour, and Ms. Ireland in favor; Mr. Bennett and Mr. Berry opposed."
+   }
+  ],
+  "status": "Denied"
+ },
+ {
+  "case": "SP-19-26",
+  "kind": "Sketch plan",
+  "tms": [
+   "535-00-00-043"
+  ],
+  "label": "779 Dupre Lane",
+  "request": "Sketch Plan, SP-19-26, 779 Dupre Lane, TMS No. 535-00-00-043, Request to create two lots on 1.06 acres. Subject Parcel is zoned R-1, Residential District.",
+  "zone_from": null,
+  "zone_to": null,
+  "events": [
+   {
+    "body": "Planning Commission",
+    "date": "2026-12-09",
+    "decision": "Approved",
+    "page": 17,
+    "town": "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310",
+    "text": "Mr. Mitchell stated that the applicant has asked for withdrawal or deferral.\n\nMs. Ireland moved for approval of the withdrawal request from the applicant. Mr. Bennett seconded the motion. All in favor."
    }
   ],
   "status": "Approved"

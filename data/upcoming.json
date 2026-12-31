@@ -19,7 +19,8 @@
      "address": null,
      "kind": "Rezoning / PD",
      "request": "",
-     "status": null
+     "status": null,
+     "property": "tms-532-01-00-126"
     },
     {
      "case": "R-32-26",
@@ -28,7 +29,8 @@
      "address": null,
      "kind": "Rezoning / PD",
      "request": "",
-     "status": null
+     "status": null,
+     "property": "tms-535-00-00-029"
     },
     {
      "case": "R-33-26",
@@ -37,7 +39,8 @@
      "address": null,
      "kind": "Rezoning / PD",
      "request": "",
-     "status": null
+     "status": null,
+     "property": "tms-557-00-00-018"
     },
     {
      "case": null,

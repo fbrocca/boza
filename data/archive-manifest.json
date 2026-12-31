@@ -5411,6 +5411,14 @@
 "status": 200,
 "type": "application/pdf"
 },
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12082026-2313": {
+"bytes": 12712707,
+"fetched": "2026-12-31",
+"key": "docs/c9/c92429c94af0930a7dffc4052b7e4e4f4d1bb95ee860ce7d32f98d51d0f19a89.pdf",
+"sha256": "c92429c94af0930a7dffc4052b7e4e4f4d1bb95ee860ce7d32f98d51d0f19a89",
+"status": 200,
+"type": "application/pdf"
+},
 "https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092019-647": {
 "bytes": 6624044,
 "fetched": "2026-11-22",
@@ -5440,6 +5448,14 @@
 "fetched": "2026-11-22",
 "key": "docs/fd/fda74c2a8a8ea15eb5fafe7bae795ce21b39412b7030da52a73cc969f8034fb2.pdf",
 "sha256": "fda74c2a8a8ea15eb5fafe7bae795ce21b39412b7030da52a73cc969f8034fb2",
+"status": 200,
+"type": "application/pdf"
+},
+"https://sc-mountpleasant2.civicplus.com/AgendaCenter/ViewFile/Minutes/_12092026-2310": {
+"bytes": 13517088,
+"fetched": "2026-12-31",
+"key": "docs/5b/5b56a86f941d6a0af932b499eee225f26cc033bc1f0a9dce808369b613ea2d1d.pdf",
+"sha256": "5b56a86f941d6a0af932b499eee225f26cc033bc1f0a9dce808369b613ea2d1d",
 "status": 200,
 "type": "application/pdf"
 },
@@ -35080,6 +35096,118 @@
 "fetched": "2026-12-07",
 "key": "docs/09/09eb85c7a189d2ba596679e084be1eb5752ddbf4b43a2b1377ad5a8bf163e94e.pdf",
 "sha256": "09eb85c7a189d2ba596679e084be1eb5752ddbf4b43a2b1377ad5a8bf163e94e",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56761/1748-SP-Staff-Report": {
+"bytes": 2263630,
+"fetched": "2026-12-31",
+"key": "docs/9c/9c41df7ee2b161612c159d45e9aab7026fd746efae35105b113581e95fddd9d8.pdf",
+"sha256": "9c41df7ee2b161612c159d45e9aab7026fd746efae35105b113581e95fddd9d8",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56762/1751-RR-SP-Final": {
+"bytes": 16603698,
+"fetched": "2026-12-31",
+"key": "docs/60/60054adbe6cab2c1a8b706f2970bbe40785010b3846496f5b5b16c37964dbe16.pdf",
+"sha256": "60054adbe6cab2c1a8b706f2970bbe40785010b3846496f5b5b16c37964dbe16",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56763/1751-RR-SP-Staff-Report": {
+"bytes": 2566852,
+"fetched": "2026-12-31",
+"key": "docs/1a/1a8dfd3649aa03a62fa285356f37dbdbb10a50827dd824c50ce4d1f1a4f3e8d4.pdf",
+"sha256": "1a8dfd3649aa03a62fa285356f37dbdbb10a50827dd824c50ce4d1f1a4f3e8d4",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56764/Dupre-App": {
+"bytes": 59626,
+"fetched": "2026-12-31",
+"key": "docs/45/456d9726a9372ce4f0e9bc328564e2c50e0dc8e893d0ed96e34bf18852826c04.pdf",
+"sha256": "456d9726a9372ce4f0e9bc328564e2c50e0dc8e893d0ed96e34bf18852826c04",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56765/Dupre-SP-Final": {
+"bytes": 23286960,
+"fetched": "2026-12-31",
+"key": "docs/86/867f6f2fe022898a9100dfc5eaa2ac7e7d4ef5a5cefb6f48de571781336f67df.pdf",
+"sha256": "867f6f2fe022898a9100dfc5eaa2ac7e7d4ef5a5cefb6f48de571781336f67df",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56766/Dupre-SP-Staff-Report": {
+"bytes": 2499119,
+"fetched": "2026-12-31",
+"key": "docs/c1/c1f429d7da069157da4290112f5bbfdb7c90f8c4dd367ce1ed8b6634e6349d19.pdf",
+"sha256": "c1f429d7da069157da4290112f5bbfdb7c90f8c4dd367ce1ed8b6634e6349d19",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56767/Dupre-Staff-Report": {
+"bytes": 1223867,
+"fetched": "2026-12-31",
+"key": "docs/8e/8ef94c8dc2ab0d17e98c0fd294f40df3d760b59ed228df17d45cdef811a25ff7.pdf",
+"sha256": "8ef94c8dc2ab0d17e98c0fd294f40df3d760b59ed228df17d45cdef811a25ff7",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56769/Halls-Pond-SP-Final": {
+"bytes": 5021680,
+"fetched": "2026-12-31",
+"key": "docs/e6/e69e96b60cecab728c5efdf3b729f3922bec9fa5c7a31638200c820b0f56aab3.pdf",
+"sha256": "e69e96b60cecab728c5efdf3b729f3922bec9fa5c7a31638200c820b0f56aab3",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56770/Pearl-SP-Final": {
+"bytes": 4745962,
+"fetched": "2026-12-31",
+"key": "docs/a1/a138653e43ca1b64c720826a25f708299d481980f2fe6da457f2de0ed1efc466.pdf",
+"sha256": "a138653e43ca1b64c720826a25f708299d481980f2fe6da457f2de0ed1efc466",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56771/Pearl-SP-Staff-Report": {
+"bytes": 3514382,
+"fetched": "2026-12-31",
+"key": "docs/15/158c0420998e4d43d84fd5d9efe2e13a60adb1406a02e969246285a7cad7601b.pdf",
+"sha256": "158c0420998e4d43d84fd5d9efe2e13a60adb1406a02e969246285a7cad7601b",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56774/418-Whilden-App": {
+"bytes": 66099,
+"fetched": "2026-12-31",
+"key": "docs/0a/0a683d48ee2a363e56252c1c0361209cc6007ac980bd98dacd689f235c2e51fa.pdf",
+"sha256": "0a683d48ee2a363e56252c1c0361209cc6007ac980bd98dacd689f235c2e51fa",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56775/418-Whilden-Staff-Report": {
+"bytes": 1814995,
+"fetched": "2026-12-31",
+"key": "docs/08/084a6944613d9f935fe8e2ac8c7e641cb2b51eb8e25592e59b6ac4d82a3b5ace.pdf",
+"sha256": "084a6944613d9f935fe8e2ac8c7e641cb2b51eb8e25592e59b6ac4d82a3b5ace",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56776/1223-LP-App": {
+"bytes": 65676,
+"fetched": "2026-12-31",
+"key": "docs/aa/aaa471332c1c9826f1075b58860411f9ae360bf617a49a92b19e5d4e2bcc8d7d.pdf",
+"sha256": "aaa471332c1c9826f1075b58860411f9ae360bf617a49a92b19e5d4e2bcc8d7d",
+"status": 200,
+"type": "application/pdf"
+},
+"https://www.tompsc.com/DocumentCenter/View/56777/1223-LP-Staff-Report": {
+"bytes": 1270498,
+"fetched": "2026-12-31",
+"key": "docs/27/27dbaecd75950c0349563e2f3882df27980647e25dd04a76e25ba451ea4a097f.pdf",
+"sha256": "27dbaecd75950c0349563e2f3882df27980647e25dd04a76e25ba451ea4a097f",
 "status": 200,
 "type": "application/pdf"
 }
