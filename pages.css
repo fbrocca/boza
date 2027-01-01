@@ -52,7 +52,6 @@
 .faq ul { margin: 6px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 14.5px; }
 
 @media (max-width: 900px) {
-  nav a:not(:first-child) { display: none; }
   .doc h1 { font-size: 36px; }
   .doc .lede { font-size: 18px; }
   .two { grid-template-columns: 1fr; gap: 0; }
