@@ -212,7 +212,7 @@ def page(site):
 
     body = f"""
 <article class="growth">
-<p class="kicker">Growth and traffic</p>
+<p class="kicker">Guide · Growth and traffic</p>
 <h1>How much Mount Pleasant is building, and how traffic has changed</h1>
 <p class="lede">Public numbers from the Census Bureau and SCDOT, with this site's own record of zoning approvals. No forecasts, no scores: what was counted, year by year.</p>
 {tiles}
@@ -256,7 +256,7 @@ def page(site):
     desc = (f"New homes permitted in Mount Pleasant, SC since {P[0]['year']}, daily traffic on US-17 and other main roads since {years[0]}, "
             f"average commute times and zoning approvals, from Census and SCDOT data.")
     doc = shell("../", "Growth and traffic in Mount Pleasant, SC · The Zoning Record", desc, SITE + "growth/", body,
-                crumbs=[("Mount Pleasant", ""), ("Growth and traffic", "growth/")])
+                crumbs=[("Mount Pleasant", ""), ("Guides", "g/"), ("Growth and traffic", "growth/")])
     doc = doc.replace("</head>", '<link rel="stylesheet" href="growth/growth.css">\n</head>', 1)
     os.makedirs(os.path.join(site, "growth"), exist_ok=True)
     with open(os.path.join(site, "growth", "index.html"), "w") as f:
