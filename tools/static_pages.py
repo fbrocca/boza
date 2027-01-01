@@ -164,7 +164,7 @@ def shell(base, title, desc, url, body, ld=None, crumbs=None):
 <body>
 <header class="mast"><div class="wrap">
   <a class="logo" href="./"><svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4"><path d="M8 8H56V56H8Z"/><path d="M8 30H56M30 8V56"/></g><path class="lot" d="M32 32H54V54H32Z" fill="#2e5b3f"/></svg><span>The Zoning Record</span><i>Mount Pleasant</i></a>
-  <nav aria-label="Main"><a href="map/">Map</a><a href="n/">Neighborhoods</a><a href="p/">Properties</a><a href="m/">Meetings</a><a href="g/">Guides</a><a href="growth/">Growth</a><a href="plan.html">Plan a request</a></nav>
+  <nav aria-label="Main"><a href="map/">Map</a><a href="n/">Neighborhoods</a><a href="p/">Properties</a><a href="m/">Meetings</a><a href="g/">Guides</a><a href="plan.html">Plan a request</a></nav>
 </div></header>
 <main class="wrap doc">
 {crumb_html}
@@ -470,7 +470,7 @@ def guide_pages(site, props, faq, meet_of):
         cards.append(f'<li><a href="g/{g["slug"]}/"><b>{E(g["title"])}</b></a><br>{E(g["what"][:160].rsplit(" ", 1)[0])}… <small>{plural(len(cases), "case")}</small></li>')
     body = f"""<p class="kicker">Guides</p><h1>How zoning decisions get made in Mount Pleasant</h1>
 <p class="lede">What each Town board decides, how its cases have turned out since 2017, and the questions it asks, from the minutes.</p>
-<ul class="index guides">{''.join(cards)}</ul>"""
+<ul class="index guides">{''.join(cards)}<li><a href="growth/"><b>Growth and traffic</b></a><br>Building permits since 1990, SCDOT traffic counts on the main roads, commute times and rezoning approvals, year by year.</li></ul>"""
     write(os.path.join(site, "g", "index.html"),
           shell("../", "Guides · The Zoning Record · Mount Pleasant", "How the Board of Zoning Appeals, Planning Commission, Town Council, Historic District Commission and Design Review Board decide zoning cases in Mount Pleasant, SC.",
                 SITE + "g/", body, crumbs=[("Mount Pleasant", "./"), ("Guides", "g/")]))
