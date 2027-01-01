@@ -106,8 +106,10 @@ sup a { font: 500 10px var(--mono); color: var(--marsh); text-decoration: none; 
 
 @media (max-width: 900px) {
   .wrap { padding: 0 18px; }
-  nav a:not(:first-child) { display: none; }
-  nav a:first-child { font-weight: 600; color: var(--marsh); }
+  .mast .wrap { flex-wrap: wrap; height: auto; padding-top: 12px; gap: 0; }
+  .logo { white-space: nowrap; }
+  .mast nav { order: 2; width: 100%; gap: 20px; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+  nav::-webkit-scrollbar { display: none; }
   .logo i { display: none; }
   .dateline .wrap span:first-child { display: none; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding: 40px 0; }
